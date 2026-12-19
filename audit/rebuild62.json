@@ -1,0 +1,174 @@
+{
+  "E01": {
+    "hits": 144,
+    "target": 188,
+    "draft": {
+      "program": 0.0,
+      "eligible": [],
+      "error": [
+        13,
+        20,
+        27,
+        23
+      ]
+    },
+    "aligned": {
+      "program": 0.0,
+      "eligible": [],
+      "error": [
+        13,
+        20,
+        27,
+        23
+      ]
+    },
+    "B_C_and_one_D_error_only": {
+      "program": 52.7436,
+      "eligible": [
+        "A"
+      ],
+      "error": [
+        0,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  "E03": {
+    "hits": 160,
+    "target": 204,
+    "draft": {
+      "program": 0.0,
+      "eligible": [],
+      "error": [
+        9,
+        25,
+        30,
+        14
+      ]
+    },
+    "aligned": {
+      "program": 0.0,
+      "eligible": [],
+      "error": [
+        9,
+        25,
+        30,
+        14
+      ]
+    },
+    "candidate24": 9,
+    "combos": 36,
+    "unique_results": [
+      {
+        "program": 61.6667,
+        "eligible": [
+          "A",
+          "B",
+          "D"
+        ],
+        "error": [
+          0,
+          0,
+          8,
+          0
+        ]
+      }
+    ]
+  },
+  "E04": {
+    "hits": 80,
+    "target": 106,
+    "draft": {
+      "program": 0.0,
+      "eligible": [],
+      "error": [
+        6,
+        11,
+        11,
+        21
+      ]
+    },
+    "aligned": {
+      "program": 0.0,
+      "eligible": [],
+      "error": [
+        6,
+        11,
+        11,
+        21
+      ]
+    },
+    "A_D_rebuilt": {
+      "program": 57.7381,
+      "eligible": [
+        "B",
+        "C",
+        "D"
+      ],
+      "error": [
+        2,
+        0,
+        0,
+        1
+      ]
+    },
+    "context": [
+      {
+        "tick": 7200,
+        "pitch": 69,
+        "role": "A",
+        "owner": "B"
+      },
+      {
+        "tick": 7360,
+        "pitch": 67,
+        "role": "A",
+        "owner": "B"
+      },
+      {
+        "tick": 7440,
+        "pitch": 67,
+        "role": "A",
+        "owner": "B"
+      },
+      {
+        "tick": 7600,
+        "pitch": 62,
+        "role": "B",
+        "owner": "B"
+      },
+      {
+        "tick": 7680,
+        "pitch": 62,
+        "role": "B",
+        "owner": "C"
+      },
+      {
+        "tick": 7840,
+        "pitch": 62,
+        "role": "B",
+        "owner": "C"
+      },
+      {
+        "tick": 7920,
+        "pitch": 62,
+        "role": "B",
+        "owner": "C"
+      }
+    ]
+  },
+  "U02": {
+    "same_error_both_passes": {
+      "factors": {
+        "next_s": 1.0,
+        "beat4": 1.0,
+        "reuse": 1.0
+      },
+      "locator": 4.5,
+      "duet_points": 4.05,
+      "content_ready": false
+    }
+  }
+}

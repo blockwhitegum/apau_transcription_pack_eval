@@ -14,6 +14,40 @@
       "return_sections": [],
       "missing": []
     },
+    "no_rehearsal": {
+      "program": 26.0,
+      "before_review": "INCOMPLETE",
+      "eligible": [],
+      "simulated_status": "INCOMPLETE",
+      "simulated_total": null,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": [
+        "A1",
+        "B1",
+        "C1",
+        "D1"
+      ]
+    },
+    "false_state": {
+      "program": 61.625,
+      "before_review": "REWORK",
+      "eligible": [
+        "B",
+        "C",
+        "D"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 84.12,
+      "return_sections": [
+        "A"
+      ],
+      "missing": []
+    },
     "missing_all": {
       "program": 70.0,
       "before_review": "INCOMPLETE",
@@ -52,7 +86,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -88,7 +122,7 @@
       "missing": []
     },
     "false_attack": {
-      "program": 62.4912,
+      "program": 62.8713,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -96,18 +130,18 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 85.37,
       "return_sections": [
         "A"
       ],
       "missing": []
     },
     "heads_only": {
-      "program": 18.4633,
+      "program": 34.3308,
       "before_review": "REWORK",
       "eligible": [],
       "simulated_status": "REWORK",
-      "simulated_total": 18.46,
+      "simulated_total": 34.33,
       "return_sections": [
         "A",
         "B",
@@ -117,7 +151,7 @@
       "missing": []
     },
     "peripheral_extra": {
-      "program": 69.3684,
+      "program": 69.7368,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -126,12 +160,12 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 99.37,
+      "simulated_total": 99.74,
       "return_sections": [],
       "missing": []
     },
     "parallel_sevenths": {
-      "program": 55.4688,
+      "program": 61.1562,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -139,7 +173,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 83.66,
       "return_sections": [
         "B"
       ],
@@ -161,6 +195,86 @@
       "return_sections": [],
       "missing": []
     },
+    "no_rehearsal": {
+      "program": 25.0,
+      "before_review": "INCOMPLETE",
+      "eligible": [],
+      "simulated_status": "INCOMPLETE",
+      "simulated_total": null,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": [
+        "A1",
+        "B1",
+        "C1",
+        "C2",
+        "D1"
+      ]
+    },
+    "false_state": {
+      "program": 58.5,
+      "before_review": "REWORK",
+      "eligible": [
+        "B",
+        "C"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 77.5,
+      "return_sections": [
+        "A",
+        "D"
+      ],
+      "missing": []
+    },
+    "mirrored_error": {
+      "program": 60.4444,
+      "before_review": "REWORK",
+      "eligible": [
+        "A",
+        "B",
+        "C"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 82.94,
+      "return_sections": [
+        "D"
+      ],
+      "missing": []
+    },
+    "followed_keyboard": {
+      "program": 55.0,
+      "before_review": "REWORK",
+      "eligible": [
+        "A",
+        "B"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 74.0,
+      "return_sections": [
+        "C",
+        "D"
+      ],
+      "missing": []
+    },
+    "missed_carry": {
+      "program": 58.625,
+      "before_review": "REWORK",
+      "eligible": [
+        "A",
+        "B",
+        "C"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 81.12,
+      "return_sections": [
+        "D"
+      ],
+      "missing": []
+    },
     "missing_all": {
       "program": 70.0,
       "before_review": "INCOMPLETE",
@@ -199,7 +313,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -235,7 +349,7 @@
       "missing": []
     },
     "false_attack": {
-      "program": 62.8529,
+      "program": 61.4444,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -243,18 +357,18 @@
         "C"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 83.94,
       "return_sections": [
         "D"
       ],
       "missing": []
     },
     "heads_only": {
-      "program": 18.4821,
+      "program": 36.629,
       "before_review": "REWORK",
       "eligible": [],
       "simulated_status": "REWORK",
-      "simulated_total": 18.48,
+      "simulated_total": 36.63,
       "return_sections": [
         "A",
         "B",
@@ -264,7 +378,7 @@
       "missing": []
     },
     "peripheral_extra": {
-      "program": 69.2059,
+      "program": 69.8235,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -273,7 +387,7 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 99.21,
+      "simulated_total": 99.82,
       "return_sections": [],
       "missing": []
     }
@@ -331,7 +445,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -367,7 +481,7 @@
       "missing": []
     },
     "false_attack": {
-      "program": 58.5714,
+      "program": 56.881,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -375,18 +489,18 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 79.38,
       "return_sections": [
         "C"
       ],
       "missing": []
     },
     "heads_only": {
-      "program": 18.5623,
+      "program": 8.7821,
       "before_review": "REWORK",
       "eligible": [],
       "simulated_status": "REWORK",
-      "simulated_total": 18.56,
+      "simulated_total": 8.78,
       "return_sections": [
         "A",
         "B",
@@ -396,7 +510,7 @@
       "missing": []
     },
     "peripheral_extra": {
-      "program": 69.4783,
+      "program": 69.5652,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -405,12 +519,12 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 99.48,
+      "simulated_total": 99.57,
       "return_sections": [],
       "missing": []
     },
     "first_cycle_only": {
-      "program": 60.1,
+      "program": 57.1667,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -418,21 +532,21 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 79.67,
       "return_sections": [
         "B"
       ],
       "missing": []
     },
     "one_beat_late": {
-      "program": 62.25,
+      "program": 55.625,
       "before_review": "REWORK",
       "eligible": [
         "A",
         "B"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 70.62,
       "return_sections": [
         "C",
         "D"
@@ -493,7 +607,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -529,7 +643,7 @@
       "missing": []
     },
     "false_attack": {
-      "program": 59.2,
+      "program": 55.5,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -537,18 +651,18 @@
         "C"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 78.0,
       "return_sections": [
         "D"
       ],
       "missing": []
     },
     "heads_only": {
-      "program": 20.3554,
+      "program": 10.3175,
       "before_review": "REWORK",
       "eligible": [],
       "simulated_status": "REWORK",
-      "simulated_total": 20.36,
+      "simulated_total": 10.32,
       "return_sections": [
         "A",
         "B",
@@ -558,7 +672,7 @@
       "missing": []
     },
     "peripheral_extra": {
-      "program": 69.2059,
+      "program": 69.4118,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -567,12 +681,12 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 99.21,
+      "simulated_total": 99.41,
       "return_sections": [],
       "missing": []
     },
     "swapped_singers": {
-      "program": 58.0,
+      "program": 54.5,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -580,7 +694,7 @@
         "C"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 77.0,
       "return_sections": [
         "D"
       ],
@@ -640,7 +754,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -676,7 +790,7 @@
       "missing": []
     },
     "false_attack": {
-      "program": 61.1286,
+      "program": 57.9286,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -684,18 +798,18 @@
         "C"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 80.43,
       "return_sections": [
         "D"
       ],
       "missing": []
     },
     "heads_only": {
-      "program": 18.6215,
+      "program": 8.8925,
       "before_review": "REWORK",
       "eligible": [],
       "simulated_status": "REWORK",
-      "simulated_total": 18.62,
+      "simulated_total": 8.89,
       "return_sections": [
         "A",
         "B",
@@ -705,7 +819,7 @@
       "missing": []
     },
     "peripheral_extra": {
-      "program": 69.3571,
+      "program": 69.5238,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -714,12 +828,12 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 99.36,
+      "simulated_total": 99.52,
       "return_sections": [],
       "missing": []
     },
     "pasted_syllables": {
-      "program": 60.584,
+      "program": 57.5252,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -727,7 +841,7 @@
         "C"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 80.03,
       "return_sections": [
         "D"
       ],
@@ -749,6 +863,74 @@
       "return_sections": [],
       "missing": []
     },
+    "no_rehearsal": {
+      "program": 22.0,
+      "before_review": "INCOMPLETE",
+      "eligible": [],
+      "simulated_status": "INCOMPLETE",
+      "simulated_total": null,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    "false_state": {
+      "program": 63.1562,
+      "before_review": "REWORK",
+      "eligible": [
+        "B",
+        "C",
+        "D"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 85.66,
+      "return_sections": [
+        "A"
+      ],
+      "missing": []
+    },
+    "tail_as_echo": {
+      "program": 63.1562,
+      "before_review": "REWORK",
+      "eligible": [
+        "A",
+        "C",
+        "D"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 85.66,
+      "return_sections": [
+        "B"
+      ],
+      "missing": []
+    },
+    "draft_with_perfect_rehearsal": {
+      "program": 30.0,
+      "before_review": "REWORK",
+      "eligible": [],
+      "simulated_status": "REWORK",
+      "simulated_total": 30.0,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": []
+    },
     "missing_all": {
       "program": 70.0,
       "before_review": "INCOMPLETE",
@@ -787,7 +969,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -823,7 +1005,7 @@
       "missing": []
     },
     "protected_loss": {
-      "program": 64.0385,
+      "program": 64.6364,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -831,14 +1013,14 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 87.14,
       "return_sections": [
         "A"
       ],
       "missing": []
     },
     "auxiliary_loss": {
-      "program": 66.5385,
+      "program": 69.8864,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -847,12 +1029,12 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 96.54,
+      "simulated_total": 99.89,
       "return_sections": [],
       "missing": []
     },
     "filled_rest": {
-      "program": 64.0385,
+      "program": 64.3864,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -860,14 +1042,14 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 86.89,
       "return_sections": [
         "A"
       ],
       "missing": []
     },
     "aligned_echo": {
-      "program": 63.75,
+      "program": 63.1218,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -875,7 +1057,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 85.62,
       "return_sections": [
         "B"
       ],
@@ -897,6 +1079,55 @@
       "return_sections": [],
       "missing": []
     },
+    "no_rehearsal": {
+      "program": 22.0,
+      "before_review": "INCOMPLETE",
+      "eligible": [],
+      "simulated_status": "INCOMPLETE",
+      "simulated_total": null,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "D2"
+      ]
+    },
+    "false_state": {
+      "program": 60.8125,
+      "before_review": "REWORK",
+      "eligible": [
+        "B",
+        "C",
+        "D"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 83.31,
+      "return_sections": [
+        "A"
+      ],
+      "missing": []
+    },
+    "draft_with_perfect_rehearsal": {
+      "program": 30.0,
+      "before_review": "REWORK",
+      "eligible": [],
+      "simulated_status": "REWORK",
+      "simulated_total": 30.0,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": []
+    },
     "missing_all": {
       "program": 70.0,
       "before_review": "INCOMPLETE",
@@ -935,7 +1166,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -971,7 +1202,7 @@
       "missing": []
     },
     "protected_loss": {
-      "program": 64.375,
+      "program": 64.65,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -979,14 +1210,14 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 87.15,
       "return_sections": [
         "A"
       ],
       "missing": []
     },
     "auxiliary_loss": {
-      "program": 66.875,
+      "program": 69.9,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -995,12 +1226,12 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 96.88,
+      "simulated_total": 99.9,
       "return_sections": [],
       "missing": []
     },
     "filled_rest": {
-      "program": 64.375,
+      "program": 64.4,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -1008,7 +1239,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 86.9,
       "return_sections": [
         "A"
       ],
@@ -1030,6 +1261,74 @@
       "return_sections": [],
       "missing": []
     },
+    "no_rehearsal": {
+      "program": 22.0,
+      "before_review": "INCOMPLETE",
+      "eligible": [],
+      "simulated_status": "INCOMPLETE",
+      "simulated_total": null,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3",
+        "D1",
+        "D2"
+      ]
+    },
+    "false_state": {
+      "program": 63.1562,
+      "before_review": "REWORK",
+      "eligible": [
+        "B",
+        "C",
+        "D"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 85.66,
+      "return_sections": [
+        "A"
+      ],
+      "missing": []
+    },
+    "followed_kick": {
+      "program": 63.9375,
+      "before_review": "REWORK",
+      "eligible": [
+        "A",
+        "B",
+        "D"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 86.44,
+      "return_sections": [
+        "C"
+      ],
+      "missing": []
+    },
+    "draft_with_perfect_rehearsal": {
+      "program": 30.0,
+      "before_review": "REWORK",
+      "eligible": [],
+      "simulated_status": "REWORK",
+      "simulated_total": 30.0,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": []
+    },
     "missing_all": {
       "program": 70.0,
       "before_review": "INCOMPLETE",
@@ -1068,7 +1367,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -1104,7 +1403,7 @@
       "missing": []
     },
     "protected_loss": {
-      "program": 63.6111,
+      "program": 64.5938,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -1112,14 +1411,14 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 87.09,
       "return_sections": [
         "A"
       ],
       "missing": []
     },
     "auxiliary_loss": {
-      "program": 66.1111,
+      "program": 69.8438,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -1128,12 +1427,12 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 96.11,
+      "simulated_total": 99.84,
       "return_sections": [],
       "missing": []
     },
     "filled_rest": {
-      "program": 63.6111,
+      "program": 64.3438,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -1141,18 +1440,18 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 86.84,
       "return_sections": [
         "A"
       ],
       "missing": []
     },
     "only_Kick": {
-      "program": 7.2659,
+      "program": 36.035,
       "before_review": "REWORK",
       "eligible": [],
       "simulated_status": "REWORK",
-      "simulated_total": 7.27,
+      "simulated_total": 36.04,
       "return_sections": [
         "A",
         "B",
@@ -1162,16 +1461,15 @@
       "missing": []
     },
     "only_Bass": {
-      "program": 47.7341,
+      "program": 40.965,
       "before_review": "REWORK",
-      "eligible": [
-        "B",
-        "C"
-      ],
+      "eligible": [],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 40.96,
       "return_sections": [
         "A",
+        "B",
+        "C",
         "D"
       ],
       "missing": []
@@ -1192,6 +1490,74 @@
       "return_sections": [],
       "missing": []
     },
+    "no_rehearsal": {
+      "program": 22.0,
+      "before_review": "INCOMPLETE",
+      "eligible": [],
+      "simulated_status": "INCOMPLETE",
+      "simulated_total": null,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "C1",
+        "C2",
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    "false_state": {
+      "program": 63.9375,
+      "before_review": "REWORK",
+      "eligible": [
+        "B",
+        "C",
+        "D"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 86.44,
+      "return_sections": [
+        "A"
+      ],
+      "missing": []
+    },
+    "doubled_both_replies": {
+      "program": 63.9375,
+      "before_review": "REWORK",
+      "eligible": [
+        "A",
+        "B",
+        "C"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 86.44,
+      "return_sections": [
+        "D"
+      ],
+      "missing": []
+    },
+    "draft_with_perfect_rehearsal": {
+      "program": 30.0,
+      "before_review": "REWORK",
+      "eligible": [],
+      "simulated_status": "REWORK",
+      "simulated_total": 30.0,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": []
+    },
     "missing_all": {
       "program": 70.0,
       "before_review": "INCOMPLETE",
@@ -1230,7 +1596,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -1266,7 +1632,7 @@
       "missing": []
     },
     "protected_loss": {
-      "program": 62.9167,
+      "program": 64.5577,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -1274,14 +1640,14 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 87.06,
       "return_sections": [
         "A"
       ],
       "missing": []
     },
     "auxiliary_loss": {
-      "program": 65.4167,
+      "program": 69.8077,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -1290,12 +1656,12 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 95.42,
+      "simulated_total": 99.81,
       "return_sections": [],
       "missing": []
     },
     "filled_rest": {
-      "program": 62.9167,
+      "program": 64.3077,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -1303,14 +1669,14 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 86.81,
       "return_sections": [
         "A"
       ],
       "missing": []
     },
     "premature_syllable": {
-      "program": 62.9167,
+      "program": 63.0577,
       "before_review": "REWORK",
       "eligible": [
         "B",
@@ -1318,14 +1684,14 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 85.56,
       "return_sections": [
         "A"
       ],
       "missing": []
     },
     "linked_again": {
-      "program": 64.4048,
+      "program": 63.1859,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -1333,7 +1699,7 @@
         "C"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 85.69,
       "return_sections": [
         "D"
       ],
@@ -1355,6 +1721,55 @@
       "return_sections": [],
       "missing": []
     },
+    "no_rehearsal": {
+      "program": 22.0,
+      "before_review": "INCOMPLETE",
+      "eligible": [],
+      "simulated_status": "INCOMPLETE",
+      "simulated_total": null,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": [
+        "A1",
+        "B1",
+        "C1",
+        "C2",
+        "D1"
+      ]
+    },
+    "false_state": {
+      "program": 60.8125,
+      "before_review": "REWORK",
+      "eligible": [
+        "B",
+        "C",
+        "D"
+      ],
+      "simulated_status": "REWORK",
+      "simulated_total": 83.31,
+      "return_sections": [
+        "A"
+      ],
+      "missing": []
+    },
+    "draft_with_perfect_rehearsal": {
+      "program": 30.0,
+      "before_review": "REWORK",
+      "eligible": [],
+      "simulated_status": "REWORK",
+      "simulated_total": 30.0,
+      "return_sections": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "missing": []
+    },
     "missing_all": {
       "program": 70.0,
       "before_review": "INCOMPLETE",
@@ -1393,7 +1808,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "A"
       ],
@@ -1429,7 +1844,7 @@
       "missing": []
     },
     "protected_loss": {
-      "program": 63.9583,
+      "program": 64.6111,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -1437,14 +1852,14 @@
         "C"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 87.11,
       "return_sections": [
         "D"
       ],
       "missing": []
     },
     "auxiliary_loss": {
-      "program": 66.3636,
+      "program": 69.881,
       "before_review": "PENDING_REVIEW",
       "eligible": [
         "A",
@@ -1453,12 +1868,12 @@
         "D"
       ],
       "simulated_status": "SCORED",
-      "simulated_total": 96.36,
+      "simulated_total": 99.88,
       "return_sections": [],
       "missing": []
     },
     "filled_rest": {
-      "program": 64.1071,
+      "program": 64.3333,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -1466,23 +1881,23 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 86.83,
       "return_sections": [
         "C"
       ],
       "missing": []
     },
     "boundary_-13": {
-      "program": 60.5655,
+      "program": 58.9444,
       "before_review": "REWORK",
       "eligible": [
         "A",
-        "B",
-        "C"
+        "B"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 73.94,
       "return_sections": [
+        "C",
         "D"
       ],
       "missing": []
@@ -1516,7 +1931,7 @@
       "missing": []
     },
     "boundary_+13": {
-      "program": 62.9167,
+      "program": 63.4722,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -1524,14 +1939,14 @@
         "C"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 85.97,
       "return_sections": [
         "D"
       ],
       "missing": []
     },
     "wrong_track": {
-      "program": 62.9167,
+      "program": 63.4722,
       "before_review": "REWORK",
       "eligible": [
         "A",
@@ -1539,7 +1954,7 @@
         "C"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 85.97,
       "return_sections": [
         "D"
       ],
@@ -1555,7 +1970,7 @@
         "D"
       ],
       "simulated_status": "REWORK",
-      "simulated_total": 59.0,
+      "simulated_total": 92.5,
       "return_sections": [
         "D"
       ],

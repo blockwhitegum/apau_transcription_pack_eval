@@ -1,0 +1,884 @@
+[
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 555,
+    "sample": 20464,
+    "nominal_end": 673,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 740,
+    "sample": 27510,
+    "nominal_end": 916,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 31,
+    "tick": 335,
+    "sample": 12457,
+    "nominal_end": 870,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 4395,
+    "sample": 162929,
+    "nominal_end": 4513,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 4580,
+    "sample": 169594,
+    "nominal_end": 4756,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 31,
+    "tick": 4545,
+    "sample": 168325,
+    "nominal_end": 4749,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 1295,
+    "sample": 48006,
+    "nominal_end": 1825,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 64,
+    "tick": 1645,
+    "sample": 60963,
+    "nominal_end": 1870,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 5485,
+    "sample": 203004,
+    "nominal_end": 5710,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 64,
+    "tick": 5135,
+    "sample": 190223,
+    "nominal_end": 5665,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 35,
+    "tick": 2490,
+    "sample": 92255,
+    "nominal_end": 2715,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 64,
+    "tick": 2645,
+    "sample": 98006,
+    "nominal_end": 2870,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 35,
+    "tick": 6330,
+    "sample": 234587,
+    "nominal_end": 6555,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 64,
+    "tick": 6485,
+    "sample": 240180,
+    "nominal_end": 6710,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 61,
+    "tick": 71,
+    "sample": 2569,
+    "nominal_end": 276,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 55,
+    "tick": 1077,
+    "sample": 40033,
+    "nominal_end": 1276,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 2101,
+    "sample": 77934,
+    "nominal_end": 2302,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 3115,
+    "sample": 115425,
+    "nominal_end": 3312,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 3536,
+    "sample": 130987,
+    "nominal_end": 3725,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 3911,
+    "sample": 144794,
+    "nominal_end": 4086,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 34,
+    "tick": 4917,
+    "sample": 182213,
+    "nominal_end": 5117,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 66,
+    "tick": 5941,
+    "sample": 219938,
+    "nominal_end": 6126,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 55,
+    "tick": 6955,
+    "sample": 257712,
+    "nominal_end": 7132,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 7376,
+    "sample": 273146,
+    "nominal_end": 7544,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 68,
+    "tick": 8232,
+    "sample": 304765,
+    "nominal_end": 8354,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 68,
+    "tick": 8437,
+    "sample": 312470,
+    "nominal_end": 8615,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 68,
+    "tick": 8015,
+    "sample": 296899,
+    "nominal_end": 8545,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 68,
+    "tick": 12072,
+    "sample": 447060,
+    "nominal_end": 12467,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 68,
+    "tick": 11855,
+    "sample": 439182,
+    "nominal_end": 12385,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 66,
+    "tick": 9304,
+    "sample": 344735,
+    "nominal_end": 9529,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 67,
+    "tick": 9334,
+    "sample": 345561,
+    "nominal_end": 9559,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 67,
+    "tick": 13144,
+    "sample": 486945,
+    "nominal_end": 13369,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 66,
+    "tick": 13174,
+    "sample": 488048,
+    "nominal_end": 13399,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 63,
+    "tick": 10180,
+    "sample": 377016,
+    "nominal_end": 10405,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 34,
+    "tick": 9935,
+    "sample": 367898,
+    "nominal_end": 10511,
+    "gain": 1,
+    "articulation": "slide"
+  },
+  {
+    "role": "Gtr",
+    "pitch": 63,
+    "tick": 14020,
+    "sample": 519240,
+    "nominal_end": 14245,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 63,
+    "tick": 7751,
+    "sample": 286960,
+    "nominal_end": 7887,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 35,
+    "tick": 8757,
+    "sample": 324423,
+    "nominal_end": 8963,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 65,
+    "tick": 9781,
+    "sample": 362389,
+    "nominal_end": 9953,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 56,
+    "tick": 10795,
+    "sample": 399725,
+    "nominal_end": 10980,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 11216,
+    "sample": 415452,
+    "nominal_end": 11384,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 11591,
+    "sample": 429406,
+    "nominal_end": 11746,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 67,
+    "tick": 12597,
+    "sample": 466682,
+    "nominal_end": 12793,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 63,
+    "tick": 13621,
+    "sample": 504550,
+    "nominal_end": 13777,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 33,
+    "tick": 14635,
+    "sample": 542200,
+    "nominal_end": 14793,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 15056,
+    "sample": 557508,
+    "nominal_end": 15244,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 68,
+    "tick": 15885,
+    "sample": 588407,
+    "nominal_end": 16022,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 68,
+    "tick": 16139,
+    "sample": 597792,
+    "nominal_end": 16364,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 68,
+    "tick": 19725,
+    "sample": 730438,
+    "nominal_end": 19862,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 68,
+    "tick": 19979,
+    "sample": 739834,
+    "nominal_end": 20204,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 35,
+    "tick": 16887,
+    "sample": 625443,
+    "nominal_end": 17112,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 63,
+    "tick": 17049,
+    "sample": 631504,
+    "nominal_end": 17274,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 35,
+    "tick": 20727,
+    "sample": 767548,
+    "nominal_end": 20952,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 63,
+    "tick": 20889,
+    "sample": 773676,
+    "nominal_end": 21114,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 66,
+    "tick": 17900,
+    "sample": 663063,
+    "nominal_end": 18125,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 66,
+    "tick": 17911,
+    "sample": 663503,
+    "nominal_end": 18136,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 30,
+    "tick": 17615,
+    "sample": 652374,
+    "nominal_end": 18145,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 66,
+    "tick": 21740,
+    "sample": 805037,
+    "nominal_end": 21965,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 66,
+    "tick": 21455,
+    "sample": 794529,
+    "nominal_end": 21985,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 30,
+    "tick": 21455,
+    "sample": 794524,
+    "nominal_end": 21985,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 15431,
+    "sample": 571571,
+    "nominal_end": 15582,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 60,
+    "tick": 16437,
+    "sample": 608649,
+    "nominal_end": 16639,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 56,
+    "tick": 17461,
+    "sample": 646775,
+    "nominal_end": 17612,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 18475,
+    "sample": 684251,
+    "nominal_end": 18650,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 58,
+    "tick": 18896,
+    "sample": 699785,
+    "nominal_end": 19076,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 63,
+    "tick": 19271,
+    "sample": 713649,
+    "nominal_end": 19463,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 54,
+    "tick": 20277,
+    "sample": 751044,
+    "nominal_end": 20423,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 21301,
+    "sample": 788932,
+    "nominal_end": 21486,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 22315,
+    "sample": 826391,
+    "nominal_end": 22488,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 56,
+    "tick": 22736,
+    "sample": 842003,
+    "nominal_end": 22871,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 23375,
+    "sample": 865685,
+    "nominal_end": 23905,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 64,
+    "tick": 23705,
+    "sample": 878122,
+    "nominal_end": 23930,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 62,
+    "tick": 23873,
+    "sample": 884251,
+    "nominal_end": 24098,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 27545,
+    "sample": 1020139,
+    "nominal_end": 27770,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 27713,
+    "sample": 1026414,
+    "nominal_end": 27938,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 64,
+    "tick": 27215,
+    "sample": 1007824,
+    "nominal_end": 27745,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 24582,
+    "sample": 910514,
+    "nominal_end": 24807,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 24740,
+    "sample": 916281,
+    "nominal_end": 24910,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 28422,
+    "sample": 1052557,
+    "nominal_end": 28647,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 34,
+    "tick": 28580,
+    "sample": 1058571,
+    "nominal_end": 28750,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 25628,
+    "sample": 949125,
+    "nominal_end": 25853,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 62,
+    "tick": 25638,
+    "sample": 949500,
+    "nominal_end": 25863,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 25644,
+    "sample": 949897,
+    "nominal_end": 25869,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 29468,
+    "sample": 1091259,
+    "nominal_end": 29693,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 62,
+    "tick": 29478,
+    "sample": 1091876,
+    "nominal_end": 29703,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 29484,
+    "sample": 1091856,
+    "nominal_end": 29709,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 61,
+    "tick": 23111,
+    "sample": 856092,
+    "nominal_end": 23251,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 24117,
+    "sample": 893290,
+    "nominal_end": 24312,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 34,
+    "tick": 25141,
+    "sample": 931030,
+    "nominal_end": 25282,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 26155,
+    "sample": 968623,
+    "nominal_end": 26320,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 55,
+    "tick": 26576,
+    "sample": 984425,
+    "nominal_end": 26737,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 26951,
+    "sample": 998252,
+    "nominal_end": 27131,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 27957,
+    "sample": 1035361,
+    "nominal_end": 28160,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 59,
+    "tick": 28981,
+    "sample": 1073238,
+    "nominal_end": 29121,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 29995,
+    "sample": 1110832,
+    "nominal_end": 30163,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 30416,
+    "sample": 1126416,
+    "nominal_end": 30594,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 60,
+    "tick": 16432,
+    "sample": 608572,
+    "nominal_end": 16596,
+    "gain": 1.14,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 54,
+    "tick": 20269,
+    "sample": 750866,
+    "nominal_end": 20406,
+    "gain": 1.1,
+    "articulation": ""
+  }
+]

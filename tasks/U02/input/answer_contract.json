@@ -10,10 +10,10 @@
   },
   "evidence_per_section": 7.5,
   "review_mode": {
-    "A": "听音",
-    "B": "文本",
-    "C": "听音",
-    "D": "文本"
+    "A": "双项独评",
+    "B": "双项独评",
+    "C": "双项独评",
+    "D": "双项独评"
   },
   "time_origin": "first WAV frame",
   "max_bytes_per_file": 1048576,
@@ -266,15 +266,12 @@
     }
   },
   "scoring": {
-    "field_weight_multiplier": 0.25,
-    "duet_weight_multiplier": 0.75,
     "pairing": "ordered adjacent triples; R=F1*coverage; H=min(Rx,Ry), halved for protected error",
     "unit": "[mix seconds, MIDI integer]",
     "count": [
       3,
       64
     ],
-    "points_meaning": "0.25Q + 0.75W*H; field points are weights",
     "fields_by_section": {
       "A": [
         "entries_s",
@@ -295,16 +292,43 @@
       ]
     },
     "review_min_each_line_R": 0.6,
-    "guard_multiplier": 0.5
+    "guard_multiplier": 0.5,
+    "points_meaning": "weights within section; see budget",
+    "D_override": {
+      "P_cells": 6,
+      "points_each": 1,
+      "next_bar_early_seconds": 0.08,
+      "P_decision": 4,
+      "Q_decision": 4,
+      "P_Q_contrast": 3,
+      "P_required_full": [
+        "entries_s",
+        "opening_pc",
+        "passing_s",
+        "passing_pc",
+        "pulses_s",
+        "pulse_pc",
+        "next_s",
+        "beat4",
+        "reuse"
+      ]
+    }
   },
-  "version": "6.2",
+  "version": "6.3",
   "review": {
-    "votes_per_section": 2,
+    "votes_per_component": 2,
     "incomplete_total": null,
-    "rework_cap": 59,
+    "raw_cap": null,
+    "hearing": 4,
+    "action": 3.5,
     "citation": "x@sec/pitch | y@sec/pitch",
     "required_line_prefix": "对照：",
-    "body": "number and at least 12 Han characters; staff must assess meaning"
+    "focus_card": {
+      "A": "A1",
+      "B": "B1",
+      "C": "C1",
+      "D": "D1"
+    }
   },
   "decisions": {
     "A": [],
@@ -318,5 +342,213 @@
       "beat4",
       "reuse"
     ]
+  },
+  "take": {
+    "bpm": 88,
+    "unit": "absolute seconds in take.wav",
+    "tolerance": 0.08,
+    "states": [
+      "new",
+      "carry",
+      "rest"
+    ],
+    "cards": {
+      "A1": {
+        "label": "Q 的第一小节",
+        "section": "A",
+        "x": {
+          "roles": [
+            "Bass",
+            "Keys"
+          ],
+          "window": [
+            0.0,
+            2.727273
+          ],
+          "probe": [
+            0.0,
+            0.681818
+          ]
+        },
+        "y": {
+          "roles": [
+            "Bass",
+            "Keys"
+          ],
+          "window": [
+            16.363636,
+            19.090909
+          ],
+          "probe": [
+            16.363636,
+            17.045455
+          ]
+        }
+      },
+      "B1": {
+        "label": "Q 的第 4 小节",
+        "section": "B",
+        "x": {
+          "roles": [
+            "Bass",
+            "Keys"
+          ],
+          "window": [
+            8.181818,
+            10.909091
+          ],
+          "probe": [
+            8.181818,
+            8.863636
+          ]
+        },
+        "y": {
+          "roles": [
+            "Bass",
+            "Keys"
+          ],
+          "window": [
+            24.545455,
+            27.272727
+          ],
+          "probe": [
+            24.545455,
+            25.227273
+          ]
+        }
+      },
+      "C1": {
+        "label": "Q 第 5 小节的贝斯",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Bass",
+            "Keys"
+          ],
+          "window": [
+            10.909091,
+            13.636364
+          ],
+          "probe": [
+            12.272727,
+            12.954545
+          ]
+        },
+        "y": {
+          "roles": [
+            "Bass",
+            "Keys"
+          ],
+          "window": [
+            27.272727,
+            30.0
+          ],
+          "probe": [
+            28.636364,
+            29.318182
+          ]
+        }
+      },
+      "C2": {
+        "label": "Q 第 5 小节的上方唱线",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Top"
+          ],
+          "window": [
+            10.909091,
+            13.636364
+          ],
+          "probe": [
+            12.272727,
+            12.954545
+          ]
+        },
+        "y": {
+          "roles": [
+            "Top"
+          ],
+          "window": [
+            27.272727,
+            30.0
+          ],
+          "probe": [
+            28.636364,
+            29.318182
+          ]
+        }
+      },
+      "D1": {
+        "label": "Q 第 6 小节的贝斯",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Bass",
+            "Keys"
+          ],
+          "window": [
+            13.636364,
+            16.363636
+          ],
+          "probe": [
+            15.681818,
+            16.363636
+          ]
+        },
+        "y": {
+          "roles": [
+            "Bass",
+            "Keys"
+          ],
+          "window": [
+            30.0,
+            32.727273
+          ],
+          "probe": [
+            32.045455,
+            32.727273
+          ]
+        }
+      }
+    }
+  },
+  "q_reuse": {
+    "choices": [
+      "复用",
+      "重写"
+    ],
+    "requires": [
+      "A1",
+      "B1",
+      "C1",
+      "D1"
+    ]
+  },
+  "budget": {
+    "A": {
+      "locator": 1,
+      "lines": 3,
+      "take": 4,
+      "joint": 2
+    },
+    "B": {
+      "locator": 1.5,
+      "lines": 3,
+      "take": 6,
+      "joint": 5.5
+    },
+    "C": {
+      "locator": 1.5,
+      "lines": 3,
+      "take": 8,
+      "joint": 5.5
+    },
+    "D": {
+      "locator": 2,
+      "lines": 6,
+      "take": 7,
+      "joint": 11
+    }
   }
 }

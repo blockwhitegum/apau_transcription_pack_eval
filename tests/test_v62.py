@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from audit.boundaries import run, score_module, IDS, write_midi
+from audit.boundaries import run, score_module, IDS, write_midi, simulated
 from apau_transcription.__main__ import ROOT, read
 
 
@@ -15,7 +15,7 @@ class Rehearsal(unittest.TestCase):
 
     def test_frozen_cases(self):
         self.assertEqual(self.cases,read(ROOT/'audit/boundaries.json'))
-        self.assertEqual(sum(map(len,self.cases.values())),107)
+        self.assertEqual(sum(map(len,self.cases.values())),132)
 
     def test_usable_vs_unusable(self):
         for tid,samples in self.cases.items():
@@ -27,20 +27,20 @@ class Rehearsal(unittest.TestCase):
                     elif name in ('auxiliary_loss','peripheral_extra'):
                         self.assertEqual(case['before_review'],'PENDING_REVIEW')
                         self.assertTrue(59 < case['simulated_total'] < 100)
-                    elif name in ('missing_all','missing_A','no_reason'):
+                    elif name in ('missing_all','missing_A','no_reason','no_rehearsal'):
                         self.assertEqual(case['before_review'],'INCOMPLETE')
                         self.assertIsNone(case['simulated_total'])
-                        self.assertEqual(case['program'],70)
+                        if name!='no_rehearsal':self.assertEqual(case['program'],70)
                     elif name=='disagreement':
                         self.assertEqual(case['simulated_status'],'ADJUDICATION')
                         self.assertIsNone(case['simulated_total'])
                     else:
                         self.assertEqual(case['simulated_status'],'REWORK')
-                        self.assertLessEqual(case['simulated_total'],59)
+                        self.assertLess(case['simulated_total'],100)
                         if name!='false_prose':
                             self.assertLess(len(case['eligible']),4)
                         if name=='heads_only':
-                            self.assertLessEqual(case['program'],30)
+                            self.assertLess(case['program'],55)
                             self.assertFalse(case['eligible'])
 
     def test_every_designated_event_or_rest_has_a_source(self):
@@ -71,7 +71,7 @@ class Rehearsal(unittest.TestCase):
                     for tr in c['channels']:
                         if not any(x==tr and tick<=t<tick+480 for x,t,n in r['gold']):
                             self.assertTrue(any(x==tr and l<=tick and tick+480<=h for x,l,h in r['rests']))
-        self.assertEqual(count,243)
+        self.assertEqual(count,343)
 
     def test_reject_every_missing_essential_note_even_with_perfect_votes(self):
         for tid in IDS[5:]:
@@ -81,10 +81,10 @@ class Rehearsal(unittest.TestCase):
                 for row in r['rows']:
                     for e in row['essential']:
                         write_midi(path/'fixed.mid',r,[n for n in r['gold'] if n!=e])
-                        q=m.evaluate(path,{k:['TRUE','TRUE'] for k in 'ABCD'})
+                        q=m.evaluate(path,simulated(m,base,path))
                         self.assertFalse(q['accepted']); self.assertIn(row['letter'],q['blockers'])
-                        self.assertLessEqual(q['total'],59)
-                        self.assertEqual(q['rows'][row['letter']]['ready_points'],0)
+                        self.assertLess(q['total'],100)
+                        self.assertEqual(q['rows'][row['letter']]['joint_points'],0)
 
     def test_disagreement_and_missing_votes_do_not_become_scores(self):
         for tid in IDS:
@@ -92,7 +92,11 @@ class Rehearsal(unittest.TestCase):
             for k in 'ABCD':
                 for value,status in [('TRUE','EVAL_ERROR'),(['TRUE'],'EVAL_ERROR'),(['FALSE','TRUE'],'ADJUDICATION'),
                                      (['UNKNOWN','UNKNOWN'],'ADJUDICATION'),(['FALSE','FALSE'],'REWORK')]:
-                    votes={x:['TRUE','TRUE'] for x in 'ABCD'}; votes[k]=value
+                    votes=simulated(m,base,base/'reference')
+                    v=votes['votes'][k]
+                    if isinstance(value,list) and len(value)==2:
+                        for i,z in enumerate(value):v['hearing'][i]['vote']=z
+                    else:v['hearing']=value
                     out=m.evaluate(base/'reference',votes)
                     self.assertEqual(out['status'],status);self.assertFalse(out['accepted'])
                     if status!='REWORK': self.assertIsNone(out['total'])
@@ -138,7 +142,8 @@ class Rehearsal(unittest.TestCase):
             with TEMPLATE.open(encoding='utf-8-sig') as src: rows=list(csv.reader(src))
             for k,path in enumerate(paths):
                 for i,row in enumerate(rows[1:]):
-                    row[3:]=['1;1.5' if not k or i!=1 else '1;1.61','61;62','明确','模拟记录',str(k),'TEST']
+                    start=float(row[1].split(' ',1)[1].split('–')[0])
+                    row[3:]=[f'{start+.02};{start+(.12 if not k or i!=1 else .23)}','61;62','明确','模拟记录',str(k),'TEST','']
                     if i==2:row[5]='存疑'
                 with path.open('w',encoding='utf8',newline='') as fp:csv.writer(fp).writerows(rows)
             checks=list(compare(*paths).values())

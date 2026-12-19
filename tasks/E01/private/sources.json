@@ -109,9 +109,60 @@
       "pos": 7.70643821901178,
       "soffs": 0.0,
       "rate": 1.0
+    },
+    {
+      "file": "roles.wav",
+      "sr": 32000,
+      "frames": 153750,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "c09ea0f84866caef9847bdced373dc577ec3cff363df9b8339925beaf1a03c89",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "take.wav",
+      "sr": 32000,
+      "frames": 960000,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "0673ba07849dc95aa05ffa0276a359b250f3eb8aaa53e9715154d9ece10dcb1d",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Echo_dry.wav",
+      "sr": 32000,
+      "frames": 960000,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "e3fbd1bfcb6fc4e6d493aa6ea4c9841ccf3b3cdd7b39072968395c901d1b7f1a",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Lead_dry.wav",
+      "sr": 32000,
+      "frames": 960000,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "0dcf3cd3deea808f974e13643b6336fc26c987c6c5ee366a94b35457271c758e",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Mallet_dry.wav",
+      "sr": 32000,
+      "frames": 960000,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "f6d84839ca0b7869e7ae559016d08029871f261162332ef669bdae3c0e2d6134",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
     }
   ],
   "note": "原曲 0.88 秒附近可见 67/72/75，1.79 秒下层变为约 68。约 6.41 秒可见 70/74，8.46 秒可见 60，9.37 秒出现 56 一带。",
   "version_checks": [],
-  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。"
+  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。 上述转换仅适用于原录音及旧分离音。新示范均为 32 kHz、16 位 PCM，原样导出。",
+  "additional": "take.wav 是独立创作的受控合成排练混音。以 take_events.json 的 sample（32 kHz 干轨起始帧）、tick 与 nominal_end 核对；不与主录音对齐。_dry.wav 为混响前的单声道角色轨。 roles.wav 为独立音色示范，不计谱。"
 }

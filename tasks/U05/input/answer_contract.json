@@ -10,10 +10,10 @@
   },
   "evidence_per_section": 7.5,
   "review_mode": {
-    "A": "文本",
-    "B": "听音",
-    "C": "听音",
-    "D": "文本"
+    "A": "双项独评",
+    "B": "双项独评",
+    "C": "双项独评",
+    "D": "双项独评"
   },
   "time_origin": "first WAV frame",
   "max_bytes_per_file": 1048576,
@@ -304,15 +304,12 @@
     }
   },
   "scoring": {
-    "field_weight_multiplier": 0.25,
-    "duet_weight_multiplier": 0.75,
     "pairing": "ordered adjacent triples; R=F1*coverage; H=min(Rx,Ry), halved for protected error",
     "unit": "[mix seconds, MIDI integer]",
     "count": [
       3,
       64
     ],
-    "points_meaning": "0.25Q + 0.75W*H; field points are weights",
     "fields_by_section": {
       "A": [
         "lag_ms",
@@ -336,16 +333,19 @@
       ]
     },
     "review_min_each_line_R": 0.6,
-    "guard_multiplier": 0.5
+    "guard_multiplier": 0.5,
+    "points_meaning": "weights within section; see budget"
   },
-  "version": "6.2",
+  "version": "6.3",
   "review": {
-    "votes_per_section": 2,
+    "votes_per_component": 2,
     "incomplete_total": null,
-    "rework_cap": 59,
+    "raw_cap": null,
+    "hearing": 4,
+    "action": 3.5,
     "citation": "x@sec/pitch | y@sec/pitch",
     "required_line_prefix": "对照：",
-    "body": "number and at least 12 Han characters; staff must assess meaning"
+    "focus_card": {}
   },
   "decisions": {
     "A": [
@@ -360,5 +360,31 @@
     "D": [
       "retake"
     ]
+  },
+  "budget": {
+    "A": {
+      "locator": 2,
+      "lines": 10,
+      "take": 0,
+      "joint": 5.5
+    },
+    "B": {
+      "locator": 2,
+      "lines": 10,
+      "take": 0,
+      "joint": 5.5
+    },
+    "C": {
+      "locator": 2,
+      "lines": 10,
+      "take": 0,
+      "joint": 5.5
+    },
+    "D": {
+      "locator": 2,
+      "lines": 10,
+      "take": 0,
+      "joint": 5.5
+    }
   }
 }

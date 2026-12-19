@@ -132,9 +132,40 @@
       "pos": 0.51201667832123,
       "soffs": 0.0,
       "rate": 1.0
+    },
+    {
+      "file": "take.wav",
+      "sr": 32000,
+      "frames": 792775,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "ca7601ea47cc58f123320d381e2d82b88e82ea6c37292fa191c97ef0fe8e2bf2",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Bass_dry.wav",
+      "sr": 32000,
+      "frames": 792775,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "64cb2c63095335e0da090e362d05134669626058bff0e3e787b86a007710584e",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Kick_dry.wav",
+      "sr": 32000,
+      "frames": 792775,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "6b293b2a7dcd5b4747d2819137b13752035a05a5a125a98eeb1198f67a595773",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
     }
   ],
   "note": "原 RPP 的鼓与贝斯辅助片段比 MP3 早放约 45、56 ms。局部波形互相关的峰值接近零延迟，故三源按文件时钟同裁，MIDI 起点按实测统一后移 55 ms。原曲约 22.96、23.15 及 24.78 秒有鼓的低频瞬态。",
   "version_checks": [],
-  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。E03 辅助音先从 44100 Hz 多相重采样到 48000 Hz 再同裁，MIDI 事件另加 55 ms。"
+  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。E03 辅助音先从 44100 Hz 多相重采样到 48000 Hz 再同裁，MIDI 事件另加 55 ms。 上述转换仅适用于原录音及旧分离音。新示范均为 32 kHz、16 位 PCM，原样导出。",
+  "additional": "take.wav 是独立创作的受控合成排练混音。以 take_events.json 的 sample（32 kHz 干轨起始帧）、tick 与 nominal_end 核对；不与主录音对齐。_dry.wav 为混响前的单声道角色轨。"
 }

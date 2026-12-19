@@ -1,0 +1,974 @@
+[
+  {
+    "role": "Mallet",
+    "pitch": 64,
+    "tick": 554,
+    "sample": 17262,
+    "nominal_end": 774,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 69,
+    "tick": 554,
+    "sample": 17473,
+    "nominal_end": 774,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 76,
+    "tick": 554,
+    "sample": 17283,
+    "nominal_end": 774,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 335,
+    "sample": 10432,
+    "nominal_end": 865,
+    "gain": 1,
+    "articulation": "vowel"
+  },
+  {
+    "role": "Mallet",
+    "pitch": 64,
+    "tick": 4394,
+    "sample": 137456,
+    "nominal_end": 4614,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 71,
+    "tick": 4394,
+    "sample": 137360,
+    "nominal_end": 4614,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 76,
+    "tick": 4394,
+    "sample": 137412,
+    "nominal_end": 4614,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 4175,
+    "sample": 130595,
+    "nominal_end": 4705,
+    "gain": 1,
+    "articulation": "vowel"
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 1295,
+    "sample": 40568,
+    "nominal_end": 1825,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 69,
+    "tick": 1700,
+    "sample": 52988,
+    "nominal_end": 1925,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 5135,
+    "sample": 160321,
+    "nominal_end": 5665,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 69,
+    "tick": 5155,
+    "sample": 161171,
+    "nominal_end": 5665,
+    "gain": 1,
+    "articulation": "ring"
+  },
+  {
+    "role": "Lead",
+    "pitch": 62,
+    "tick": 2505,
+    "sample": 78213,
+    "nominal_end": 2730,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 74,
+    "tick": 2682,
+    "sample": 83743,
+    "nominal_end": 2907,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 62,
+    "tick": 6345,
+    "sample": 198347,
+    "nominal_end": 6570,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 74,
+    "tick": 6522,
+    "sample": 203881,
+    "nominal_end": 6747,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 70,
+    "tick": 71,
+    "sample": 2178,
+    "nominal_end": 258,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 71,
+    "tick": 1077,
+    "sample": 33772,
+    "nominal_end": 1244,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 64,
+    "tick": 2101,
+    "sample": 65782,
+    "nominal_end": 2247,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 70,
+    "tick": 3115,
+    "sample": 97320,
+    "nominal_end": 3256,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 74,
+    "tick": 3115,
+    "sample": 97272,
+    "nominal_end": 3299,
+    "gain": 0.77,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 76,
+    "tick": 3536,
+    "sample": 110533,
+    "nominal_end": 3683,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 76,
+    "tick": 3911,
+    "sample": 122321,
+    "nominal_end": 4051,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 4917,
+    "sample": 153766,
+    "nominal_end": 5090,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 69,
+    "tick": 5941,
+    "sample": 185731,
+    "nominal_end": 6087,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 73,
+    "tick": 6955,
+    "sample": 217356,
+    "nominal_end": 7155,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 59,
+    "tick": 7376,
+    "sample": 230638,
+    "nominal_end": 7579,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 75,
+    "tick": 8025,
+    "sample": 250681,
+    "nominal_end": 8545,
+    "gain": 1,
+    "articulation": "ring"
+  },
+  {
+    "role": "Echo",
+    "pitch": 75,
+    "tick": 8370,
+    "sample": 261680,
+    "nominal_end": 8560,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 75,
+    "tick": 11865,
+    "sample": 370755,
+    "nominal_end": 12385,
+    "gain": 1,
+    "articulation": "ring"
+  },
+  {
+    "role": "Lead",
+    "pitch": 63,
+    "tick": 8975,
+    "sample": 280411,
+    "nominal_end": 9505,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 71,
+    "tick": 9385,
+    "sample": 293161,
+    "nominal_end": 9545,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 63,
+    "tick": 12815,
+    "sample": 400329,
+    "nominal_end": 13345,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 66,
+    "tick": 13225,
+    "sample": 413268,
+    "nominal_end": 13385,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 63,
+    "tick": 10260,
+    "sample": 320747,
+    "nominal_end": 10470,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 75,
+    "tick": 9935,
+    "sample": 310407,
+    "nominal_end": 10465,
+    "gain": 1.22,
+    "articulation": "ring"
+  },
+  {
+    "role": "Lead",
+    "pitch": 63,
+    "tick": 13775,
+    "sample": 430485,
+    "nominal_end": 14305,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 75,
+    "tick": 14100,
+    "sample": 440590,
+    "nominal_end": 14325,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 70,
+    "tick": 7751,
+    "sample": 242154,
+    "nominal_end": 7893,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 63,
+    "tick": 8757,
+    "sample": 273537,
+    "nominal_end": 8928,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 71,
+    "tick": 9781,
+    "sample": 305754,
+    "nominal_end": 9967,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 75,
+    "tick": 10795,
+    "sample": 337202,
+    "nominal_end": 10939,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 11216,
+    "sample": 350630,
+    "nominal_end": 11352,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 60,
+    "tick": 11591,
+    "sample": 362293,
+    "nominal_end": 11760,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 68,
+    "tick": 12597,
+    "sample": 393811,
+    "nominal_end": 12751,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 72,
+    "tick": 12597,
+    "sample": 393654,
+    "nominal_end": 12781,
+    "gain": 0.77,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 72,
+    "tick": 13621,
+    "sample": 425631,
+    "nominal_end": 13815,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 65,
+    "tick": 14635,
+    "sample": 457321,
+    "nominal_end": 14832,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 70,
+    "tick": 15056,
+    "sample": 470445,
+    "nominal_end": 15205,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 15920,
+    "sample": 497413,
+    "nominal_end": 16145,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 59,
+    "tick": 16080,
+    "sample": 502595,
+    "nominal_end": 16225,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 16240,
+    "sample": 507386,
+    "nominal_end": 16465,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 64,
+    "tick": 15910,
+    "sample": 497108,
+    "nominal_end": 16130,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 71,
+    "tick": 15910,
+    "sample": 497324,
+    "nominal_end": 16130,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 19760,
+    "sample": 617625,
+    "nominal_end": 19985,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 59,
+    "tick": 19920,
+    "sample": 622606,
+    "nominal_end": 20065,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 20080,
+    "sample": 627655,
+    "nominal_end": 20305,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 64,
+    "tick": 19750,
+    "sample": 617196,
+    "nominal_end": 19970,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 71,
+    "tick": 19750,
+    "sample": 617331,
+    "nominal_end": 19970,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 16885,
+    "sample": 527611,
+    "nominal_end": 17165,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 64,
+    "tick": 17090,
+    "sample": 534050,
+    "nominal_end": 17315,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 20725,
+    "sample": 647771,
+    "nominal_end": 21065,
+    "gain": 1,
+    "articulation": "scoop"
+  },
+  {
+    "role": "Lead",
+    "pitch": 59,
+    "tick": 17920,
+    "sample": 560027,
+    "nominal_end": 18145,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 71,
+    "tick": 17920,
+    "sample": 560099,
+    "nominal_end": 18145,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 59,
+    "tick": 21760,
+    "sample": 679915,
+    "nominal_end": 21985,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 71,
+    "tick": 21455,
+    "sample": 670482,
+    "nominal_end": 21985,
+    "gain": 1,
+    "articulation": "ring"
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 15431,
+    "sample": 482193,
+    "nominal_end": 15633,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 66,
+    "tick": 16437,
+    "sample": 513649,
+    "nominal_end": 16610,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 70,
+    "tick": 16437,
+    "sample": 513518,
+    "nominal_end": 16621,
+    "gain": 0.77,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 75,
+    "tick": 17461,
+    "sample": 545791,
+    "nominal_end": 17600,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 61,
+    "tick": 18475,
+    "sample": 577194,
+    "nominal_end": 18632,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 64,
+    "tick": 18896,
+    "sample": 590632,
+    "nominal_end": 19090,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 64,
+    "tick": 19271,
+    "sample": 602210,
+    "nominal_end": 19451,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 72,
+    "tick": 20277,
+    "sample": 633568,
+    "nominal_end": 20428,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 21301,
+    "sample": 665769,
+    "nominal_end": 21499,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 64,
+    "tick": 22315,
+    "sample": 697366,
+    "nominal_end": 22508,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 68,
+    "tick": 22315,
+    "sample": 697214,
+    "nominal_end": 22499,
+    "gain": 0.77,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 73,
+    "tick": 22736,
+    "sample": 710608,
+    "nominal_end": 22914,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 23570,
+    "sample": 736482,
+    "nominal_end": 23654,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 23730,
+    "sample": 741466,
+    "nominal_end": 23810,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 60,
+    "tick": 23890,
+    "sample": 746545,
+    "nominal_end": 23980,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 70,
+    "tick": 23590,
+    "sample": 737342,
+    "nominal_end": 23815,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 27410,
+    "sample": 856515,
+    "nominal_end": 27685,
+    "gain": 1,
+    "articulation": "bend"
+  },
+  {
+    "role": "Mallet",
+    "pitch": 70,
+    "tick": 27430,
+    "sample": 857269,
+    "nominal_end": 27655,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 53,
+    "tick": 24590,
+    "sample": 768347,
+    "nominal_end": 24890,
+    "gain": 1,
+    "articulation": "vowel"
+  },
+  {
+    "role": "Lead",
+    "pitch": 53,
+    "tick": 28430,
+    "sample": 888600,
+    "nominal_end": 28730,
+    "gain": 1,
+    "articulation": "vowel"
+  },
+  {
+    "role": "Echo",
+    "pitch": 65,
+    "tick": 28620,
+    "sample": 894358,
+    "nominal_end": 28780,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 25540,
+    "sample": 798229,
+    "nominal_end": 25665,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 25702,
+    "sample": 803077,
+    "nominal_end": 25852,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 67,
+    "tick": 25295,
+    "sample": 790547,
+    "nominal_end": 25825,
+    "gain": 1.22,
+    "articulation": "ring"
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 29380,
+    "sample": 918161,
+    "nominal_end": 29505,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 58,
+    "tick": 29542,
+    "sample": 923144,
+    "nominal_end": 29692,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 67,
+    "tick": 29135,
+    "sample": 910430,
+    "nominal_end": 29665,
+    "gain": 1.22,
+    "articulation": "ring"
+  },
+  {
+    "role": "Mallet",
+    "pitch": 65,
+    "tick": 23111,
+    "sample": 722146,
+    "nominal_end": 23283,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 69,
+    "tick": 24117,
+    "sample": 753593,
+    "nominal_end": 24293,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 61,
+    "tick": 25141,
+    "sample": 785809,
+    "nominal_end": 25286,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 69,
+    "tick": 26155,
+    "sample": 817373,
+    "nominal_end": 26362,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 73,
+    "tick": 26155,
+    "sample": 817420,
+    "nominal_end": 26339,
+    "gain": 0.77,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 69,
+    "tick": 26576,
+    "sample": 830639,
+    "nominal_end": 26740,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 71,
+    "tick": 26951,
+    "sample": 842083,
+    "nominal_end": 27124,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 59,
+    "tick": 27957,
+    "sample": 873727,
+    "nominal_end": 28107,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 65,
+    "tick": 28981,
+    "sample": 905678,
+    "nominal_end": 29129,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Echo",
+    "pitch": 71,
+    "tick": 29995,
+    "sample": 937236,
+    "nominal_end": 30174,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Lead",
+    "pitch": 57,
+    "tick": 30416,
+    "sample": 950429,
+    "nominal_end": 30608,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 66,
+    "tick": 16150,
+    "sample": 504585,
+    "nominal_end": 16300,
+    "gain": 0.86,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 66,
+    "tick": 19990,
+    "sample": 624760,
+    "nominal_end": 20140,
+    "gain": 0.86,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 72,
+    "tick": 23830,
+    "sample": 744809,
+    "nominal_end": 23980,
+    "gain": 0.86,
+    "articulation": ""
+  },
+  {
+    "role": "Mallet",
+    "pitch": 72,
+    "tick": 27670,
+    "sample": 864749,
+    "nominal_end": 27820,
+    "gain": 0.86,
+    "articulation": ""
+  }
+]

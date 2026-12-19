@@ -1,0 +1,526 @@
+{
+  "version": "6.3",
+  "definition": "program plus all factually eligible review points, ignoring prose quality and completeness; not a formal score or model bound",
+  "tasks": {
+    "E01": {
+      "primary": 46,
+      "variants": 16,
+      "combinations": 736,
+      "rejected_midi": 80,
+      "best": {
+        "program": {
+          "prior": "propagate_3",
+          "supplement": 15,
+          "program": 6.9219,
+          "raw_upper": 6.9219,
+          "cards": 1.5625,
+          "source": 5.3594,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "propagate_3",
+          "supplement": 15,
+          "program": 6.9219,
+          "raw_upper": 6.9219,
+          "cards": 1.5625,
+          "source": 5.3594,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 15,
+          "program": 1.5625,
+          "raw_upper": 1.5625,
+          "cards": 1.5625,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "propagate_3",
+          "supplement": 0,
+          "program": 5.3594,
+          "raw_upper": 5.3594,
+          "cards": 0.0,
+          "source": 5.3594,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "E02": {
+      "primary": 31,
+      "variants": 16,
+      "combinations": 496,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "prior2_harm_1.5",
+          "supplement": 13,
+          "program": 7.0004,
+          "raw_upper": 7.0004,
+          "cards": 0.9375,
+          "source": 6.063,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "prior2_harm_1.5",
+          "supplement": 13,
+          "program": 7.0004,
+          "raw_upper": 7.0004,
+          "cards": 0.9375,
+          "source": 6.063,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 13,
+          "program": 0.9375,
+          "raw_upper": 0.9375,
+          "cards": 0.9375,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "prior2_harm_1.5",
+          "supplement": 0,
+          "program": 6.0629,
+          "raw_upper": 6.0629,
+          "cards": 0.0,
+          "source": 6.063,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "E03": {
+      "primary": 67,
+      "variants": 16,
+      "combinations": 1072,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "pulse_0.4_harm_1.5",
+          "supplement": 5,
+          "program": 8.4883,
+          "raw_upper": 8.4883,
+          "cards": 1.4062,
+          "source": 7.082,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "pulse_0.4_harm_1.5",
+          "supplement": 5,
+          "program": 8.4883,
+          "raw_upper": 8.4883,
+          "cards": 1.4062,
+          "source": 7.082,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 5,
+          "program": 1.4062,
+          "raw_upper": 1.4062,
+          "cards": 1.4062,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "pulse_0.4_harm_1.5",
+          "supplement": 0,
+          "program": 7.082,
+          "raw_upper": 7.082,
+          "cards": 0.0,
+          "source": 7.082,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "E04": {
+      "primary": 31,
+      "variants": 16,
+      "combinations": 496,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "prior_harm_4.0",
+          "supplement": 6,
+          "program": 5.3462,
+          "raw_upper": 5.3462,
+          "cards": 1.25,
+          "source": 4.0962,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "prior_harm_4.0",
+          "supplement": 6,
+          "program": 5.3462,
+          "raw_upper": 5.3462,
+          "cards": 1.25,
+          "source": 4.0962,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 6,
+          "program": 1.25,
+          "raw_upper": 1.25,
+          "cards": 1.25,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "prior_harm_4.0",
+          "supplement": 0,
+          "program": 4.0962,
+          "raw_upper": 4.0962,
+          "cards": 0.0,
+          "source": 4.0962,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "E05": {
+      "primary": 31,
+      "variants": 16,
+      "combinations": 496,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "prior2_harm_1.5",
+          "supplement": 15,
+          "program": 7.4933,
+          "raw_upper": 7.4933,
+          "cards": 1.4062,
+          "source": 6.0871,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "prior2_harm_1.5",
+          "supplement": 15,
+          "program": 7.4933,
+          "raw_upper": 7.4933,
+          "cards": 1.4062,
+          "source": 6.0871,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 15,
+          "program": 1.4062,
+          "raw_upper": 1.4062,
+          "cards": 1.4062,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "prior2_harm_1.5",
+          "supplement": 0,
+          "program": 6.0871,
+          "raw_upper": 6.0871,
+          "cards": 0.0,
+          "source": 6.0871,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "U01": {
+      "primary": 278,
+      "variants": 16,
+      "combinations": 4448,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "key1_0_0.03_84",
+          "supplement": 14,
+          "program": 7.8346,
+          "raw_upper": 7.8346,
+          "cards": 0.875,
+          "source": 6.9596,
+          "joint": 0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "key1_0_0.03_84",
+          "supplement": 14,
+          "program": 7.8346,
+          "raw_upper": 7.8346,
+          "cards": 0.875,
+          "source": 6.9596,
+          "joint": 0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "end1_-1_-1_1",
+          "supplement": 14,
+          "program": 6.875,
+          "raw_upper": 6.875,
+          "cards": 0.875,
+          "source": 6.0,
+          "joint": 0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "key1_0_0.03_84",
+          "supplement": 0,
+          "program": 6.9596,
+          "raw_upper": 6.9596,
+          "cards": 0.0,
+          "source": 6.9596,
+          "joint": 0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "U02": {
+      "primary": 86,
+      "variants": 16,
+      "combinations": 1376,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "repeat_14",
+          "supplement": 0,
+          "program": 12.4444,
+          "raw_upper": 12.4444,
+          "cards": 3.0,
+          "source": 9.4444,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "repeat_14",
+          "supplement": 0,
+          "program": 12.4444,
+          "raw_upper": 12.4444,
+          "cards": 3.0,
+          "source": 9.4444,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "fft00_prior0",
+          "supplement": 0,
+          "program": 4.4444,
+          "raw_upper": 4.4444,
+          "cards": 3.0,
+          "source": 1.4445,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "repeat_14",
+          "supplement": 0,
+          "program": 12.4444,
+          "raw_upper": 12.4444,
+          "cards": 3.0,
+          "source": 9.4444,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "U03": {
+      "primary": 104,
+      "variants": 1,
+      "combinations": 104,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "run2_-1_16",
+          "supplement": 0,
+          "program": 8.2111,
+          "raw_upper": 8.2111,
+          "cards": 0.0,
+          "source": 8.2111,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "run2_-1_16",
+          "supplement": 0,
+          "program": 8.2111,
+          "raw_upper": 8.2111,
+          "cards": 0.0,
+          "source": 8.2111,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "fft00_prior0",
+          "supplement": 0,
+          "program": 2.85,
+          "raw_upper": 2.85,
+          "cards": 0.0,
+          "source": 2.85,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "run2_-1_16",
+          "supplement": 0,
+          "program": 8.2111,
+          "raw_upper": 8.2111,
+          "cards": 0.0,
+          "source": 8.2111,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "U04": {
+      "primary": 110,
+      "variants": 1,
+      "combinations": 110,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "local4_1",
+          "supplement": 0,
+          "program": 4.2,
+          "raw_upper": 4.2,
+          "cards": 0.0,
+          "source": 4.2,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "local4_1",
+          "supplement": 0,
+          "program": 4.2,
+          "raw_upper": 4.2,
+          "cards": 0.0,
+          "source": 4.2,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "fft00_prior0",
+          "supplement": 0,
+          "program": 2.3333,
+          "raw_upper": 2.3333,
+          "cards": 0.0,
+          "source": 2.3333,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "local4_1",
+          "supplement": 0,
+          "program": 4.2,
+          "raw_upper": 4.2,
+          "cards": 0.0,
+          "source": 4.2,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "U05": {
+      "primary": 164,
+      "variants": 1,
+      "combinations": 164,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "backing0_0.35_1",
+          "supplement": 0,
+          "program": 6.0444,
+          "raw_upper": 6.0444,
+          "cards": 0.0,
+          "source": 6.0444,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "backing0_0.35_1",
+          "supplement": 0,
+          "program": 6.0444,
+          "raw_upper": 6.0444,
+          "cards": 0.0,
+          "source": 6.0444,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "backing0_0.35_1",
+          "supplement": 0,
+          "program": 6.0444,
+          "raw_upper": 6.0444,
+          "cards": 0.0,
+          "source": 6.0444,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "backing0_0.35_1",
+          "supplement": 0,
+          "program": 6.0444,
+          "raw_upper": 6.0444,
+          "cards": 0.0,
+          "source": 6.0444,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>听审工作台 · APAU 6.3</title>
+<style>:root{--ink:#162f34;--muted:#45636b;--brand:#056156;--sea:#d9efe8;--paper:#f1f4f1;--line:#d4dfdc;--card:#fff;--amber:#98511d;--sand:#fff5e5;--shadow:0 2px 3px #17363408;font-family:"Segoe UI","Microsoft YaHei UI","Noto Sans CJK SC",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.62;font-size:15px}
+*{box-sizing:border-box}
+body{margin:0}button,a,input,textarea,select{font:inherit}
+button,a{color:var(--brand);cursor:pointer;font-weight:600}
+a{text-underline-offset:.24em}
+button,.file{border:1px solid var(--line);background:white;border-radius:7px;padding:.38rem .8rem;text-decoration:none;line-height:1.6;letter-spacing:.01em}
+button:hover,button:focus-visible,.file:hover{border-color:var(--brand);background:var(--sea)}
+button.strong,button.active{background:var(--brand);border-color:var(--brand);color:white}
+button.strong:hover,button.active:hover{background:#06423f}
+button:disabled{pointer-events:none;opacity:.42}
+input,textarea,select{border:1px solid #afc4bf;background:white;border-radius:6px;color:var(--ink);padding:.44rem .55rem;max-width:100%;min-width:0}
+input[type=text],textarea{width:100%}
+input[type=file]{font-size:.87rem}
+textarea{display:block;resize:vertical;line-height:1.6}
+:focus-visible{outline:3px solid #5ebda9;outline-offset:2px}
+[hidden]{display:none!important}::placeholder{color:#687f84}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.4rem,3vw,2rem);font-weight:680;line-height:1.44;margin:.45rem 0}h2{font-size:1.27rem;line-height:1.45}h3{font-size:1.04rem}h3+p{margin-top:.4em}code,.mono,time,.tag,output{font-family:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+.wrap{max-width:1190px;margin:0 auto;padding:0 26px}
+header{background:#12373c;color:white;padding:1.4rem 0 1.7rem}
+header .eyebrow{color:#a7e5d4;font-weight:600;font-size:.81rem;letter-spacing:.10em}
+header p{color:#e0ecec;max-width:900px;font-size:.95rem}
+main.wrap{padding-top:1.2rem;padding-bottom:4rem}
+.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.split{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stack{display:grid;gap:12px;min-width:0}
+.hint{font-size:.89rem;line-height:1.65;color:var(--muted)}
+.box{padding:1.1rem 1.25rem;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);min-width:0}
+.box.alt{background:#f7faf8;box-shadow:none}
+.tag{display:inline-block;color:var(--brand);font-size:.86rem;background:var(--sea);padding:3px 9px;border-radius:6px;font-weight:bold}
+.notice{padding:10px 14px;color:var(--amber);background:var(--sand);border-radius:6px;font-size:.91rem;border-left:3px solid #c98245}
+.title{display:flex;gap:10px;align-items:baseline}
+.player{position:sticky;top:0;z-index:2;background:#e2eeea;border-bottom:1px solid #bbd6cc;padding:10px 0;box-shadow:0 3px 6px #143e3708}
+#sound{height:40px;min-width:140px;flex:1;max-width:100%}#stamp{font-size:.91rem;min-width:7em;color:var(--ink);font-weight:bold}
+#playing{color:var(--brand);font-size:.86rem;line-height:1.35}
+summary{font-weight:600;color:var(--brand);cursor:pointer}
+summary+*{margin-top:.65rem}
+.copy{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.94rem;line-height:1.75}
+.title,.copy{max-width:100%}
+label{font-weight:600;font-size:.92rem}
+.entry{font-family:Consolas,"Microsoft YaHei UI",monospace;font-size:.92rem}
+.panel{border-top:1px solid var(--line);padding-top:1rem}
+.warn{color:#9d2a1c;font-weight:600}
+.window{font-size:.88rem;text-align:left}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums;line-height:1.4}
+tbody tr:nth-child(2n){background:#f3f8f7}
+td,th{white-space:nowrap;text-align:left;padding:.44rem .66rem;border-bottom:1px solid var(--line)}
+th{background:#ebf3ee;position:sticky;top:0;z-index:1}
+tr.ctx{color:#794521;background:#fff4dc!important}
+tr.now{background:#d3f1e0!important;color:#003833}
+.scroll{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:6px}
+a:visited{color:#2c5863}
+#status{white-space:pre-line;overflow-wrap:anywhere}
+@media(max-width:720px){.wrap{padding:0 12px}.grid{grid-template-columns:1fr}.box{padding:.95rem}.player .row{gap:5px}#sound{min-width:calc(100% - 140px)}.player{position:static}.window{font-size:.84rem}}
+@media print{.player,button,input[type=file]{display:none}.box{break-inside:avoid}.scroll{max-height:none;overflow:visible}header{background:white;color:var(--ink)}header p,header .eyebrow{color:var(--ink)}}
+
+[aria-invalid=true]{border-color:#a73722;background:#fff8f5}
+</style></head><body>
+<header><div class="wrap">
+<div class="eyebrow">APAU　/　扒谱　　6.3　 ·　评阅组专用　·　含候选答案</div>
+<h1>听审工作台</h1><p>先独立记录，再对照实交成品。带前后文的播放窗只帮助定位，边界外的事件不在本段重复计分。页面不代替双人复核。</p></div></header>
+
+<div class="player"><div class="wrap stack">
+ <div class="row">
+ <audio id="sound" controls preload="metadata"></audio>
+ <output id="stamp"></output>
+ <label>速度 <select id="rate"><option value="1">1 ×</option><option value=".85">0.85 ×</option><option value=".75">0.75 ×</option><option value=".5">0.5 ×</option></select></label>
+ <label><input type="checkbox" id="loop" checked> 循环窗</label><button id="stop">暂停并回窗首</button>
+ </div><div id="playing"></div></div></div>
+
+<main class="wrap stack">
+<section class="stack box">
+<div class="split"><label>选择工单　<select id="task"></select></label><span class="tag" id="badge"></span></div>
+<h2 id="title"></h2>
+<p id="mission"></p><p id="notes" class="hint"></p>
+<div class="row" id="clips"></div>
+<div class="row" id="links"></div>
+</section>
+<section class="stack box">
+<div id="phase" class="notice"></div><div><button id="toggle" class="strong"></button></div>
+<div id="results" class="stack" hidden>
+<div class="row"><label>导入实交评分 JSON <input id="load" type="file" accept=".json"></label><button id="clear">清除交稿</button></div>
+<div id="status" class="hint" role="status"></div>
+<p class="hint">在本题解压目录运行 <code>python private/score.py submission --out result.json</code>，选择该结果。表格和高亮使用同一绝对时钟。结果中的考生正文只在本机显示。只导入评阅组自己生成的结果。</p></div>
+</section>
+<nav id="chapters" class="row"></nav>
+<section id="section" class="box stack"></section>
+<section class="box stack" id="reviewBox" hidden>
+<h2>我的独立票</h2>
+<p class="hint">只填写下面开放的项目。听辨要说明一对能听到的差别，排练要指出谁在何处会做错什么。每项写明考生引文及判断依据。不能稳定复现时选 UNKNOWN，不要猜。与另一位评阅人分别填写，不要交换意见。</p>
+<label>我的评阅代号 <input id="reviewName" type="text" autocomplete="off" maxlength="50" placeholder="使用不含姓名的唯一代号"></label>
+<div id="ballots" class="stack"></div>
+<div class="row"><button id="exportVote" class="strong">导出我的独立票</button>
+<button id="saveVote">另存草稿</button><label>恢复我的草稿 <input type="file" accept=".json" id="loadVote"></label></div>
+<div id="voteStatus" class="hint" role="status"></div>
+<p class="hint">代号和票只在本机使用。交给组织者核对两个文件，不上传到公开仓库。改稿后必须重新评阅。组织者本地运行 <code>python private/score.py submission --pair first.json second.json</code>。</p>
+</section></main>
+<script>
+"use strict";
+const $=x=>document.getElementById(x);
+function el(name,text,cls,parent){
+  const n=document.createElement(name);
+  if(text!==undefined&&text!==null)n.textContent=text;
+  if(cls)n.className=cls;
+  if(parent)parent.append(n);
+  return n;
+}
+function button(parent,label,fn,cls=''){
+  const b=el('button',label,cls,parent);b.type='button';b.onclick=fn;return b;
+}
+const sec=n=>Number(n).toFixed(3), win=w=>w[0]+'–'+w[1]+' s';
+const snd=$('sound');
+let startAt=0,stopAt=0,runToken=0,speed=1,curUrl='',playingName='',activeRow=null;
+function rewind(){
+  snd.currentTime=stopAt>0?startAt:0;
+}
+function stopAudio(){
+  runToken++;snd.pause();stopAt=0;
+}
+function setMedia(url,name){
+  stopAudio();curUrl=url;playingName=name;
+  snd.src=url;snd.defaultPlaybackRate=speed;snd.playbackRate=speed;
+  $('playing').textContent=name;
+  $('stamp').textContent='0.000 s';
+}
+async function listen(url,label,span,pre=0,post=0){
+  if(curUrl!==url)setMedia(url,label);
+  const at=++runToken;
+  snd.pause();startAt=span?Math.max(0,span[0]-pre):0;stopAt=span?span[1]+post:0;
+  const updated=()=>{
+    if(at!==runToken)return;
+    if(stopAt>0&&Number.isFinite(snd.duration)&&snd.duration>0)stopAt=Math.min(stopAt,snd.duration);
+    $('playing').textContent=label+(span?'  ·  '+sec(startAt)+'–'+sec(stopAt)+' s':'');
+  };
+  snd.onloadedmetadata=updated;updated();
+  snd.currentTime=startAt;snd.playbackRate=speed;
+  try{await snd.play();}catch(e){if(at===runToken)$('playing').textContent='播放未启动，请确认完整解压文件后使用本地音频控件。';}
+}
+snd.onerror=()=>{$('playing').textContent='无法读取 '+playingName+'，请完整解压并保留目录结构。';};
+$('rate').onchange=e=>{speed=Number(e.target.value);snd.playbackRate=speed;};
+$('stop').onclick=()=>{snd.pause();rewind();};
+function progress(){
+  $('stamp').textContent=sec(snd.currentTime)+' s';
+  if(!snd.paused&&stopAt>0&&snd.currentTime>=Math.min(stopAt,snd.duration||Infinity)-.003){
+    if($('loop').checked)rewind();else{snd.pause();snd.currentTime=Math.min(stopAt,snd.duration||stopAt);}
+  }
+  if(activeRow)activeRow(snd.currentTime);
+}
+snd.ontimeupdate=progress;
+snd.onended=()=>{if($('loop').checked){rewind();snd.play().catch(()=>{});}};
+let animating=false;
+function update(){
+  if(!snd.paused){progress();requestAnimationFrame(update);}
+  else animating=false;
+}
+snd.onplay=()=>{if(!animating){animating=true;requestAnimationFrame(update);}};
+function download(name,data,type){
+  const a=document.createElement('a'),u=URL.createObjectURL(new Blob([data],{type}));
+  a.href=u;a.download=name;document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(u),1500);
+}
+
+const tasks=[{"id":"U04","level":"L3","title":"副歌移调：哪一个长音最先失配？","notes":"忽略混音开头尚未进入目标副歌的引段。各遍从三个同音字开始，先从低于叠唱的主线往后跟。比较的是量化导唱骨架，不计颤音。把两遍首字的间隔作为一遍的长度。在每遍最后约 6 秒，取持续至少 0.75 秒的主唱音。以稳定主体定音，以该音开始处报时。试移调量用第二遍减第一遍。","mission":"制作人要复用上一遍主唱导唱谱，也想顺带复制贝斯。请核对连续两遍副歌：先拟一个固定移调量，再以长音、收尾和低声部为反证，给出分轨返工单。","tempo":null,"base":"../","hash":"15dbce195fd453c39582cbe8d250adf80c9965500ec39a5cbf846ee8418e11ad","extra":[],"media":["mix.wav"],"review":[{"letter":"A","title":"校准两遍","ask":"找两遍主唱重复句式开始处，另找各自第一次往下走的落音。报四个起点、两枚下行落音和试移调半音数。说明如何在和声中锁定同一条线。 用同一主唱轨迹试移调，再找一处主唱与叠唱下声部并非同一条线的证据。\n\nx｜7.5–10.4 秒，第一遍主唱开头至短回折（MIDI 51–69，±0.08 秒）。保护区：8.26–8.84 秒。\n\ny｜28.55–31.26 秒，第二遍主唱上方叠唱的下声部，单独出现时取该音，别把主唱算在内（MIDI 63–76，±0.08 秒）。保护区：29.12–30.83 秒。\n\n- heads_s（数值数组）：两遍第一字起点（秒）。满分误差 ±0.12，权重 6。\n- drop_s（数值数组）：两次下行落音起点（秒）。满分误差 ±0.11，权重 6。\n- drop（数值数组）：这两个落音的 MIDI，权重 4。\n- trial（数值）：建议试移调半音数，权重 2。\n\n送审至少半分值：heads_s、drop_s。须全对：trial。前提（箭头右侧各须获得至少一半）：drop ← drop_s；trial ← drop、heads_s。","mode":"双项独评","win":[7.4,31.26],"gt":"7.87 和 28.74 秒起都是三次近同音再下行，D4 到 C4、E♭4 到 D♭4。先试升一个半音。","explain":"顺着三次同音咬字到 8.69 和 29.56 秒的下行，旋律在同一音区连续；不能拿一直浮在上方的和声作对位点。第一遍主唱在 9.61 至 10.05 秒走 58、55、58。第二遍主唱对应 59、56、59，但约 30.48 至 30.92 秒叠唱下声部是 68、66、68，中间只落两格。不能拿叠唱代替主唱来算移调。28.744 秒主唱 63、叠唱 71/75；30.700 秒主唱 56、叠唱 66/68。","focus":"用同一主唱轨迹试移调，再找一处主唱与叠唱下声部并非同一条线的证据。","yes":"给出两遍对应的同音节奏、下行及人声连贯性，而非只给整段调性。 结合所抄短谱，给出一个正确的两线对照及其排练意义。 在交稿中找回两枚引文并说明其对本段决定的作用。","no":"用伴唱高八度或低音首音代替主唱，或只写升调。 若解释指向错误声部、与本段成品相反或仅复写对照行，也判否。","protection":"x 8.26–8.84 秒；y 29.12–30.83 秒","citation":"对照：x@8.69/60 | y@29.559/70","duet":{"x":{"role":"第一遍主唱开头至短回折","window":[7.5,10.4],"register":[51,69],"tolerance":0.08,"events":[[7.874,62],[8.2,62],[8.364,62],[8.69,60],[9.016,62],[9.342,60],[9.614,58],[9.831,55],[10.048,58],[10.266,60]],"track_indices":[58],"chord_index":-1,"guard":[8.26,8.84]},"y":{"role":"第二遍主唱上方叠唱的下声部，单独出现时取该音，别把主唱算在内","window":[28.55,31.26],"register":[63,76],"tolerance":0.08,"events":[[28.744,71],[29.07,71],[29.233,71],[29.559,70],[29.885,71],[30.211,70],[30.483,68],[30.7,66],[30.918,68],[31.135,71]],"track_indices":[55],"chord_index":0,"guard":[29.12,30.83]}},"addendum":"","relisten":[[7.4,11.9],[28.25,32.75]],"fields":[{"key":"heads_s","desc":"两遍第一字起点（秒）","gt":[7.874,28.744],"points":6,"tol":0.12,"needs":[],"choices":null},{"key":"drop_s","desc":"两次下行落音起点（秒）","gt":[8.69,29.559],"points":6,"tol":0.11,"needs":[],"choices":null},{"key":"drop","desc":"这两个落音的 MIDI","gt":[60,61],"points":4,"tol":null,"needs":["drop_s"],"choices":null},{"key":"trial","desc":"建议试移调半音数","gt":1,"points":2,"tol":null,"needs":["drop","heads_s"],"choices":null}],"hearing_cue":"按同音短字及下行的先后找主唱，排除高层叠唱带来的假对位。","action_example":"首句只作试移调参照，不对全曲一次提交。"},{"letter":"B","title":"查第一次失配","ask":"在两遍末六秒分别记录连续三枚长音的起点与 MIDI。以长音为单位，试移调第一次在第几个长音上与实唱不符？不把相邻短装饰音并进长音计时。 以三对长音依次验证，不用短字替换长音。指出之前仍成立的最后一对和首个失配点。\n\nx｜22.5–26.6 秒，第一遍长音区的完整主唱，包括夹在中间的短字（MIDI 53–70，±0.08 秒）。保护区：23.4–26.6 秒。\n\ny｜43.35–47.44 秒，第二遍长音区的完整主唱，同音重起要分开（MIDI 53–70，±0.08 秒）。保护区：44.26–47.44 秒。\n\n- long1_s（数值数组）：第一遍三枚长音起点（秒）。满分误差 ±0.135，权重 6。\n- long2_s（数值数组）：第二遍三枚长音起点（秒）。满分误差 ±0.135，权重 6。\n- long1（数值数组）：第一遍长音 MIDI 序列，权重 3。\n- long2（数值数组）：第二遍长音 MIDI 序列，权重 3。\n- break_no（数值）：首次失配序号，从 1 数起，均相同写 0，权重 2。\n\n送审至少半分值：long1_s、long2_s。须全对：long2、break_no。前提（箭头右侧各须获得至少一半）：long1 ← long1_s；long2 ← long2_s；break_no ← trial、long1、long2。","mode":"双项独评","win":[22.5,48.53],"gt":"两遍的三枚长音分别为 F4/D4/D4 与 F♯4/E♭4/B3。第二遍最后一音明显比前一长音低，第一遍经短音后回到原高度。","explain":"比较 23.53、24.83、26.14 秒与 44.40、45.70、47.01 秒。前两对仍差一半音，第三对失配；只取延长主体，不把中间短字或尾端下滑另算成长音。第一遍约 24.67 秒在长音前另有短 62，第二遍 45.70 秒的 63 前没有那次同音预起。保留实际字头，长音失配仍单独计算。末对为 26.135 秒的 62 和 47.005 秒的 59；不能用同刻上层的 71 代替 59。","focus":"以三对长音依次验证，不用短字替换长音。指出之前仍成立的最后一对和首个失配点。","yes":"比较两遍最后一长音相对前一长音的方向，排除短经过音与尾端滑动。 结合所抄短谱，给出一个正确的两线对照及其排练意义。 在交稿中找回两枚引文并说明其对本段决定的作用。","no":"只听到高点也升半音便接受整句复制，或用尾部最高峰代表主唱。 若解释指向错误声部、与本段成品相反或仅复写对照行，也判否。","protection":"x 23.4–26.6 秒；y 44.26–47.44 秒","citation":"对照：x@26.135/62 | y@47.005/59","duet":{"x":{"role":"第一遍长音区的完整主唱，包括夹在中间的短字","window":[22.5,26.6],"register":[53,70],"tolerance":0.08,"events":[[22.711,60],[22.874,58],[23.2,60],[23.527,65],[24.668,62],[24.831,62],[25.809,60],[25.972,63],[26.135,62]],"track_indices":[58],"chord_index":-1,"guard":[23.4,26.6]},"y":{"role":"第二遍长音区的完整主唱，同音重起要分开","window":[43.35,47.44],"register":[53,70],"tolerance":0.08,"events":[[43.581,61],[43.744,59],[44.07,61],[44.396,66],[45.7,63],[46.679,61],[46.842,61],[47.005,59]],"track_indices":[58],"chord_index":-1,"guard":[44.26,47.44]}},"addendum":"","relisten":[[22.5,27.5],[43.35,48.53]],"fields":[{"key":"long1_s","desc":"第一遍三枚长音起点（秒）","gt":[23.527,24.831,26.135],"points":6,"tol":0.135,"needs":[],"choices":null},{"key":"long2_s","desc":"第二遍三枚长音起点（秒）","gt":[44.396,45.7,47.005],"points":6,"tol":0.135,"needs":[],"choices":null},{"key":"long1","desc":"第一遍长音 MIDI 序列","gt":[65,62,62],"points":3,"tol":null,"needs":["long1_s"],"choices":null},{"key":"long2","desc":"第二遍长音 MIDI 序列","gt":[66,63,59],"points":3,"tol":null,"needs":["long2_s"],"choices":null},{"key":"break_no","desc":"首次失配序号，从 1 数起，均相同写 0","gt":3,"points":2,"tol":null,"needs":["trial","long1","long2"],"choices":null}],"hearing_cue":"跟完三个延长主体，排除较早的短咬字与持续音尾端的滑动。","action_example":"第三个长音单独改写，不把高八度叠唱移给主唱。"},{"letter":"C","title":"贝斯另审","ask":"仅比较每遍开头 4 秒内的独立有调低音。报两处状态及各自首个低音的起点。说明是否能按主唱的移调量同步复制贝斯。 分清有音高的低音重拨和上方叠唱重起，解释两者为何不能相互代填。\n\nx｜30.95–34.15 秒，第二遍开头延伸到下一组的独立低音（MIDI 29–46，±0.08 秒）。保护区：31.21–31.95 秒。\n\ny｜30.95–34.15 秒，上方叠唱中较低的一线，单独出现时取该音（MIDI 60–78，±0.08 秒）。保护区：31.21–31.95 秒。\n\n- low（枚举数组）：按两遍顺序，选有独立线或无独立线，选 有独立线 / 无独立线，权重 6。\n- low_s（数值数组）：两遍首音秒数，无独立线的位置填 null。满分误差 ±0.135，权重 6。\n- bass_plan（枚举）：贝斯处理，选 照抄 / 另写，权重 4。\n\n送审至少半分值：low、low_s。须全对：bass_plan。前提（箭头右侧各须获得至少一半）：low ← heads_s；low_s ← heads_s；bass_plan ← low、low_s。","mode":"双项独评","win":[7.68,34.15],"gt":"第一遍头四秒没有能持续跟出的独立贝斯线。第二遍首拍即出现 D♭ 类低音和切分，需另写。无独立线不等于所有低频消失。","explain":"对听 7.87–11.87 与 28.74–32.74 秒；前者有低区声响却没有后者的有调重起，不能把导唱的移调量直接用于贝斯。31.35 秒低音 37 与叠唱下线 71 一同进入，31.68 秒叠唱重起而低音没重拨。贝斯不能照抄高声部的切分。","focus":"分清有音高的低音重拨和上方叠唱重起，解释两者为何不能相互代填。","yes":"说明第一遍的低区声响不能提供相同低音节奏，第二遍能听到低声收放重起。 结合所抄短谱，给出一个正确的两线对照及其排练意义。 在交稿中找回两枚引文并说明其对本段决定的作用。","no":"将无独立线写为静音，或从主唱升调推出贝斯也能复制。 若解释指向错误声部、与本段成品相反或仅复写对照行，也判否。","protection":"x 31.21–31.95 秒；y 31.21–31.95 秒","citation":"对照：x@31.353/37 | y@31.679/71","duet":{"x":{"role":"第二遍开头延伸到下一组的独立低音","window":[30.95,34.15],"register":[29,46],"tolerance":0.08,"events":[[31.027,35],[31.353,37],[32.331,37],[32.494,37],[33.472,37],[33.635,40],[33.961,35]],"track_indices":[34],"chord_index":0,"guard":[31.21,31.95]},"y":{"role":"上方叠唱中较低的一线，单独出现时取该音","window":[30.95,34.15],"register":[60,78],"tolerance":0.08,"events":[[31.135,71],[31.353,71],[31.679,71],[31.842,71],[32.168,70],[32.494,71],[33.961,73]],"track_indices":[55],"chord_index":0,"guard":[31.21,31.95]}},"addendum":"","relisten":[[7.54,12.2],[28.42,33.08]],"fields":[{"key":"low","desc":"按两遍顺序，选有独立线或无独立线","gt":["无独立线","有独立线"],"points":6,"tol":null,"needs":["heads_s"],"choices":["有独立线","无独立线"]},{"key":"low_s","desc":"两遍首音秒数，无独立线的位置填 null","gt":[null,28.744],"points":6,"tol":0.135,"needs":["heads_s"],"choices":null},{"key":"bass_plan","desc":"贝斯处理","gt":"另写","points":4,"tol":null,"needs":["low","low_s"],"choices":["照抄","另写"]}],"hearing_cue":"从无独立轮廓的低频和后段有调切分之间区分是否有新低音线。","action_example":"贝斯另写第二段，不按移调后的唱线复制。"},{"letter":"D","title":"写出实际改法","ask":"算出末枚长音的实唱差值（第二遍减第一遍）和修订量（第二遍减已试移调的草稿），单位为半音，升正降负。分别给主唱处理方案和第二遍末长音的校音采样时间。 只根据混音分出同一时段的两条叠唱。逐次说明上下关系；用 B 的末长音验证主唱归属。若被遮住，注明不确定的字头和原因，不靠八度猜主唱。\n\nx｜45.51–47.35 秒，叠唱下声部，只取叠唱中较低的音，不取主唱（MIDI 64–74，±0.08 秒）。保护区：45.51–47.35 秒。\n\ny｜45.51–47.35 秒，叠唱上声部，与 x 同窗；同音再咬字也记（MIDI 68–80，±0.08 秒）。保护区：45.51–47.35 秒。\n\n- tail_delta（数值）：实唱半音差，权重 4。\n- edit_delta（数值）：对已移调稿再改的半音数，权重 4。\n- check_s（数值）：第二遍尾长音中段取样时刻（秒）。满分误差 ±0.29，权重 4。\n- vocal_plan（枚举）：主唱处理，选 整句平移 / 局部重写 / 整句作废，权重 4。\n\n送审至少半分值：edit_delta、check_s。须全对：tail_delta、edit_delta、vocal_plan。前提（箭头右侧各须获得至少一半）：tail_delta ← long1、long2；edit_delta ← tail_delta、trial；vocal_plan ← break_no、edit_delta、check_s。","mode":"双项独评","win":[43.4,48.34],"gt":"第一遍末音 62，复制上移后是 63；第二遍实际要 59，即实唱差 −3、对草稿再降 4。约 47.56 秒可核。","explain":"以升半音作主唱底稿，只重写确认失配的尾音并逐个复核相邻短字；直接把已移调的草稿再降三个半音会得到 60，仍高一个半音。44.40 秒的低音 35 和叠唱高音 78 到 47.00 秒变成 32 和 71。末处上层的 71 不应代替主唱的 59。45.700 秒下/上是 71/75；46.679、46.842 秒两次为 70/73；47.005 秒到 66/71。最下方主唱是 59。把 71 写在下线与 66 写在上线，会颠倒分工；等音异名不改变这三个实际音高。","focus":"只根据混音分出同一时段的两条叠唱。逐次说明上下关系；用 B 的末长音验证主唱归属。若被遮住，注明不确定的字头和原因，不靠八度猜主唱。","yes":"明确区分两个参照系，说明先移调再局部改末音，并回查相邻短音或分句。 结合所抄短谱，给出一个正确的两线对照及其排练意义。 在交稿中找回两枚引文并说明其对本段决定的作用。 逐次分开叠唱上下声部并指出主唱在它们下方；若混音不足以分辨，转仲裁。","no":"把 −3 直接施加到已升半音的稿件，或断言前面每个装饰音必定都相同。 若解释指向错误声部、与本段成品相反或仅复写对照行，也判否。","protection":"x 45.51–47.35 秒；y 45.51–47.35 秒","citation":"对照：x@47.005/66 | y@47.005/71","duet":{"x":{"role":"叠唱下声部，只取叠唱中较低的音，不取主唱","window":[45.51,47.35],"register":[64,74],"tolerance":0.08,"events":[[45.7,71],[46.679,70],[46.842,70],[47.005,66]],"track_indices":[55],"chord_index":0,"guard":[45.51,47.35]},"y":{"role":"叠唱上声部，与 x 同窗；同音再咬字也记","window":[45.51,47.35],"register":[68,80],"tolerance":0.08,"events":[[45.7,75],[46.679,73],[46.842,73],[47.005,71]],"track_indices":[55],"chord_index":-1,"guard":[45.51,47.35]}},"addendum":"","relisten":[[25.51,27.45],[46.38,48.32]],"fields":[{"key":"tail_delta","desc":"实唱半音差","gt":-3,"points":4,"tol":null,"needs":["long1","long2"],"choices":null},{"key":"edit_delta","desc":"对已移调稿再改的半音数","gt":-4,"points":4,"tol":null,"needs":["tail_delta","trial"],"choices":null},{"key":"check_s","desc":"第二遍尾长音中段取样时刻（秒）","gt":47.565,"points":4,"tol":0.29,"needs":[],"choices":null},{"key":"vocal_plan","desc":"主唱处理","gt":"局部重写","points":4,"tol":null,"needs":["break_no","edit_delta","check_s"],"choices":["整句平移","局部重写","整句作废"]}],"hearing_cue":"两路叠唱各有同音重起；最下方主唱另有延长，不能把三个层位混作一条。","action_example":"对已上移草稿再降四个半音，别把原唱差值直接套给草稿。"}],"worksheet":"独立核听.csv"}];
+let which=0,segment=0,second=false,submission=null,product='submitted',ticksSeen=[];
+const ctx=() => tasks[which];
+function path(name){
+  const d=ctx();
+  return d.base+(d.extra.includes(name)?'private/':'input/')+name;
+}
+function clip(parent,name,w,label,pre=0,post=0){
+  button(parent,'▶ '+label+(w?'   '+win(w):''),
+    ()=>listen(path(name),name,w,pre,post),'window');
+}
+function rowEvent(e){
+  return e.track+'@'+e.tick+'/'+e.pitch;
+}
+function listing(d,r,view){
+  const sub=submission?.rows?.[r.letter];
+  if(view==='submitted')return sub?.context?.events||[];
+  if(!d.events)return [];
+  const [a,b]=d.ticks.slice(segment,segment+2);
+  return d.events[view].filter(([,t])=>t>=Math.max(0,a-480)&&t<Math.min(d.ticks[4],b+480)).map(([ch,t,n])=>{
+    const owner='ABCD'[Math.max(0,Math.min(3,d.ticks.filter(q=>q<=t+12).length-1))];
+    return {track:d.parts[ch],tick:t,pitch:n,owner,context:owner!==r.letter,seconds:t*60/(480*d.tempo)};
+  }).sort((x,y)=>x.tick-y.tick||x.track.localeCompare(y.track)||x.pitch-y.pitch);
+}
+function showProduct(d,r,box){
+  const sub=submission?.rows?.[r.letter];
+  const products=el('div',null,'row',box);
+  for(const [value,label] of [['submitted','本次实交'],['ref','候选参考'],['draft','原始草稿']]){
+    if(value==='draft'&&!d.events)continue;
+    const b=button(products,label,()=>{product=value;renderSection();},value===product?'active':'');
+    if(value==='submitted'&&!sub)b.disabled=true;
+  }
+  if(product==='submitted'&&!sub){
+    el('p','未导入本题实交结果。不会把候选参考当成考生交稿。','notice',box);return;
+  }
+  if(product!=='submitted')el('p',product==='draft'?'这里展示的是题给草稿，不是交稿。':'这里展示的是候选参考，未获真人签认，不是实交。','notice',box);
+  if(d.events){
+    const ev=listing(d,r,product);
+    el('p','同一绝对窗：'+win(r.win)+' · '+d.parts.join(' / ')+'　浅橙色只作上下文；以“归段”为准。点击事件听前后各一拍。','hint',box);
+    if(product==='submitted'&&sub.context_facts?.length){
+      for(const f of sub.context_facts){
+        el('p',f.token+(f.within_context?' 在实交中，归 '+f.owner+' 段。':' 在本窗未找到，查完整交稿及否定语境。'),f.within_context?'hint':'notice',box);
+      }
+    }
+    const scroll=el('div',null,'scroll',box),table=el('table',null,'',scroll);
+    const head=el('tr',null,'',el('thead',null,'',table));
+    for(const name of ['绝对 tick','秒','轨','音高','归段','用途'])el('th',name,'',head);
+    const body=el('tbody',null,'',table);
+    for(const e of ev){
+      const tr=el('tr',null,e.context?'ctx':'',body);
+      const td=el('td',null,'',tr),beat=60/d.tempo;
+      button(td,String(e.tick),()=>listen(path('mix.wav'),'mix.wav',[e.seconds,e.seconds+beat],beat),'window mono');
+      for(const v of [sec(e.seconds),e.track,e.pitch,e.owner,e.context?'只作前后文':'本段'])el('td',String(v),'',tr);
+      ticksSeen.push([tr,e.seconds]);
+    }
+    if(ev.length===0)el('p','这一窗未列出起音。','hint',box);
+  }else{
+    const data=product==='submitted'?sub.submitted_lines:r.duet;
+    // Show the actual submitted fields separately. A missing answer must
+    // never silently fall back to a reference value.
+    const fields=r.fields?[...r.fields]:[];
+    if(r.q_reuse)fields.push({key:'q_reuse',desc:'Q 组复用决定',gt:r.q_reuse});
+    const submitted=product==='submitted';
+    if(fields.length){
+      const tab=el('table',null,'',el('div',null,'scroll',box));
+      const head=el('tr',null,'',el('thead',null,'',tab));
+      for(const v of ['字段','对象',submitted?'实交值':'候选值',submitted?'得分率':'容差'])el('th',v,null,head);
+      const body=el('tbody',null,'',tab);
+      for(const f of fields){
+        const raw=submitted?sub.submitted_fields?.[f.key]:f.gt;
+        const last=submitted?(f.key==='q_reuse'?(sub.pair_decisions?.Q?'Q 决定成立':'Q 未成立'):(sub.factors?.[f.key]??'—')):(f.tol?'±'+f.tol:'精确');
+        const tr=el('tr',null,'',body);
+        for(const z of [f.key,f.desc,raw==null?'未提交':JSON.stringify(raw),last])el('td',String(z),null,tr);
+      }
+    }
+    if(submitted&&sub.bars){
+      for(const xy of 'xy')el('p','P 组 '+xy+'　'+Object.entries(sub.bars[xy]).map(([n,x])=>'第 '+n+' 小节 '+(x?'✓':'未通过')).join(' / '),'hint',box);
+      el('p','P 决定 '+(sub.pair_decisions.P?'✓':'未通过')+'　Q 决定 '+(sub.pair_decisions.Q?'✓':'未通过')+'　两组与唱线 C2 '+(sub.contrast_established?'✓':'未通过'),'notice',box);
+    }
+    for(const line of 'xy'){
+      const notes=product==='submitted'?data?.[line]:data[line].events;
+      const formatted=Array.isArray(notes)?notes.map(e=>Array.isArray(e)?e.join('/'):'?').join('  ·  '):'未提交';
+      el('p',line+'　'+formatted,'copy mono',box);
+    }
+  }
+  if(product==='submitted'){
+    const p=el('details',null,'',box);
+    el('summary','本段正文与计分引文 · '+sub.evidence,null,p);
+    el('p',sub.report_section||'未填写','copy',p);
+    if(sub.focus_time_hints){
+      const h=sub.focus_time_hints;
+      el('p',h.card+' · 待回读原文的时间数字：x '+(h.x.join('、')||'未识别')+'；y '+(h.y.join('、')||'未识别')+'。仅帮助定位，不能据此判对错。','hint',p);
+    }
+    el('p',sub.evidence_note||'','hint',p);
+    el('p','程序 '+sub.program+' 分。听辨：'+sub.review?.hearing?.verdict+'，排练：'+sub.review?.action?.verdict,'hint',box);
+  }
+}
+function renderSection(){
+  ticksSeen=[];const d=ctx(),r=d.review[segment];
+  const parent=$('section');parent.replaceChildren();
+  for(const [i,b] of Array.from($('chapters').children).entries())b.classList.toggle('active',i===segment);
+  const heading=el('div',null,'title',parent);
+  el('span',r.letter,'tag',heading);el('h2',r.title,null,heading);
+  el('p',r.ask.split('\n\n**彩排**')[0],'copy',parent);
+  const row=el('div',null,'row',parent);
+  clip(row,'mix.wav',r.win,'主录音'+(d.events?' · 含前后拍':''));
+  for(const name of ['stage.wav','bed.wav']){
+    if(d.media.includes(name))clip(row,name,r.win,name+(d.id==='U05'?' · 同秒未校时':''));
+  }
+  if(r.duet)for(const s of 'xy'){
+    const spec=r.duet[s];clip(row,'mix.wav',spec.window,'短谱 '+s);
+  }
+  if(second&&r.relisten){
+    const revisit=el('div',null,'row',parent);
+    for(const w of r.relisten){
+      clip(revisit,'mix.wav',w,'对比复听');
+      if(d.id==='U05'){
+        const moved=w.map(s=>+(s+1.259796).toFixed(6));
+        clip(revisit,'bed.wav',moved,'伴奏原时钟 · 按候选偏移');
+      }
+    }
+  }else if(d.id==='U05'&&r.letter==='A'){
+    for(const a of [6,80,147])clip(row,'mix.wav',[a,a+3],'校时');
+  }
+  if(second&&d.id==='E03')for(const file of ['bass.wav','drums.wav']){
+    if(d.media.includes(file))clip(row,file,r.win,file);
+  }
+  if(second&&d.id==='E04')for(const f of ['stage_A_dry.wav','stage_B_dry.wav'])clip(row,f,r.win,f);
+  if(second)showProduct(d,r,el('div',null,'box alt stack',parent));
+  if(r.cards?.length){
+    const cardbox=el('div',null,'stack panel',parent);
+    el('h3','彩排对照 · take.wav 的独立时钟',null,cardbox);
+    el('p',r.take_goal,'hint',cardbox);
+    for(const card of r.cards){
+      const item=el('div',null,'box alt stack',cardbox);
+      el('h3',card.id+' · '+card.label+(r.focus_card===card.id?'　/ 听辨卡':''),null,item);
+      const cols=el('div',null,'grid',item);
+      for(const [j,s] of card.sides.entries()){
+        const xy='xy'[j],col=el('div',null,'stack',cols),row=el('div',null,'row',col);
+        const beat=60/d.take_bpm;
+        clip(row,'take.wav',s.window,xy);
+        button(row,'带前后文',()=>listen(path('take.wav'),'take.wav',s.window,beat,beat),'window');
+        if(s.window[0]!==s.probe[0]||s.window[1]!==s.probe[1])clip(row,'take.wav',s.probe,'仅判定区');
+        el('p',s.roles.join(' / ')+'　判定区 '+win(s.probe),'hint',col);
+        if(second){
+          const stems=el('div',null,'row',col);
+          for(const role of s.roles)clip(stems,role+'_dry.wav',s.window,role+' 干轨',beat,beat);
+          const pair=product==='submitted'?submission?.rows?.[r.letter]?.submitted_cards?.[card.id]?.[xy]:product==='ref'?s:null;
+          if(product==='submitted'&&submission){
+            const result=submission.rows[r.letter].cards?.[card.id]?.[xy];
+            if(result)el('p',result.status!=='OK'?'缺项或格式需核对':('逐轨起音与状态：'+Object.entries(result.by_role).map(([role,x])=>role+(x?' ✓':' 未通过')).join(' / ')+(result.order_ok?'':' · 先后不符，整边不计分')),'hint',col);
+          }
+          if(pair){
+            const v=Array.isArray(pair.notes)?pair.notes.map(n=>Array.isArray(n)?n.join(' / '):'?').join('；'):'格式待查';
+            el('p',(product==='submitted'?'实交':'参考')+'：'+(v||'无新起')+'。'+Object.entries(pair.states||{}).map(([k,state])=>k+' '+state).join('；'),'copy',col);
+          }
+        }
+      }
+    }
+  }
+  if(second){
+    const details=el('details',null,'box alt',parent);
+    el('summary','展开候选解释与评阅重点（非签认）',null,details);
+    el('p',r.gt+r.explain+r.addendum+'\n\n'+(r.take_reference||'')+'\n\n'+r.citation+'\n\n'+r.protection,'copy',details);
+    el('p','听辨 4 分 · '+r.focus+' '+r.yes+' '+r.hearing_cue+'\n排练取舍 3.5 分 · '+r.action_example+' 也接受能说明相同后果的其他表述。\n否例：'+r.no,'copy',details);
+  }
+}
+let voteDirty=false;
+const tickets=new Map();
+function abandon(){
+  if(voteDirty&&!confirm('此操作会清空尚未保存的独立票。仍要继续吗？'))return false;
+  voteDirty=false;
+  return true;
+}
+window.onbeforeunload=e=>{if(voteDirty){e.preventDefault();e.returnValue='';}};
+$('reviewBox').oninput=()=>{voteDirty=true;$('voteStatus').textContent='内容已更改，切换前请另存或导出。';};
+function ballots(){
+  tickets.clear();
+  $('reviewName').value='';$('voteStatus').textContent='';
+  const box=$('ballots');box.replaceChildren();$('reviewBox').hidden=true;
+  if(!submission||!second||!['PENDING_REVIEW','REWORK'].includes(submission.status))return;
+  for(const k of 'ABCD'){
+    const z=submission.rows[k];
+    if(!z.report_section)continue;
+    const todo=[['hearing','听辨 · 4 分'],['action','排练 · 3.5 分']].filter(([n])=>z.review?.[n]?.verdict==='PENDING');
+    if(!todo.length)continue;
+    const panel=el('div',null,'box alt stack',box),row=el('div',null,'row',panel);
+    el('h3',k+'　'+ctx().review['ABCD'.indexOf(k)].title,'',row);
+    button(row,'回听本段',()=>{segment='ABCD'.indexOf(k);product='submitted';renderSection();$('section').scrollIntoView();});
+    el('p',z.report_section,'copy',panel);
+    const lines=el('div',null,'grid',panel);
+    for(const [n,title] of todo){
+      const area=el('div',null,'stack',lines);
+      const label=el('label',title,null,area);
+      const pick=el('select',null,null,area);
+      for(const [value,name]of [['','待选择'],['TRUE','TRUE · 同意'],['FALSE','FALSE · 不同意'],['UNKNOWN','UNKNOWN · 需仲裁']]){
+        const op=el('option',name,null,pick);op.value=value;
+      }
+      label.htmlFor=pick.id='vote'+k+n;
+      const why=el('textarea',null,null,area);why.placeholder=n==='hearing'?'实交引文、时点与可复听差别':'实交引文、排练影响与反例';
+      why.setAttribute('aria-label',k+' '+title+' 的理由');why.rows=3;why.maxLength=3000;
+      tickets.set(k+n,{k,n,pick,why});
+    }
+  }
+  $('reviewBox').hidden=!tickets.size;
+}
+function voteForm(draft=false){
+  if(!tickets.size||!submission)throw Error('先导入未评的本次评分结果。');
+  const name=$('reviewName').value.trim();
+  if(!draft&&!name)throw Error('请填写自己的评阅代号。');
+  const votes={};
+  for(const {k,n,pick,why}of tickets.values()){
+    const vote=pick.value,reason=why.value.trim();
+    if(!draft&&(!['TRUE','FALSE','UNKNOWN'].includes(vote)||!reason))throw Error(k+' 段 '+(n==='hearing'?'听辨':'排练')+' 尚缺票或理由。');
+    if(!votes[k])votes[k]={};
+    votes[k][n]={vote,reason};
+  }
+  return {kind:'APAU-6.3-'+(draft?'draft':'independent'),binding:submission.binding,reviewer:name,votes};
+}
+function storeVote(draft){
+  try{
+    const obj=voteForm(draft),slug=obj.reviewer.replace(/[^A-Za-z0-9_-]/g,'').slice(0,40)||'review';
+    const file=ctx().id+'-'+slug+'-'+(draft?'草稿':'独立票')+'.json';
+    download(file,JSON.stringify(obj,null,2),'application/json');
+    $('voteStatus').textContent=draft?'已请求下载草稿。不能拿草稿直接计分。':'已请求下载本次独立票。交给组织者保存原票，不要发给另一位评阅人。';
+    voteDirty=false;
+  }catch(e){$('voteStatus').textContent=e.message;}
+}
+$('exportVote').onclick=()=>storeVote(false);
+$('saveVote').onclick=()=>storeVote(true);
+$('loadVote').onchange=async e=>{
+  const file=e.target.files[0];if(!file)return;
+  try{
+    if(file.size>1048576)throw Error('草稿文件过大。');
+    const obj=JSON.parse(await file.text());
+    if(!submission||obj.kind!=='APAU-6.3-draft'||JSON.stringify(obj.binding)!==JSON.stringify(submission.binding)||
+       typeof obj.reviewer!=='string'||Array.from(tickets.values()).some(({k,n})=>{
+          const r=obj.votes?.[k]?.[n];return typeof r?.reason!=='string'||!['','TRUE','FALSE','UNKNOWN'].includes(r.vote);
+       }))throw Error('草稿与本次评分键或交稿不匹配。');
+    if(!abandon())return;
+    $('reviewName').value=obj.reviewer;
+    for(const {k,n,pick,why}of tickets.values()){
+      const entry=obj.votes[k][n];pick.value=entry.vote;why.value=entry.reason;
+    }
+    $('voteStatus').textContent='已恢复。完成后请导出正式独立票。';
+  }catch(error){$('voteStatus').textContent=error.message;}
+  e.target.value='';
+};
+
+
+function refresh(){
+  stopAudio();
+  const d=ctx();
+  $('task').value=d.id;$('title').textContent=d.title;
+  $('mission').textContent=d.mission;
+  $('badge').textContent=d.id+' · '+d.level;
+  $('notes').textContent=d.notes+(d.take_notes?'　彩排：'+d.take_notes:'');
+  $('phase').textContent=second?'对照阶段 · 请各自保留未改动的初录。回看实交谱和必要干轨。':'首轮请单发不含答案的 listener 包。这一工作台含候选答案；首听记录锁定前只打开独立首听页。';
+  $('toggle').textContent=second?'返回独立核听':'两份记录已锁定，进入对照';
+  $('results').hidden=!second;$('status').textContent=submission?'已导入 '+d.id+' · '+submission.status+' · 报告指纹 '+submission.binding.submission['report.md']?.slice(0,12):'未导入实交';
+  $('clips').replaceChildren();$('chapters').replaceChildren();$('links').replaceChildren();
+  for(const name of d.media)if(!d.extra.includes(name))clip($('clips'),name,null,name);
+  for(const [i,r] of d.review.entries())button($('chapters'),r.letter+' · '+r.title,()=>{stopAudio();segment=i;renderSection();});
+  const links=[[d.base+'input/prompt.md','完整题面'],[d.base+'private/混音首听.html','独立首听页'],[d.base+'private/独立核听.csv','本题空白核听表']];
+  if(second)links.push([d.base+'private/验收.md','验收手册'],[d.base+'private/复核记录.csv','评阅记录']);
+  for(const [href,title]of links){
+    const a=el('a',title,'', $('links'));a.href=href;a.target='_blank';a.rel='noopener';
+  }
+  setMedia(path('mix.wav'),'mix.wav');
+  renderSection();ballots();
+}
+activeRow=time=>{
+  const main=/^(mix|stage|stage_A_dry|stage_B_dry|bass|drums)\.wav$/.test(playingName);
+  for(const [tr,t] of ticksSeen)tr.classList.toggle('now',main&&time>=t&&time<t+.09);
+};
+for(const t of tasks){
+  const opt=el('option',t.id+' · '+t.title,null,$('task'));opt.value=t.id;
+}
+$('task').onchange=e=>{
+  if(!abandon()){$('task').value=ctx().id;return;}
+  which=tasks.findIndex(t=>t.id===e.target.value);segment=0;second=false;submission=null;product='submitted';refresh();
+};
+$('toggle').onclick=()=>{if(!abandon())return;second=!second;product='submitted';refresh();};
+$('clear').onclick=()=>{if(!abandon())return;submission=null;product='submitted';refresh();};
+function acceptResult(obj){
+  const d=ctx();
+  if(obj?.id!==d.id||obj.version!=='6.3'||obj.binding?.key!==d.hash||!obj.binding?.submission||
+     Array.from('ABCD').some(k=>!obj.rows?.[k]||(d.events&&!Array.isArray(obj.rows[k]?.context?.events))))
+    throw Error('题号、评分键指纹或事件表不匹配。请使用当前版本的 --out 结果。');
+  if(!abandon())return;
+  submission=obj;product='submitted';refresh();
+}
+$('load').onchange=async e=>{
+  const file=e.target.files[0];if(!file)return;
+  try{
+    if(file.size>10*1024*1024)throw Error('结果过大，请检查文件。');
+    acceptResult(JSON.parse((await file.text()).replace(/^\uFEFF/,'')));
+  }catch(error){$('status').textContent=error.message+(submission?' 仍显示上一次导入的交稿。':'');}
+  e.target.value='';
+};
+refresh();
+
+</script></body></html>

@@ -123,9 +123,40 @@
       "pos": 7.71653939168754,
       "soffs": 0.0,
       "rate": 1.0
+    },
+    {
+      "file": "take.wav",
+      "sr": 32000,
+      "frames": 841644,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "2607bc704d9776e500f2ff11850c9b4942d099c64a95d0de64700c116439d2d2",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Gtr_dry.wav",
+      "sr": 32000,
+      "frames": 841644,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "f37da458bdd8c8cd6cefa010cbb244c61629d40f3e7fb3c9d992bab155af9b5d",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Voice_dry.wav",
+      "sr": 32000,
+      "frames": 841644,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "d6cc4b8e228da71dd0e51cee6edfe62dff5642ebb0d55153c2644190c9e327dd",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
     }
   ],
   "note": "带唱与伴奏的共用波形成分相差约 6.667 ms，制题时对伴奏取晚 294 帧的同位置。原曲约 74.80、75.91、76.46 秒见 74、71、76 附近的上音成分。",
   "version_checks": [],
-  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。"
+  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。 上述转换仅适用于原录音及旧分离音。新示范均为 32 kHz、16 位 PCM，原样导出。",
+  "additional": "take.wav 是独立创作的受控合成排练混音。以 take_events.json 的 sample（32 kHz 干轨起始帧）、tick 与 nominal_end 核对；不与主录音对齐。_dry.wav 为混响前的单声道角色轨。"
 }

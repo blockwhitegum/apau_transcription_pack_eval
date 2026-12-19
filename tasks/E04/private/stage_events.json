@@ -1,0 +1,128 @@
+[
+  {
+    "role": "B",
+    "pitch": 65,
+    "tick": 0,
+    "sample": 159,
+    "nominal_end": 3130,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "B",
+    "pitch": 65,
+    "tick": 3840,
+    "sample": 187249,
+    "nominal_end": 4770,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "A",
+    "pitch": 65,
+    "tick": 4800,
+    "sample": 234212,
+    "nominal_end": 5260,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "B",
+    "pitch": 65,
+    "tick": 5280,
+    "sample": 257717,
+    "nominal_end": 5660,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "A",
+    "pitch": 65,
+    "tick": 5680,
+    "sample": 277190,
+    "nominal_end": 7570,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "B",
+    "pitch": 65,
+    "tick": 7600,
+    "sample": 370628,
+    "nominal_end": 9500,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "A",
+    "pitch": 65,
+    "tick": 9520,
+    "sample": 464437,
+    "nominal_end": 10060,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "B",
+    "pitch": 65,
+    "tick": 10080,
+    "sample": 491719,
+    "nominal_end": 10300,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "A",
+    "pitch": 65,
+    "tick": 10320,
+    "sample": 503338,
+    "nominal_end": 12640,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "A",
+    "pitch": 65,
+    "tick": 13200,
+    "sample": 643883,
+    "nominal_end": 14400,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "B",
+    "pitch": 65,
+    "tick": 13200,
+    "sample": 644031,
+    "nominal_end": 14400,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "B",
+    "pitch": 65,
+    "tick": 15120,
+    "sample": 737564,
+    "nominal_end": 16980,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "A",
+    "pitch": 65,
+    "tick": 17040,
+    "sample": 831179,
+    "nominal_end": 18750,
+    "gain": 1.19,
+    "articulation": "vowel"
+  },
+  {
+    "role": "B",
+    "pitch": 65,
+    "tick": 18960,
+    "sample": 924743,
+    "nominal_end": 19200,
+    "gain": 1.19,
+    "articulation": "vowel"
+  }
+]

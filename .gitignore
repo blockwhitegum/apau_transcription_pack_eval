@@ -22,3 +22,14 @@ submission/
 submissions/
 reviews.json
 *.reapeaks
+# Never publish working ballots or listening logs.
+result.json
+result-*.json
+first.json
+second.json
+*-listen-draft.json
+*-listening-*.csv
+*-独立票.json
+*-草稿.json
+*-draft.json
+*.xlsx.inspect.ndjson

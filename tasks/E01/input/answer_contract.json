@@ -11,10 +11,10 @@
   },
   "evidence_per_section": 7.5,
   "review_mode": {
-    "A": "听音",
-    "B": "文本",
-    "C": "听音",
-    "D": "文本"
+    "A": "双项独评",
+    "B": "双项独评",
+    "C": "双项独评",
+    "D": "双项独评"
   },
   "time_origin": "first WAV frame",
   "max_bytes_per_file": 1048576,
@@ -40,21 +40,27 @@
   "all_parts_nonempty": true,
   "tempo_tolerance_bpm": 0.02,
   "scoring": {
-    "repair_max_per_section": 12.5,
-    "ready_if_distance_zero": 5,
-    "ready_if_one_noncritical": 2.5,
-    "review_max_distance": 1,
-    "whole_beat_rest": 480,
-    "early_zone_ticks": 12
+    "net": 2.5,
+    "preserve": 0.75,
+    "recover": 1.25,
+    "blank": 1,
+    "max_residual": 1
   },
-  "version": "6.2",
+  "version": "6.3",
   "review": {
-    "votes_per_section": 2,
+    "votes_per_component": 2,
     "incomplete_total": null,
-    "rework_cap": 59,
+    "raw_cap": null,
+    "hearing": 4,
+    "action": 3.5,
     "citation": "Track@tick/pitch | Track@tick/pitch",
     "required_line_prefix": "对照：",
-    "body": "number and at least 12 Han characters; staff must assess meaning"
+    "focus_card": {
+      "A": "A1",
+      "B": "B1",
+      "C": "C2",
+      "D": "D1"
+    }
   },
   "guard_windows": [
     [
@@ -70,7 +76,7 @@
       4800
     ],
     [
-      7200,
+      6720,
       7680
     ],
     [
@@ -79,11 +85,7 @@
     ],
     [
       10560,
-      11040
-    ],
-    [
-      11520,
-      12000
+      12480
     ],
     [
       12960,
@@ -91,7 +93,330 @@
     ],
     [
       14400,
-      14880
+      15360
     ]
-  ]
+  ],
+  "write_grid_ticks": 40,
+  "take": {
+    "bpm": 128,
+    "unit": "absolute seconds in take.wav",
+    "tolerance": 0.08,
+    "states": [
+      "new",
+      "carry",
+      "rest"
+    ],
+    "cards": {
+      "A1": {
+        "label": "和弦中音和持住的导唱",
+        "section": "A",
+        "x": {
+          "roles": [
+            "Mallet",
+            "Lead"
+          ],
+          "probe": [
+            0.46875,
+            0.9375
+          ],
+          "window": [
+            0.234375,
+            0.9375
+          ]
+        },
+        "y": {
+          "roles": [
+            "Mallet",
+            "Lead"
+          ],
+          "probe": [
+            4.21875,
+            4.6875
+          ],
+          "window": [
+            3.984375,
+            4.6875
+          ]
+        }
+      },
+      "A2": {
+        "label": "上方同音的来处",
+        "section": "A",
+        "x": {
+          "roles": [
+            "Lead",
+            "Mallet"
+          ],
+          "probe": [
+            1.40625,
+            1.875
+          ],
+          "window": [
+            1.171875,
+            1.875
+          ]
+        },
+        "y": {
+          "roles": [
+            "Lead",
+            "Mallet"
+          ],
+          "probe": [
+            5.15625,
+            5.625
+          ],
+          "window": [
+            4.921875,
+            5.625
+          ]
+        }
+      },
+      "B1": {
+        "label": "后到的音头还是尾响",
+        "section": "B",
+        "x": {
+          "roles": [
+            "Echo",
+            "Mallet"
+          ],
+          "probe": [
+            7.96875,
+            8.4375
+          ],
+          "window": [
+            7.529297,
+            8.623047
+          ]
+        },
+        "y": {
+          "roles": [
+            "Echo",
+            "Mallet"
+          ],
+          "probe": [
+            11.71875,
+            12.1875
+          ],
+          "window": [
+            11.279297,
+            12.373047
+          ]
+        }
+      },
+      "B2": {
+        "label": "回应的实际音高",
+        "section": "B",
+        "x": {
+          "roles": [
+            "Lead",
+            "Echo"
+          ],
+          "probe": [
+            8.90625,
+            9.375
+          ],
+          "window": [
+            8.671875,
+            9.375
+          ]
+        },
+        "y": {
+          "roles": [
+            "Lead",
+            "Echo"
+          ],
+          "probe": [
+            12.65625,
+            13.125
+          ],
+          "window": [
+            12.421875,
+            13.125
+          ]
+        }
+      },
+      "C1": {
+        "label": "导唱与木琴的细分",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Lead",
+            "Mallet"
+          ],
+          "probe": [
+            15.46875,
+            15.9375
+          ],
+          "window": [
+            15.46875,
+            15.9375
+          ]
+        },
+        "y": {
+          "roles": [
+            "Lead",
+            "Mallet"
+          ],
+          "probe": [
+            19.21875,
+            19.6875
+          ],
+          "window": [
+            19.21875,
+            19.6875
+          ]
+        }
+      },
+      "C2": {
+        "label": "尾部是否另敲",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Lead",
+            "Echo"
+          ],
+          "probe": [
+            16.40625,
+            16.875
+          ],
+          "window": [
+            16.40625,
+            16.875
+          ]
+        },
+        "y": {
+          "roles": [
+            "Lead",
+            "Echo"
+          ],
+          "probe": [
+            20.15625,
+            20.625
+          ],
+          "window": [
+            20.15625,
+            20.625
+          ]
+        }
+      },
+      "D1": {
+        "label": "重开口与持续滑动",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Lead",
+            "Mallet"
+          ],
+          "probe": [
+            22.96875,
+            23.4375
+          ],
+          "window": [
+            22.96875,
+            23.4375
+          ]
+        },
+        "y": {
+          "roles": [
+            "Lead",
+            "Mallet"
+          ],
+          "probe": [
+            26.71875,
+            27.1875
+          ],
+          "window": [
+            26.71875,
+            27.1875
+          ]
+        }
+      },
+      "D2": {
+        "label": "末轮应答与空位",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Lead",
+            "Echo"
+          ],
+          "probe": [
+            23.90625,
+            24.375
+          ],
+          "window": [
+            23.90625,
+            24.375
+          ]
+        },
+        "y": {
+          "roles": [
+            "Lead",
+            "Echo"
+          ],
+          "probe": [
+            27.65625,
+            28.125
+          ],
+          "window": [
+            27.65625,
+            28.125
+          ]
+        }
+      },
+      "D3": {
+        "label": "是否抹掉了真复奏",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Lead",
+            "Echo"
+          ],
+          "probe": [
+            24.84375,
+            25.3125
+          ],
+          "window": [
+            24.609375,
+            25.3125
+          ]
+        },
+        "y": {
+          "roles": [
+            "Lead",
+            "Echo"
+          ],
+          "probe": [
+            28.59375,
+            29.0625
+          ],
+          "window": [
+            28.359375,
+            29.0625
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "A": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "B": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "C": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "D": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    }
+  }
 }

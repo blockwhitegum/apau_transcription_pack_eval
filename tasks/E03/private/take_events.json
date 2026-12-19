@@ -1,0 +1,1307 @@
+[
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 668,
+    "sample": 17190,
+    "nominal_end": 818,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 33,
+    "tick": 335,
+    "sample": 8547,
+    "nominal_end": 938,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 4508,
+    "sample": 116223,
+    "nominal_end": 4658,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 1620,
+    "sample": 41688,
+    "nominal_end": 1770,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 30,
+    "tick": 1653,
+    "sample": 42778,
+    "nominal_end": 1798,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 5460,
+    "sample": 140788,
+    "nominal_end": 5610,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 30,
+    "tick": 5135,
+    "sample": 132436,
+    "nominal_end": 5665,
+    "gain": 1,
+    "articulation": "slide"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 2694,
+    "sample": 69425,
+    "nominal_end": 2844,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 2524,
+    "sample": 65226,
+    "nominal_end": 2674,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 2730,
+    "sample": 70334,
+    "nominal_end": 2864,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 6534,
+    "sample": 168602,
+    "nominal_end": 6684,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 6364,
+    "sample": 164114,
+    "nominal_end": 6514,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 6570,
+    "sample": 169704,
+    "nominal_end": 6704,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 71,
+    "sample": 1827,
+    "nominal_end": 236,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 1077,
+    "sample": 27725,
+    "nominal_end": 1281,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 2101,
+    "sample": 54234,
+    "nominal_end": 2295,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 3115,
+    "sample": 80531,
+    "nominal_end": 3262,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 3536,
+    "sample": 91267,
+    "nominal_end": 3682,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 3911,
+    "sample": 100952,
+    "nominal_end": 4052,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 4917,
+    "sample": 126803,
+    "nominal_end": 5099,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 5941,
+    "sample": 153242,
+    "nominal_end": 6148,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 6955,
+    "sample": 179362,
+    "nominal_end": 7099,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 7376,
+    "sample": 190273,
+    "nominal_end": 7538,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 8390,
+    "sample": 216668,
+    "nominal_end": 8540,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 42,
+    "tick": 8280,
+    "sample": 213721,
+    "nominal_end": 8392,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 8456,
+    "sample": 218165,
+    "nominal_end": 8611,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 12230,
+    "sample": 315614,
+    "nominal_end": 12380,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 42,
+    "tick": 12265,
+    "sample": 316666,
+    "nominal_end": 12377,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 12400,
+    "sample": 320133,
+    "nominal_end": 12555,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 9190,
+    "sample": 237214,
+    "nominal_end": 9285,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 9312,
+    "sample": 240382,
+    "nominal_end": 9414,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 9431,
+    "sample": 243486,
+    "nominal_end": 9546,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 13168,
+    "sample": 339702,
+    "nominal_end": 13318,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 13030,
+    "sample": 336326,
+    "nominal_end": 13135,
+    "gain": 1.19,
+    "articulation": "slide"
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 13271,
+    "sample": 342486,
+    "nominal_end": 13392,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 10366,
+    "sample": 267462,
+    "nominal_end": 10516,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 34,
+    "tick": 10160,
+    "sample": 262136,
+    "nominal_end": 10420,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 14206,
+    "sample": 366703,
+    "nominal_end": 14356,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 34,
+    "tick": 14000,
+    "sample": 361427,
+    "nominal_end": 14260,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 35,
+    "tick": 7751,
+    "sample": 199962,
+    "nominal_end": 7896,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 8757,
+    "sample": 226074,
+    "nominal_end": 8919,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 9781,
+    "sample": 252432,
+    "nominal_end": 9939,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 10795,
+    "sample": 278651,
+    "nominal_end": 10988,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 11216,
+    "sample": 289591,
+    "nominal_end": 11375,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 11591,
+    "sample": 299110,
+    "nominal_end": 11796,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 12597,
+    "sample": 324947,
+    "nominal_end": 12771,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 13621,
+    "sample": 351631,
+    "nominal_end": 13775,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 14635,
+    "sample": 377829,
+    "nominal_end": 14782,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 15056,
+    "sample": 388622,
+    "nominal_end": 15246,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 16066,
+    "sample": 414676,
+    "nominal_end": 16216,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 15695,
+    "sample": 404947,
+    "nominal_end": 16260,
+    "gain": 1.22,
+    "articulation": "carry"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 19906,
+    "sample": 513684,
+    "nominal_end": 20056,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 19535,
+    "sample": 504172,
+    "nominal_end": 19821,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 19920,
+    "sample": 513933,
+    "nominal_end": 20122,
+    "gain": 1,
+    "articulation": "repluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 16995,
+    "sample": 438558,
+    "nominal_end": 17145,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 30,
+    "tick": 16964,
+    "sample": 437696,
+    "nominal_end": 17086,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 20835,
+    "sample": 537724,
+    "nominal_end": 20985,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 18072,
+    "sample": 466379,
+    "nominal_end": 18222,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 28,
+    "tick": 17795,
+    "sample": 459126,
+    "nominal_end": 18145,
+    "gain": 1,
+    "articulation": "slide"
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 18160,
+    "sample": 468788,
+    "nominal_end": 18285,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 21912,
+    "sample": 565417,
+    "nominal_end": 22062,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 28,
+    "tick": 21635,
+    "sample": 558402,
+    "nominal_end": 21740,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 30,
+    "tick": 21760,
+    "sample": 561479,
+    "nominal_end": 21871,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 22000,
+    "sample": 567794,
+    "nominal_end": 22125,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 15431,
+    "sample": 398232,
+    "nominal_end": 15623,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 16437,
+    "sample": 424329,
+    "nominal_end": 16572,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 17461,
+    "sample": 450511,
+    "nominal_end": 17630,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 31,
+    "tick": 18475,
+    "sample": 476687,
+    "nominal_end": 18622,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 18896,
+    "sample": 487792,
+    "nominal_end": 19039,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 33,
+    "tick": 19271,
+    "sample": 497416,
+    "nominal_end": 19469,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 20277,
+    "sample": 523169,
+    "nominal_end": 20480,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 21301,
+    "sample": 549738,
+    "nominal_end": 21447,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 22315,
+    "sample": 575937,
+    "nominal_end": 22465,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 33,
+    "tick": 22736,
+    "sample": 586820,
+    "nominal_end": 22892,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 23720,
+    "sample": 612246,
+    "nominal_end": 23870,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 27560,
+    "sample": 711379,
+    "nominal_end": 27710,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 35,
+    "tick": 27590,
+    "sample": 711882,
+    "nominal_end": 27830,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 29,
+    "tick": 24578,
+    "sample": 634308,
+    "nominal_end": 24743,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 24,
+    "tick": 24776,
+    "sample": 639249,
+    "nominal_end": 24949,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 28610,
+    "sample": 738452,
+    "nominal_end": 28760,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 29,
+    "tick": 28418,
+    "sample": 733259,
+    "nominal_end": 28583,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 28616,
+    "sample": 738524,
+    "nominal_end": 28789,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 25630,
+    "sample": 661340,
+    "nominal_end": 25780,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 31,
+    "tick": 25522,
+    "sample": 658646,
+    "nominal_end": 25635,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 29470,
+    "sample": 760646,
+    "nominal_end": 29620,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 31,
+    "tick": 29362,
+    "sample": 757790,
+    "nominal_end": 29475,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 23111,
+    "sample": 596505,
+    "nominal_end": 23256,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 24117,
+    "sample": 622475,
+    "nominal_end": 24288,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 25141,
+    "sample": 648658,
+    "nominal_end": 25294,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 26155,
+    "sample": 675054,
+    "nominal_end": 26359,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 26576,
+    "sample": 685754,
+    "nominal_end": 26742,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 26951,
+    "sample": 695546,
+    "nominal_end": 27108,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 27957,
+    "sample": 721360,
+    "nominal_end": 28097,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 28981,
+    "sample": 747810,
+    "nominal_end": 29127,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 29995,
+    "sample": 774022,
+    "nominal_end": 30143,
+    "gain": 1.19,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 30416,
+    "sample": 784787,
+    "nominal_end": 30594,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 2112,
+    "sample": 54504,
+    "nominal_end": 2242,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 42,
+    "tick": 11712,
+    "sample": 302207,
+    "nominal_end": 11840,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 8832,
+    "sample": 228070,
+    "nominal_end": 8985,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 13632,
+    "sample": 351914,
+    "nominal_end": 13799,
+    "gain": 1.08,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 20308,
+    "sample": 524179,
+    "nominal_end": 20436,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 30,
+    "tick": 17395,
+    "sample": 448885,
+    "nominal_end": 17523,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 26995,
+    "sample": 696744,
+    "nominal_end": 27156,
+    "gain": 1.08,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 29,
+    "tick": 24115,
+    "sample": 622242,
+    "nominal_end": 24258,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 33,
+    "tick": 28915,
+    "sample": 746191,
+    "nominal_end": 29072,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 42,
+    "tick": 4944,
+    "sample": 127630,
+    "nominal_end": 5077,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 16636,
+    "sample": 429283,
+    "nominal_end": 16754,
+    "gain": 1.19,
+    "articulation": "repluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 45,
+    "tick": 143,
+    "sample": 3554,
+    "nominal_end": 270,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 849,
+    "sample": 21989,
+    "nominal_end": 972,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 4034,
+    "sample": 104130,
+    "nominal_end": 4166,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 32,
+    "tick": 4114,
+    "sample": 106122,
+    "nominal_end": 4229,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 4689,
+    "sample": 121128,
+    "nominal_end": 4812,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 1088,
+    "sample": 27971,
+    "nominal_end": 1242,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 42,
+    "tick": 1293,
+    "sample": 33386,
+    "nominal_end": 1417,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 1332,
+    "sample": 34522,
+    "nominal_end": 1458,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 5125,
+    "sample": 132249,
+    "nominal_end": 5258,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 5654,
+    "sample": 145815,
+    "nominal_end": 5798,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 7736,
+    "sample": 199686,
+    "nominal_end": 7858,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 7981,
+    "sample": 206121,
+    "nominal_end": 8116,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 11912,
+    "sample": 307368,
+    "nominal_end": 12040,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 33,
+    "tick": 15464,
+    "sample": 399059,
+    "nominal_end": 15607,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 15886,
+    "sample": 409849,
+    "nominal_end": 16005,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 19357,
+    "sample": 499609,
+    "nominal_end": 19485,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 19726,
+    "sample": 508985,
+    "nominal_end": 19845,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 16582,
+    "sample": 428079,
+    "nominal_end": 16727,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 38,
+    "tick": 17177,
+    "sample": 443178,
+    "nominal_end": 17297,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 17183,
+    "sample": 443469,
+    "nominal_end": 17335,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 24,
+    "tick": 20483,
+    "sample": 528703,
+    "nominal_end": 20596,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 21023,
+    "sample": 542623,
+    "nominal_end": 21175,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 30,
+    "tick": 17609,
+    "sample": 454477,
+    "nominal_end": 17719,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 17838,
+    "sample": 460299,
+    "nominal_end": 17954,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 30,
+    "tick": 21459,
+    "sample": 553712,
+    "nominal_end": 21569,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 21453,
+    "sample": 553614,
+    "nominal_end": 21571,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 21678,
+    "sample": 559376,
+    "nominal_end": 21794,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 23306,
+    "sample": 601483,
+    "nominal_end": 23448,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 23319,
+    "sample": 601713,
+    "nominal_end": 23446,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 23549,
+    "sample": 607568,
+    "nominal_end": 23667,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 27198,
+    "sample": 701921,
+    "nominal_end": 27337,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 27196,
+    "sample": 701695,
+    "nominal_end": 27325,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 27389,
+    "sample": 706812,
+    "nominal_end": 27507,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 41,
+    "tick": 24307,
+    "sample": 627419,
+    "nominal_end": 24429,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 24300,
+    "sample": 627146,
+    "nominal_end": 24436,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 44,
+    "tick": 28178,
+    "sample": 727227,
+    "nominal_end": 28300,
+    "gain": 1.19,
+    "articulation": "pluck"
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 27968,
+    "sample": 721795,
+    "nominal_end": 28111,
+    "gain": 1.11,
+    "articulation": ""
+  },
+  {
+    "role": "Kick",
+    "pitch": 36,
+    "tick": 28147,
+    "sample": 726359,
+    "nominal_end": 28272,
+    "gain": 1.11,
+    "articulation": ""
+  }
+]

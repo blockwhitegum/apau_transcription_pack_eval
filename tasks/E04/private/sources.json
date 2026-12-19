@@ -96,9 +96,80 @@
       "pos": 8.2114621788476,
       "soffs": 0.0,
       "rate": 1.0
+    },
+    {
+      "file": "roles.wav",
+      "sr": 32000,
+      "frames": 144176,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "09d8fefe032f28547093b2ceca7823732216d143e90966313b35fad726f6dff7",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "stage.wav",
+      "sr": 32000,
+      "frames": 936586,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "4e5e8a0688679bca9c37f0733f0a9175d24589a8aff9f947bdb5cddd0e3c1f5c",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "take.wav",
+      "sr": 32000,
+      "frames": 1350330,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "2449f9a5d49b91c5892d10e12125694d4e1b2a8dcc21c1670841fb8c42139d95",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "A_dry.wav",
+      "sr": 32000,
+      "frames": 1350330,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "7cc8faeb54bd53a1cd422d92d68627ea95254e838c971dbe6747337fd895b39d",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "B_dry.wav",
+      "sr": 32000,
+      "frames": 1350330,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "98095565c661be5b9b49148928bb899f528a4ca25e1d4d9e6b4b3a55af4665e5",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "stage_A_dry.wav",
+      "sr": 32000,
+      "frames": 936586,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "633226b125f001fa92cece1083c5b3c67096cf63d3a8a2b815d10ed5eb632ffe",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "stage_B_dry.wav",
+      "sr": 32000,
+      "frames": 936586,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "86bc6a8ec3c88ed0d5d2ebd7163407daaab8f1a9fa3765e5f2775534d3c58c46",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
     }
   ],
-  "note": "原曲约 62.07、64.91、67.96、76.74 秒分别可查 67、67、62、64 附近音高。两条导唱在原 76.30–79.23 秒有同步段。双路齐发是排练分配，不据此推断原唱人数。",
+  "note": "原工程记主唱字头与音高。本场路由采用同钟的定音彩排，不根据原唱录音猜人数。",
   "version_checks": [],
-  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。"
+  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。 上述转换仅适用于原录音及旧分离音。新示范均为 32 kHz、16 位 PCM，原样导出。",
+  "additional": "take.wav 是独立创作的受控合成排练混音。以 take_events.json 的 sample（32 kHz 干轨起始帧）、tick 与 nominal_end 核对；不与主录音对齐。_dry.wav 为混响前的单声道角色轨。 stage.wav 为与主谱同钟的定音换麦总线，单独对应 stage_events.json；按其角色分配覆盖旧工程轨别，不提供原曲字数与旋律。 roles.wav 为独立音色示范，不计谱。"
 }

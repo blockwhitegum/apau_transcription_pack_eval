@@ -1,4 +1,4 @@
-"""Cross-version regression tests for the 6.2 task contracts, not a substitute for independent blind evaluation."""
+"""Cross-version regression tests for the 6.3 task contracts, not a substitute for independent blind evaluation."""
 import csv
 import itertools
 import json
@@ -39,7 +39,7 @@ class Pilot(unittest.TestCase):
                     self.assertLessEqual(value, 30, task)
 
     def test_stems_and_keys_stay_with_reviewers(self):
-        self.assertEqual(sum(n.endswith('.wav') for t in IDS for n in members(t, 'input')), 12)
+        self.assertEqual(sum(n.endswith('.wav') for t in IDS for n in members(t, 'input')), 24)
         for name in ('bass.wav', 'drums.wav'):
             self.assertNotIn('input/' + name, members('E03', 'input'))
             self.assertIn('private/' + name, members('E03', 'evaluator'))
@@ -87,7 +87,9 @@ class Pilot(unittest.TestCase):
             with tempfile.TemporaryDirectory() as tmp:
                 (Path(tmp) / 'report.md').write_text(prefix+'```json\n'+json.dumps(ans)+'\n```\n', encoding='utf8')
                 result = m.evaluate(tmp, None)
-                self.assertEqual((result['status'], result['total']), ('REWORK', 17.5))
+                self.assertEqual((result['status'],result['total']),('INCOMPLETE',None))
+                self.assertFalse(result['accepted'])
+                self.assertEqual(result['program'], {'U01':34, 'U02':37.4444}.get(r['id'],8))
                 self.assertFalse(any(v['evidence_eligible'] for v in result['rows'].values()))
 
     def test_no_jumps_duplicates_or_out_of_window_events(self):
@@ -122,17 +124,19 @@ class Pilot(unittest.TestCase):
             first = r['rows'][0]
             anchor = first['anchors'][0]
             other = next(e for e in r['gold'] if m.zone(e[1], r) == 0 and e not in first['essential'])
-            for omit, ready, eligible in [([other], 2.5, True), ([anchor], 0, False),
+            for omit, ready, eligible in [([other], 4.5, True), ([anchor], 0, False),
                                           ([other, anchor], 0, False)]:
                 with tempfile.TemporaryDirectory() as tmp:
                     out = Path(tmp)
                     shutil.copyfile(base/'private/reference/report.md', out/'report.md')
                     write_midi(out/'fixed.mid', r, [e for e in r['gold'] if e not in omit])
                     row = m.evaluate(out, None)['rows']['A']
-                self.assertEqual(row['ready_points'], ready)
+                self.assertEqual(row['joint_points'], ready)
                 self.assertEqual(row['evidence_eligible'], eligible)
                 self.assertEqual(row['submitted_distance'], len(omit))
-                self.assertAlmostEqual(row['program'], 12.5*(1-len(omit)/first['baseline']) + ready, places=4)
+                expected = 2.5*(1-len(omit)/first['baseline']) + ready + 7.5
+                expected += .75 + 1 + (1.25 if anchor not in omit else 0)
+                self.assertAlmostEqual(row['program'], expected, places=4)
 
     def test_csv_rebuilds_gold_and_preserves_valid_notes(self):
         for base, m, r in cases('E'):

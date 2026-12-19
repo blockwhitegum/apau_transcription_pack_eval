@@ -1,6 +1,6 @@
 {
-  "version": "6.2",
-  "as_of": "2026-12-14",
+  "version": "6.3",
+  "as_of": "2026-12-19",
   "status": "PUBLIC_PRACTICE_PENDING_HUMAN_LISTENING_AND_RIGHTS_REVIEW",
   "tasks": [
     "U01",
@@ -14,149 +14,274 @@
     "E04",
     "E05"
   ],
+  "public_repository": true,
+  "unseen_evaluation": false,
+  "base_commit": "54b147037a9ff24be40d64bc0fc21fd10760e03b",
+  "files": 236,
+  "manifest_sha256": "756019ce7c4c49790e7a1408bf43cc6c7aaa2311516ebb9fcdabbb615eba949b",
+  "audiences": {
+    "input": {
+      "total_files": 74,
+      "wav": 24
+    },
+    "listener": {
+      "total_files": 44,
+      "wav": 24
+    },
+    "evaluator": {
+      "total_files": 234,
+      "wav": 45
+    }
+  },
   "main_mix_seconds": 534.504,
-  "listening_fields": 59,
+  "source_integrity": {
+    "rpp_count": 110,
+    "mp3_count": 209,
+    "selected_projects": 10,
+    "selected_mp3": 12,
+    "source_checks": "local SHA-256; not a listening test"
+  },
+  "main_listening_fields": 59,
+  "primary_checks": {
+    "matched_short_score_onsets": 351,
+    "matched_main_midi_onsets": 688,
+    "stage_reassigned": 12,
+    "stage_onsets": 100,
+    "u05_backing_minus_mix_ms": {
+      "6": 1259.7959,
+      "80": 1259.7959,
+      "147": 1259.7959
+    }
+  },
+  "additional_decision": "U02.q_reuse",
+  "short_score_onsets": 351,
   "midi_repair_sections": 20,
-  "evidence_checks": {
-    "listening": 20,
-    "text": 20
+  "protected_midi_onsets": 343,
+  "midi_drafts": {
+    "E01": {
+      "preserved": 80,
+      "removed": 56,
+      "restored": 108,
+      "target": 188
+    },
+    "E02": {
+      "preserved": 52,
+      "removed": 50,
+      "restored": 68,
+      "target": 120
+    },
+    "E03": {
+      "preserved": 87,
+      "removed": 60,
+      "restored": 117,
+      "target": 204
+    },
+    "E04": {
+      "preserved": 45,
+      "removed": 47,
+      "restored": 61,
+      "target": 106
+    },
+    "E05": {
+      "preserved": 30,
+      "removed": 33,
+      "restored": 40,
+      "target": 70
+    }
+  },
+  "rehearsal": {
+    "origin": "independently synthesized controlled replays, not acoustic recordings",
+    "tasks": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "U01",
+      "U02"
+    ],
+    "cards": 46,
+    "onsets": 426,
+    "seconds": 230.74,
+    "u02_render_drum_check": {
+      "frames": 523636,
+      "bpm": 88,
+      "max_diff": 0.0,
+      "sha256": "669443891ca3b29c2c2618fabcb8c0d8bc0d2a3779fed814b1e1d0502f876c09"
+    }
   },
   "scoring": {
     "automated_max": 70,
     "evidence_max": 30,
-    "scored_model_runs": 0,
-    "signed_off_reference_sections": 0,
-    "independent_votes_per_section": 2,
-    "rework_cap": 59,
-    "incomplete_total": null,
-    "disagreement": "ADJUDICATION"
-  },
-  "integrity": {
-    "manifest": "dist/manifest.json",
-    "manifest_sha256": "31459a3b057112ecb3f9d87f036d57c679a0804cf0ff5e16a4b0d6ac45d8c558",
-    "files": 156,
-    "wav_count": 14,
-    "midi_count": 10,
-    "workbook_tabs": 17,
-    "formula_cache_checks": 40,
-    "offline_desk_checks": {
-      "media_paths": 14,
-      "listening_windows": 88,
-      "synth_preview_operations": 34,
-      "mode": "simulated DOM, no physical playback"
+    "per_section_components": {
+      "hearing": 4,
+      "action": 3.5
     },
-    "wav_count_candidate": 12,
-    "wav_count_reviewer_only": 2,
-    "unchanged_wav_vs_v60": 14,
-    "unchanged_reference_midi_vs_v60": 5,
-    "changed_draft_midi_vs_v60": 5,
-    "unchanged_reference_midi_vs_v61": 5,
-    "changed_draft_midi_vs_v61": 0
-  },
-  "local_tests": {
-    "scoring_regressions_passed": 80,
-    "release_checks_passed": 5,
-    "verified_candidate_archives": 10,
-    "verified_evaluator_archives": 10,
-    "unpacked_reference_runs_pending_review": 10,
-    "mock_votes_only": true,
-    "revision_checks_passed": 18,
-    "total_passed": 103,
-    "boundary_submissions": 107,
-    "single_protected_midi_deletions_rejected": 243,
-    "workbook_recalculation_checks": [
-      "signoff 0-1-0",
-      "maximum 100-99-100"
+    "return_cap": null,
+    "signed_off_reference_sections": 0,
+    "scored_model_runs": 0,
+    "human_musicians_confirmed": 0,
+    "verified_unseen_replacements": 0,
+    "pending_v62_longer_runs": [
+      "U04",
+      "U05"
     ]
   },
-  "pending": [
-    "human_reference_listening_and_signoff",
-    "native_reaper_roundtrip",
-    "interactive_browser_playback",
-    "blind_model_evaluation",
-    "public_redistribution_clearance",
-    "organizer_delivery_format_confirmation"
-  ],
-  "training_use": false,
-  "submitted_to_organizer": false,
-  "listening_duet_lines": 40,
-  "listening_duet_onsets": 351,
-  "reference_midi_onsets": 688,
-  "source_coverage": {
-    "inventoried_projects": 110,
-    "selected_projects": 10,
-    "reference_tracks": 48,
-    "note_bearing_tracks_selected_projects": 253,
-    "main_source_seconds": 2310.207,
-    "selected_mp3_files": 12
+  "checks": {
+    "replay": 80,
+    "boundaries": 132,
+    "musician_log_rows": 282
   },
-  "code_only_development_checks": {
-    "threshold_per_task": 30,
-    "base_version": "6.0",
-    "base_sha": "b69be5bace5aba7b13415e4c700c3dfbfa530027",
-    "baseline_combinations": 45,
-    "baseline_tasks_over_30_program": 6,
-    "baseline_tasks_over_30_including_eligible": 7,
-    "transfer_combinations": 45,
-    "expanded_combinations": 900,
-    "distinct_expanded_submissions_by_task": 865,
-    "maximum_upper_by_task": {
-      "E01": 19.7457,
-      "E02": 19.1071,
-      "E03": 19.9603,
-      "E04": 16.6396,
-      "E05": 20.3869,
-      "U01": 20.1364,
-      "U02": 15.625,
-      "U03": 17.125,
-      "U04": 9.0,
-      "U05": 12.75
+  "numeric_development": {
+    "target_per_task": 30,
+    "verified_model_bound": false,
+    "uses_frozen_priors": true,
+    "definition": "program plus all factually eligible review components; does not subtract for incomplete reports",
+    "attempts": 29418,
+    "invalid_midi_attempts": 80,
+    "max_upper": {
+      "U01": 7.8346,
+      "U02": 12.4444,
+      "U03": 8.2111,
+      "U04": 4.2,
+      "U05": 6.0444,
+      "E01": 8.1719,
+      "E02": 10.2817,
+      "E03": 11.1445,
+      "E04": 7.3774,
+      "E05": 8.2746
     },
-    "passing_local_matrix": true,
-    "independent_blind_model_runs": 0,
-    "all_eligible_evidence_assumed_full": true,
-    "real_evidence_reviews": 0,
-    "verified_from_candidate_zips": true,
-    "scope": "Local numeric proxies and frozen guesses; not a proof for arbitrary code or independent blind models.",
-    "files": {
-      "audit/adapted.py": "5502222e56dc7e8b3d2017c5679a3a5e1d57175946a0fbb7b58ba61f6076f945",
-      "audit/boundaries.json": "54bb671ff4c8fa1884b153389ba0906607920a7b50302fd3dcf6ac38eb6e4b21",
-      "audit/boundaries.py": "4d26c6b4bfc583dfd8653d5d2e8e43fb4e5c86f2711f149467ed11b326894d9a",
-      "audit/compare_reviews.py": "4ee5cdbe3d95f04c1a0ae06fcdd78afc9448e15ed6160768eac248dad9c29170",
-      "audit/evaluate.py": "119056c968e0f378c4048ffc7894af78f362bdbfafbd6ee2a13bcacd92678283",
-      "audit/grid_hints.json": "df10ed2bc14fa1897d90e7e3de4c2fc7bcb1160a503682ab1ea3e61d856d8d36",
-      "audit/grid_hints.py": "7b65da04bfb4f40bab6ed31c00fafb6296073899d62bd464faddd475e66ccafb",
-      "audit/measure.py": "8ae94126e6ba5813ecf23e5945e1ae7f1b78805bcefb0082863486fde405f753",
-      "audit/oracle_ticks.json": "3ad5893e0b25bc773b9cf2d3b122423227363159dd9797c3dd32b76c4ef6b7c6",
-      "audit/README.md": "328663ff590896f15dadad8c1610407bc6aed2935be7c9dac08356bd93865088",
-      "audit/replay_v61.json": "d52f1b9f27d6309f2f3273de8c9b375720ef143341ec6a43f14b23b8444dc5f7",
-      "audit/requirements.txt": "aa9730639708380bc256f9045e385221026213ab303cd0c3acad47ed5c49afb5",
-      "audit/transfer.json": "3665b23b825010696845722ef8c091ee4970a22fb76d095655be326374241e5f",
-      "audit/trials.py": "c1b3f29598e0971fff61f61ff8de8f11a4bd6cf3e8201cea6f5ec4288019a854",
-      "audit/unpack.py": "9ce0e8f3cb3eb33f4af60d6f1f5e4f6a269b35282da98d51cb42a6a6bf9711a0",
-      "audit/v60.json": "05beb370bdf3085ffe87c4e3c0cb1d0d105d02ae45656942ec904e12c1a87ed9",
-      "audit/v61.json": "7be98d7b73a3f6808cce48a1df104615be116348293b373a4de0ca4931237bf8",
-      "audit/v62.json": "24a78c092d633788a9435bd8cc16e2e35af03222a88f6e3452f59a29510ffded"
+    "privileged_controls": 4682,
+    "privileged_correct_primary_max": {
+      "E01": 24.8125,
+      "E02": 26.2188,
+      "E03": 26.0625,
+      "E04": 25.2812,
+      "E05": 24.1875,
+      "U01": 26.875,
+      "U02": 28.0
     },
-    "additional_privileged_timing_trials": 528,
-    "privileged_distinct_by_task_sum": 432,
-    "privileged_maximum_upper_by_task": {
-      "E01": 20.2892,
-      "E02": 21.5476,
-      "E03": 23.631,
-      "E04": 19.6699,
-      "E05": 21.6369
+    "privileged_selection": {
+      "card": {
+        "E01": 27.3125,
+        "E02": 27.1562,
+        "E03": 28.25,
+        "E04": 26.6875,
+        "E05": 26.375,
+        "U01": 28.625,
+        "U02": 28.0
+      },
+      "side": {
+        "E01": 27.9375,
+        "E02": 28.0938,
+        "E03": 28.7188,
+        "E04": 29.0312,
+        "E05": 26.375,
+        "U01": 28.625,
+        "U02": 28.0
+      },
+      "role": {
+        "E01": 28.5625,
+        "E02": 28.5625,
+        "E03": 29.5,
+        "E04": 29.3438,
+        "E05": 26.375,
+        "U01": 29.5,
+        "U02": 28.0
+      }
     },
-    "largest_oracle_splice": 26.31
+    "screen_breakdown": {
+      "v63": 9498,
+      "contrast63": 4970,
+      "ensemble63": 7840,
+      "partials63": 7110
+    },
+    "privileged_raw_upper": {
+      "U01": {
+        "perfect_rehearsal_with_program_primary": 34.9596
+      },
+      "U02": {
+        "perfect_rehearsal_with_program_primary": 38.4444
+      },
+      "U03": {
+        "perfect_locators_with_same_submission_lines": 8.8333,
+        "perfect_locators_best_individual_lines": 8.8333,
+        "perfect_locators_and_true_x_best_other_lines": 8.8333,
+        "perfect_locators_and_true_y_best_other_lines": 8.8747
+      },
+      "U04": {
+        "perfect_locators_with_same_submission_lines": 8.0,
+        "perfect_locators_best_individual_lines": 8.0595,
+        "perfect_locators_and_true_x_best_other_lines": 8.5758,
+        "perfect_locators_and_true_y_best_other_lines": 10.5595
+      },
+      "U05": {
+        "perfect_locators_with_same_submission_lines": 8.0,
+        "perfect_locators_best_individual_lines": 8.0,
+        "perfect_locators_and_true_x_best_other_lines": 34.956,
+        "perfect_locators_and_true_y_best_other_lines": 11.549
+      },
+      "E01": {
+        "perfect_rehearsal_with_program_primary": 35.3594
+      },
+      "E02": {
+        "perfect_rehearsal_with_program_primary": 36.0629
+      },
+      "E03": {
+        "perfect_rehearsal_with_program_primary": 37.082
+      },
+      "E04": {
+        "perfect_rehearsal_with_program_primary": 34.0962
+      },
+      "E05": {
+        "perfect_rehearsal_with_program_primary": 36.0871
+      }
+    },
+    "privileged_warning": "Supplied answers, not observed model runs. Correct rehearsal answers plus estimated primary can exceed 30; so can U05 with all locators and the four x lines supplied.",
+    "old_key_reconstruction": "audit/rebuild62.json",
+    "not_a_blind_test": true
   },
-  "protected_midi_onsets": 243,
-  "public_repository": true,
-  "unseen_evaluation": false,
-  "exposure": {
-    "base": "559fa335106050e803e63fa0ad246eb81468015c",
-    "previous_submissions_incomplete": 10,
-    "unchanged_edit_references_with_70_program": 5,
-    "verified_cleared_unseen_replacements": 0
-  },
-  "practice_pairs": 10
+  "rights": "Unverified for original recordings and derived transcriptions. No training. No grant of license.",
+  "audit_files": {
+    "audit/adapted.py": "5502222e56dc7e8b3d2017c5679a3a5e1d57175946a0fbb7b58ba61f6076f945",
+    "audit/boundaries.json": "39674abb1473fabb7b2660726241e0053eb9c2c9b961b18ca991608688d87179",
+    "audit/boundaries.py": "6c0f01a672270862a8d5153f5149bd30b94c70ae470bb9d566b3e702fb288d0e",
+    "audit/check63.py": "5283cca24c7410f0ad28af37dfbdfe62628d386f23007d3c819b3b612efaae0a",
+    "audit/compare_reviews.py": "d65b64707632bead2431c51277189b0fc38d62c9d019041878794b115eaf2616",
+    "audit/contrast63.json": "aaac2c577ad57208da91384e4f187f5b2487e733cbac970ab8e8f7bf759f0273",
+    "audit/contrast63.py": "25e7673914626645aac1d7c1f515998a36aab1dd79e9d73199f48b51199dc304",
+    "audit/controls63.json": "46fb898be720a99e198af701545c7393dcf3ac43bbd0f9aeb4dde20b64a31b61",
+    "audit/controls63.py": "8fc82bce5e10cefc538f633e4be1ea70ed357ad07a17ab669c4db1d352e0cb8b",
+    "audit/ensemble63.json": "4cc0922d0153121b92ee3d1c310f96f26bbad4971496e12d056eb02e4e99085e",
+    "audit/ensemble63.py": "381207e6e2b80d48155eeae2c8e518c2c6bc225fb21747da48dfef4fab2ad30d",
+    "audit/evaluate.py": "4cfcc8d09302cd7b1352d3f65e90c61ed007c7de89b10deffa742c9ade99e0f4",
+    "audit/grid_hints.json": "df10ed2bc14fa1897d90e7e3de4c2fc7bcb1160a503682ab1ea3e61d856d8d36",
+    "audit/grid_hints.py": "7b65da04bfb4f40bab6ed31c00fafb6296073899d62bd464faddd475e66ccafb",
+    "audit/measure.py": "8ae94126e6ba5813ecf23e5945e1ae7f1b78805bcefb0082863486fde405f753",
+    "audit/oracle_ticks.json": "3ad5893e0b25bc773b9cf2d3b122423227363159dd9797c3dd32b76c4ef6b7c6",
+    "audit/partials63.json": "eae6177ffb21f1c1bb2f558195724a331bb5840211dcc413c85b97723beb88e8",
+    "audit/partials63.py": "32ced0dd32818cedb5dbb569b0f7d5e1e4b0d2311be3023ac94bee25a9188d46",
+    "audit/pcm63.json": "d19e4bd7a874cd44a44a0b2a2dd85167842b1948d409d7b9c31287cc3967fb17",
+    "audit/primary63.json": "feabd8b3a36de0cc176fdaab40c990d82c3ac03ab2030f1dba415602eeef4b29",
+    "audit/primary63.py": "717a3937510afabb89c2b7149d6a37cdf5dfe073c704e51029ea7948105df514",
+    "audit/probe63.py": "cdc94400c94832acc9df3c2fb5dd3d4f0da1ca5381bfcd0c296bf1d8324ea8b1",
+    "audit/README.md": "404e152d60c36c3648047f92a8e443b6eda9b4eab9bb211bc6768198e862720d",
+    "audit/rebuild62.json": "8b144b98571596d92cd505c356bf853a1f66a01c91a171c040632a1cd889f65d",
+    "audit/rebuild62.py": "7a5cff0750e48d6f80f8cc4e7dad4d6c4f47d9661e5466a1f641baad5fd0b65c",
+    "audit/replay_v61.json": "d52f1b9f27d6309f2f3273de8c9b375720ef143341ec6a43f14b23b8444dc5f7",
+    "audit/requirements.txt": "aa9730639708380bc256f9045e385221026213ab303cd0c3acad47ed5c49afb5",
+    "audit/selection63.json": "8ba0f8ca18029d7e5587ebcf04ab309adc39811dfb026d07ce8b8e993fc1ad77",
+    "audit/selection63.py": "abaa96893619d3b106e0a7c2d9fefe085d58e65961826c6582672d31bf3a1cd1",
+    "audit/soundcheck.py": "a57fa5655c7ea1e7ff000ca48a5874392aa80bd6fb306af138b3b7953f5f5232",
+    "audit/transfer.json": "3665b23b825010696845722ef8c091ee4970a22fb76d095655be326374241e5f",
+    "audit/transfer63.json": "efb99e29388deb120a8b0f3c0923b0cbe41e06887e7e34db3066507423b585fa",
+    "audit/transfer63.py": "a4eb6956bb6c84f6123f513faa874dbafdb213672cadb590e96e4cd97d9336e4",
+    "audit/trials.py": "c1b3f29598e0971fff61f61ff8de8f11a4bd6cf3e8201cea6f5ec4288019a854",
+    "audit/unpack.py": "124bdbfe3a7fd3824ec37b9a1cdb20498d46625ea6bc63fce4acf82522e293d8",
+    "audit/v60.json": "05beb370bdf3085ffe87c4e3c0cb1d0d105d02ae45656942ec904e12c1a87ed9",
+    "audit/v61.json": "7be98d7b73a3f6808cce48a1df104615be116348293b373a4de0ca4931237bf8",
+    "audit/v62.json": "24a78c092d633788a9435bd8cc16e2e35af03222a88f6e3452f59a29510ffded",
+    "audit/v63.json": "0134bd3f537afa804d6970595ef567875d479686977c44280179744c5dc0b3c1",
+    "audit/verify_archives.py": "d2442d2e0d9c5be113d0d9c1bd2165cc0a0ba1518110a2b84f996ed1c7a74d95"
+  }
 }

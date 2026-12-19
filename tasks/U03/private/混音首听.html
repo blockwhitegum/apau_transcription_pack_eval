@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>U03　过门排练：循环从哪一拍开始？ · APAU 6.3</title>
+<style>:root{--ink:#162f34;--muted:#45636b;--brand:#056156;--sea:#d9efe8;--paper:#f1f4f1;--line:#d4dfdc;--card:#fff;--amber:#98511d;--sand:#fff5e5;--shadow:0 2px 3px #17363408;font-family:"Segoe UI","Microsoft YaHei UI","Noto Sans CJK SC",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.62;font-size:15px}
+*{box-sizing:border-box}
+body{margin:0}button,a,input,textarea,select{font:inherit}
+button,a{color:var(--brand);cursor:pointer;font-weight:600}
+a{text-underline-offset:.24em}
+button,.file{border:1px solid var(--line);background:white;border-radius:7px;padding:.38rem .8rem;text-decoration:none;line-height:1.6;letter-spacing:.01em}
+button:hover,button:focus-visible,.file:hover{border-color:var(--brand);background:var(--sea)}
+button.strong,button.active{background:var(--brand);border-color:var(--brand);color:white}
+button.strong:hover,button.active:hover{background:#06423f}
+button:disabled{pointer-events:none;opacity:.42}
+input,textarea,select{border:1px solid #afc4bf;background:white;border-radius:6px;color:var(--ink);padding:.44rem .55rem;max-width:100%;min-width:0}
+input[type=text],textarea{width:100%}
+input[type=file]{font-size:.87rem}
+textarea{display:block;resize:vertical;line-height:1.6}
+:focus-visible{outline:3px solid #5ebda9;outline-offset:2px}
+[hidden]{display:none!important}::placeholder{color:#687f84}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.4rem,3vw,2rem);font-weight:680;line-height:1.44;margin:.45rem 0}h2{font-size:1.27rem;line-height:1.45}h3{font-size:1.04rem}h3+p{margin-top:.4em}code,.mono,time,.tag,output{font-family:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+.wrap{max-width:1190px;margin:0 auto;padding:0 26px}
+header{background:#12373c;color:white;padding:1.4rem 0 1.7rem}
+header .eyebrow{color:#a7e5d4;font-weight:600;font-size:.81rem;letter-spacing:.10em}
+header p{color:#e0ecec;max-width:900px;font-size:.95rem}
+main.wrap{padding-top:1.2rem;padding-bottom:4rem}
+.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.split{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stack{display:grid;gap:12px;min-width:0}
+.hint{font-size:.89rem;line-height:1.65;color:var(--muted)}
+.box{padding:1.1rem 1.25rem;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);min-width:0}
+.box.alt{background:#f7faf8;box-shadow:none}
+.tag{display:inline-block;color:var(--brand);font-size:.86rem;background:var(--sea);padding:3px 9px;border-radius:6px;font-weight:bold}
+.notice{padding:10px 14px;color:var(--amber);background:var(--sand);border-radius:6px;font-size:.91rem;border-left:3px solid #c98245}
+.title{display:flex;gap:10px;align-items:baseline}
+.player{position:sticky;top:0;z-index:2;background:#e2eeea;border-bottom:1px solid #bbd6cc;padding:10px 0;box-shadow:0 3px 6px #143e3708}
+#sound{height:40px;min-width:140px;flex:1;max-width:100%}#stamp{font-size:.91rem;min-width:7em;color:var(--ink);font-weight:bold}
+#playing{color:var(--brand);font-size:.86rem;line-height:1.35}
+summary{font-weight:600;color:var(--brand);cursor:pointer}
+summary+*{margin-top:.65rem}
+.copy{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.94rem;line-height:1.75}
+.title,.copy{max-width:100%}
+label{font-weight:600;font-size:.92rem}
+.entry{font-family:Consolas,"Microsoft YaHei UI",monospace;font-size:.92rem}
+.panel{border-top:1px solid var(--line);padding-top:1rem}
+.warn{color:#9d2a1c;font-weight:600}
+.window{font-size:.88rem;text-align:left}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums;line-height:1.4}
+tbody tr:nth-child(2n){background:#f3f8f7}
+td,th{white-space:nowrap;text-align:left;padding:.44rem .66rem;border-bottom:1px solid var(--line)}
+th{background:#ebf3ee;position:sticky;top:0;z-index:1}
+tr.ctx{color:#794521;background:#fff4dc!important}
+tr.now{background:#d3f1e0!important;color:#003833}
+.scroll{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:6px}
+a:visited{color:#2c5863}
+#status{white-space:pre-line;overflow-wrap:anywhere}
+@media(max-width:720px){.wrap{padding:0 12px}.grid{grid-template-columns:1fr}.box{padding:.95rem}.player .row{gap:5px}#sound{min-width:calc(100% - 140px)}.player{position:static}.window{font-size:.84rem}}
+@media print{.player,button,input[type=file]{display:none}.box{break-inside:avoid}.scroll{max-height:none;overflow:visible}header{background:white;color:var(--ink)}header p,header .eyebrow{color:var(--ink)}}
+
+[aria-invalid=true]{border-color:#a73722;background:#fff8f5}
+</style></head><body>
+<header><div class="wrap">
+<div class="eyebrow">APAU　/　扒谱　　6.3　 ·　乐手独立首听</div>
+<h1>U03　过门排练：循环从哪一拍开始？</h1><p>这一步只记录能从混音稳定复现的事实。不评卷，不看候选答案。</p></div></header>
+
+<div class="player"><div class="wrap stack">
+ <div class="row">
+ <audio id="sound" controls preload="metadata"></audio>
+ <output id="stamp"></output>
+ <label>速度 <select id="rate"><option value="1">1 ×</option><option value=".85">0.85 ×</option><option value=".75">0.75 ×</option><option value=".5">0.5 ×</option></select></label>
+ <label><input type="checkbox" id="loop" checked> 循环窗</label><button id="stop">暂停并回窗首</button>
+ </div><div id="playing"></div></div></div>
+
+<main class="wrap stack">
+<section class="stack box">
+<h2>只听混音，独立记录</h2>
+<p>给两位乐手各发一份相同的首听包。先不交流，也不查工程。只写实际能辨出的音头，听不清选“存疑”，不要猜。分别导出 CSV 交给组织者封存，再核对分轨。</p>
+<div id="clips" class="row"></div>
+<p class="copy hint" id="brief"></p>
+<p class="hint">整窗含左不含右。每行只抄指定声部，多个起音按时序写成 秒:MIDI，例如 1.125:60 1.375:62；和弦可写同秒不同音。不要用能量峰、滑音终点或混响代替新起音。起音不在整窗内就不记。</p>
+<p hidden id="takeHint" class="hint">彩排和主曲使用各自的绝对秒。整窗内所有音头都要写，判定区只判状态。区内有新起选 new，否则有前音持续到区间中点选 carry，其余选 rest。边界优先写完整数字；若左端舍入到毫秒后略早，导出时按该左端校正。</p>
+</section>
+<section class="stack box">
+<div class="grid"><label>评阅代号（不填姓名）<input id="name" type="text" autocomplete="off" maxlength="48"></label><label>锁定日期 <input id="date" type="date"></label></div>
+<div class="row"><button id="draft">保存工作副本</button><label>恢复工作副本 <input id="load" type="file" accept=".json"></label></div>
+<p class="hint">只在本机填写，不会自动保存。中途可用工作副本续填，勿将副本交作首听结果。未辨清的项目可留空音符框，选择存疑并写明原因。</p>
+<div class="row" id="filter"></div>
+<div class="split"><span class="tag" id="count"></span><button class="strong" id="finish">导出独立首听 CSV</button></div>
+<div id="status" role="status"></div>
+</section>
+<div id="records" class="stack"></div></main>
+<script>
+"use strict";
+const $=x=>document.getElementById(x);
+function el(name,text,cls,parent){
+  const n=document.createElement(name);
+  if(text!==undefined&&text!==null)n.textContent=text;
+  if(cls)n.className=cls;
+  if(parent)parent.append(n);
+  return n;
+}
+function button(parent,label,fn,cls=''){
+  const b=el('button',label,cls,parent);b.type='button';b.onclick=fn;return b;
+}
+const sec=n=>Number(n).toFixed(3), win=w=>w[0]+'–'+w[1]+' s';
+const snd=$('sound');
+let startAt=0,stopAt=0,runToken=0,speed=1,curUrl='',playingName='',activeRow=null;
+function rewind(){
+  snd.currentTime=stopAt>0?startAt:0;
+}
+function stopAudio(){
+  runToken++;snd.pause();stopAt=0;
+}
+function setMedia(url,name){
+  stopAudio();curUrl=url;playingName=name;
+  snd.src=url;snd.defaultPlaybackRate=speed;snd.playbackRate=speed;
+  $('playing').textContent=name;
+  $('stamp').textContent='0.000 s';
+}
+async function listen(url,label,span,pre=0,post=0){
+  if(curUrl!==url)setMedia(url,label);
+  const at=++runToken;
+  snd.pause();startAt=span?Math.max(0,span[0]-pre):0;stopAt=span?span[1]+post:0;
+  const updated=()=>{
+    if(at!==runToken)return;
+    if(stopAt>0&&Number.isFinite(snd.duration)&&snd.duration>0)stopAt=Math.min(stopAt,snd.duration);
+    $('playing').textContent=label+(span?'  ·  '+sec(startAt)+'–'+sec(stopAt)+' s':'');
+  };
+  snd.onloadedmetadata=updated;updated();
+  snd.currentTime=startAt;snd.playbackRate=speed;
+  try{await snd.play();}catch(e){if(at===runToken)$('playing').textContent='播放未启动，请确认完整解压文件后使用本地音频控件。';}
+}
+snd.onerror=()=>{$('playing').textContent='无法读取 '+playingName+'，请完整解压并保留目录结构。';};
+$('rate').onchange=e=>{speed=Number(e.target.value);snd.playbackRate=speed;};
+$('stop').onclick=()=>{snd.pause();rewind();};
+function progress(){
+  $('stamp').textContent=sec(snd.currentTime)+' s';
+  if(!snd.paused&&stopAt>0&&snd.currentTime>=Math.min(stopAt,snd.duration||Infinity)-.003){
+    if($('loop').checked)rewind();else{snd.pause();snd.currentTime=Math.min(stopAt,snd.duration||stopAt);}
+  }
+  if(activeRow)activeRow(snd.currentTime);
+}
+snd.ontimeupdate=progress;
+snd.onended=()=>{if($('loop').checked){rewind();snd.play().catch(()=>{});}};
+let animating=false;
+function update(){
+  if(!snd.paused){progress();requestAnimationFrame(update);}
+  else animating=false;
+}
+snd.onplay=()=>{if(!animating){animating=true;requestAnimationFrame(update);}};
+function download(name,data,type){
+  const a=document.createElement('a'),u=URL.createObjectURL(new Blob([data],{type}));
+  a.href=u;a.download=name;document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(u),1500);
+}
+
+const sheet={"id":"U03","head":["项目","文件和整窗秒数（含左不含右）","独立听辨对象与判定区","起点秒序列（英文分号，空窗写 -）","对应 MIDI（英文分号，空窗写 -）","明确或存疑","可复听依据与排除解释","评阅人代号","锁定日期","判定区状态（new / carry / rest，原曲留空）"],"rows":[["U03-A-x","mix.wav 20.9–25.95","长音之前至长音的主唱起音，重复字也记"],["U03-A-y","mix.wav 15.9–25.95","慢段后半部低弦有调长音线，按大提琴声区记"],["U03-B-x","mix.wav 28.62–33.26","高音跑句及落稳后两轮回转的高八度"],["U03-B-y","mix.wav 28.62–33.26","同处较低的第二弦乐线，过门先在中区，落稳时跳至高区，跟完两轮"],["U03-C-x","mix.wav 29.1–31.37","循环第一轮的有调贝斯，含切分、同音重拨"],["U03-C-y","mix.wav 29.1–31.37","钢琴每次发音组的最低音，独立单击也写"],["U03-D-x","mix.wav 35.6–36.84","入唱前最后一串清亮的金属敲击高音"],["U03-D-y","mix.wav 36.55–39.45","接回的主唱首句，按字头拆音"]],"form":"84b681054171e81f1a3d8d62d6168ee0a6d119445a71a8c648fbd10fd73723b7","media":["mix.wav"],"tempo":null,"takeTempo":null,"brief":"根据行内指定的声部和音区独立记谱，不折算音级。"};
+// Standalone, mix-only entry sheet. No scoring data or playback of stems.
+let dirty=false;
+const inputs=[], clips=sheet.media, path=n=>'../input/'+n;
+const nums=(x)=>x.split('–').map(Number);
+function error(txt){$('status').textContent=txt;$('status').className='warn';}
+function hint(txt){$('status').textContent=txt;$('status').className='hint';}
+function pick(row,label,type='input',opts=null){
+  const box=el('label',label,'stack',row);
+  const ctl=el(type,null,'entry',box);
+  if(opts)for(const v of ['',...opts]){
+    const tag=el('option',v||'请选择',null,ctl);tag.value=v;
+  }
+  return ctl;
+}
+function addClip(box,url,w,title,lead=0,post=0){
+  button(box,'▶ '+title,()=>listen(path(url),url,w,lead,post),'window');
+}
+for(const n of clips)addClip($('clips'),n,null,n);
+const shown=new Map();
+function entered(q){
+  if(!q.flag.value||!q.why.value.trim())return false;
+  if(q.flag.value==='存疑')return true;
+  return !!q.line.value.trim()&&(!q.state||!!q.state.value);
+}
+function filter(key,missing=false){
+  for(const x of inputs)x.box.hidden=!!(key&&x.name!==key)||!!(missing&&entered(x));
+  for(const [name,tab] of shown)tab.classList.toggle('active',key===name);
+}
+shown.set('',button($('filter'),'全部',()=>filter(''),'active'));
+for(const [id,file,goal] of sheet.rows){
+  const [name,scope]=file.split(' '),take=name==='take.wav',window=nums(scope);
+  const probe=take?nums(goal.split('判定区 ')[1].split('。')[0]):null;
+  if(!shown.has(name))shown.set(name,button($('filter'),name,()=>filter(name)));
+  const box=el('section',null,'stack box',$('records'));box.id='q'+inputs.length;
+  const heading=el('div',null,'title',box);el('span',id,'tag',heading);el('h2',file+' s',null,heading);
+  el('p',goal,'copy',box);
+  const bar=el('div',null,'row',box);
+  const beat=60/(take?sheet.takeTempo:sheet.tempo||80);
+  addClip(bar,name,window,'整窗');
+  addClip(bar,name,window,'含前后文',beat,beat);
+  if(probe&&(probe[0]!==window[0]||probe[1]!==window[1]))addClip(bar,name,probe,'只听判定区');
+  if(!take)for(const z of ['stage.wav','bed.wav'])if(clips.includes(z))addClip(bar,z,window,'同秒窗 '+z,beat,beat);
+  const line=pick(box,'新起音　绝对秒:MIDI（多音空格分开，无新起填 -）','textarea');line.rows=2;
+  const fields=el('div',null,'grid',box);
+  const flag=pick(fields,'可辨性','select',['明确','存疑']);
+  const state=take?pick(fields,'仅判定区内的状态','select',['new','carry','rest']):null;
+  const why=pick(box,'声音依据、排除的听法或存疑原因','textarea');why.rows=2;
+  inputs.push({id,file,name,box,line,flag,state,why,probe,window,goal});
+  for(const e of [flag,why,line,state])if(e)e.oninput=()=>{dirty=true;summary();};
+}
+button($('filter'),'未填完',()=>filter('',true));
+function summary(){
+  const n=inputs.filter(entered).length;
+  const k=inputs.filter(x=>x.flag.value==='存疑').length;
+  $('count').textContent=n+'/'+inputs.length+' 已记　·　'+k+' 存疑';
+}
+function check(q){
+  const raw=q.line.value.trim(),state=q.state?.value||'',mark=q.flag.value;
+  const reason=q.why.value.trim().replace(/[\r\n]+/g,' ');
+  if(!mark||!reason)throw Error('请选择可辨性并说明依据');
+  const records=[];
+  if(!raw&&mark==='明确')throw Error('没有新起请写 -');
+  if(raw&&raw!=='-')for(const e of raw.split(/[\s;,，；]+/).filter(Boolean)){
+    const m=/^(\d+(?:\.\d+)?)[:：\/](\d{1,3})$/.exec(e);
+    if(!m||+m[2]>127)throw Error('请用 秒:MIDI，音高应为 0–127 的整数');
+    let at=+m[1];const pitch=+m[2];
+    for(const v of (q.probe?[q.window[0],q.probe[0]]:[q.window[0]]))if(at<v&&at===Number(sec(v)))at=v;
+    if(at<q.window[0]||at>=q.window[1])throw Error('音头应在整窗内，含左不含右');
+    if(records.length&&records.at(-1)[0]>at)throw Error('请按时间排序');
+    if(records.some(r=>r[0]===at&&r[1]===pitch))throw Error('同音同刻不能重复');
+    records.push([at,pitch]);
+  }
+  if(mark==='明确'&&q.probe){
+    if(!state)throw Error('请填写判定区状态');
+    const fresh=records.some(([t])=>q.probe[0]<=t&&t<q.probe[1]);
+    if((state==='new')!==fresh)throw Error('判定区内的起音与状态不一致');
+  }
+  const vals=i=>records.length?records.map(r=>r[i]).join(';'):raw==='-'?'-':'';
+  const safe=/^[=+@\-\t]/.test(reason)?"'"+reason:reason;
+  return [q.id,q.file,q.goal,vals(0),vals(1),mark,safe,$('name').value.trim(),$('date').value,state];
+}
+function exportCSV(){
+  const reviewer=$('name').value.trim();
+  if(!/^[A-Za-z0-9\u3400-\u9fff][A-Za-z0-9_\-\u3400-\u9fff]{0,47}$/.test(reviewer)||!$('date').value)throw Error('请填写评阅代号与锁定日期；代号仅用字母、数字、汉字、下划线与连字符，首字为文字或数字');
+  const data=[sheet.head];
+  for(const q of inputs){
+    try{data.push(check(q));}
+    catch(e){filter('');q.box.scrollIntoView?.({block:'center'});throw Error(q.id+'：'+e.message);}
+  }
+  const quote=t=>'"'+String(t).replaceAll('"','""')+'"';
+  return '\uFEFF'+data.map(r=>r.map(quote).join(',')).join('\r\n')+'\r\n';
+}
+function collect(){
+  return {form:sheet.form,reviewer:$('name').value,date:$('date').value,
+    rows:inputs.map(q=>[q.id,q.line.value,q.flag.value,q.state?.value||'',q.why.value])};
+}
+function restore(data){
+  if(data.form!==sheet.form||!Array.isArray(data.rows)||data.rows.length!==inputs.length||
+      data.rows.some((r,i)=>!Array.isArray(r)||r[0]!==inputs[i].id||r.length!==5||r.some(x=>typeof x!=='string')))throw Error('不是本次首听表的工作副本');
+  $('name').value=data.reviewer;$('date').value=data.date;
+  inputs.forEach((q,i)=>{
+    const [,line,flag,state,why]=data.rows[i];
+    q.line.value=line;q.flag.value=flag;q.why.value=why;
+    if(q.state)q.state.value=state;
+  });summary();
+}
+$('draft').onclick=()=>{download(sheet.id+'-listen-draft.json',JSON.stringify(collect(),null,2),'application/json');dirty=false;};
+$('load').onchange=async e=>{
+  try{const f=e.target.files[0];if(!f)return;if(f.size>1048576)throw Error('文件过大');if(dirty&&!confirm('用工作副本替换当前记录？'))return;restore(JSON.parse(await f.text()));dirty=false;hint('已恢复本题记录。');}
+  catch(err){error(err.message);}finally{e.target.value='';}
+};
+$('finish').onclick=()=>{
+  try{const s=exportCSV();download(sheet.id+'-listening-'+$('name').value.trim()+'.csv',s,'text/csv;charset=utf-8');dirty=false;hint('已导出。请交组织者单独封存，勿在分轨核对后覆盖原表。');}
+  catch(e){error(e.message);}
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue='';}};
+$('brief').textContent=sheet.brief;
+summary();
+
+</script></body></html>

@@ -103,9 +103,50 @@
       "pos": 7.81681099418032,
       "soffs": 0.0,
       "rate": 1.0
+    },
+    {
+      "file": "take.wav",
+      "sr": 32000,
+      "frames": 1137778,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "3394175db446f129c93be7b2119fee974315c81829f7cd852fc5efd49ed66c0e",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Bass_dry.wav",
+      "sr": 32000,
+      "frames": 1137778,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "8f899134d0fee67b85cd5d8b38feaf8fb7e71586073b1ab0c88b470081ccdc28",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Gtr_dry.wav",
+      "sr": 32000,
+      "frames": 1137778,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "01ed445b4563a4ee4718bd012bd1034f8fd6071903a50ce56fabead0aa2718f9",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Voice_dry.wav",
+      "sr": 32000,
+      "frames": 1137778,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "43ffb3eadf72dfb97f65259acbcfd232ea2dae4bd4fe5ad86106eb35dcf18e9e",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
     }
   ],
   "note": "原曲 94.30 秒见约 60，96.27 秒上方约 62、下方约 29/41；98.42、98.65 秒的 57/60 折返清楚。103.90 秒同时可见约 59 和 36。",
   "version_checks": [],
-  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。"
+  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。 上述转换仅适用于原录音及旧分离音。新示范均为 32 kHz、16 位 PCM，原样导出。",
+  "additional": "take.wav 是独立创作的受控合成排练混音。以 take_events.json 的 sample（32 kHz 干轨起始帧）、tick 与 nominal_end 核对；不与主录音对齐。_dry.wav 为混响前的单声道角色轨。"
 }

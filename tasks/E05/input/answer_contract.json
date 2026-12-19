@@ -11,10 +11,10 @@
   },
   "evidence_per_section": 7.5,
   "review_mode": {
-    "A": "听音",
-    "B": "听音",
-    "C": "文本",
-    "D": "文本"
+    "A": "双项独评",
+    "B": "双项独评",
+    "C": "双项独评",
+    "D": "双项独评"
   },
   "time_origin": "first WAV frame",
   "max_bytes_per_file": 1048576,
@@ -40,23 +40,33 @@
   "all_parts_nonempty": true,
   "tempo_tolerance_bpm": 0.02,
   "scoring": {
-    "repair_max_per_section": 12.5,
-    "ready_if_distance_zero": 5,
-    "ready_if_one_noncritical": 2.5,
-    "review_max_distance": 1,
-    "whole_beat_rest": 480,
-    "early_zone_ticks": 12
+    "net": 2.5,
+    "preserve": 0.75,
+    "recover": 1.25,
+    "blank": 1,
+    "max_residual": 1
   },
-  "version": "6.2",
+  "version": "6.3",
   "review": {
-    "votes_per_section": 2,
+    "votes_per_component": 2,
     "incomplete_total": null,
-    "rework_cap": 59,
+    "raw_cap": null,
+    "hearing": 4,
+    "action": 3.5,
     "citation": "Track@tick/pitch | Track@tick/pitch",
     "required_line_prefix": "对照：",
-    "body": "number and at least 12 Han characters; staff must assess meaning"
+    "focus_card": {
+      "A": "A1",
+      "B": "B1",
+      "C": "C1",
+      "D": "D1"
+    }
   },
   "guard_windows": [
+    [
+      1440,
+      1920
+    ],
     [
       2400,
       2880
@@ -71,23 +81,216 @@
     ],
     [
       6240,
-      7200
+      7680
     ],
     [
       8160,
-      9120
-    ],
-    [
-      9600,
       10080
     ],
     [
-      11520,
-      12480
+      11040,
+      13440
     ],
     [
       13920,
       14880
     ]
-  ]
+  ],
+  "write_grid_ticks": 120,
+  "take": {
+    "bpm": 108,
+    "unit": "absolute seconds in take.wav",
+    "tolerance": 0.08,
+    "states": [
+      "new",
+      "carry",
+      "rest"
+    ],
+    "cards": {
+      "A1": {
+        "label": "唱尾持续还是再拨",
+        "section": "A",
+        "x": {
+          "roles": [
+            "Voice",
+            "Bass"
+          ],
+          "probe": [
+            0.555556,
+            1.111111
+          ],
+          "window": [
+            0.034722,
+            1.30787
+          ]
+        },
+        "y": {
+          "roles": [
+            "Voice",
+            "Bass"
+          ],
+          "probe": [
+            5.0,
+            5.555556
+          ],
+          "window": [
+            4.479167,
+            5.752315
+          ]
+        }
+      },
+      "B1": {
+        "label": "独立拨击的次数",
+        "section": "B",
+        "x": {
+          "roles": [
+            "Voice",
+            "Gtr"
+          ],
+          "probe": [
+            9.444444,
+            10.0
+          ],
+          "window": [
+            8.923611,
+            10.196759
+          ]
+        },
+        "y": {
+          "roles": [
+            "Voice",
+            "Gtr"
+          ],
+          "probe": [
+            13.888889,
+            14.444444
+          ],
+          "window": [
+            13.368056,
+            14.641204
+          ]
+        }
+      },
+      "C1": {
+        "label": "同音交接次序",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Voice",
+            "Gtr"
+          ],
+          "probe": [
+            18.333333,
+            18.888889
+          ],
+          "window": [
+            17.8125,
+            19.108796
+          ]
+        },
+        "y": {
+          "roles": [
+            "Voice",
+            "Gtr"
+          ],
+          "probe": [
+            22.777778,
+            23.333333
+          ],
+          "window": [
+            22.256944,
+            23.553241
+          ]
+        }
+      },
+      "C2": {
+        "label": "同拍两个角色如何分工",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Voice",
+            "Gtr",
+            "Bass"
+          ],
+          "probe": [
+            20.555556,
+            21.111111
+          ],
+          "window": [
+            20.075231,
+            21.111111
+          ]
+        },
+        "y": {
+          "roles": [
+            "Voice",
+            "Gtr",
+            "Bass"
+          ],
+          "probe": [
+            25.0,
+            25.555556
+          ],
+          "window": [
+            24.519676,
+            25.555556
+          ]
+        }
+      },
+      "D1": {
+        "label": "留给真正接棒的人",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Voice",
+            "Gtr"
+          ],
+          "probe": [
+            27.222222,
+            27.777778
+          ],
+          "window": [
+            26.701389,
+            27.991898
+          ]
+        },
+        "y": {
+          "roles": [
+            "Voice",
+            "Gtr"
+          ],
+          "probe": [
+            31.666667,
+            32.222222
+          ],
+          "window": [
+            31.145833,
+            32.436343
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "A": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "B": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "C": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "D": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    }
+  }
 }

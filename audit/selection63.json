@@ -1,0 +1,152 @@
+{
+  "protocol": "Correct primary + best prediction per card, side or role using the answer key. These are privileged cherry-picked composites, not actual model submissions.",
+  "tasks": {
+    "E01": {
+      "take_estimates": 54,
+      "card": {
+        "raw_upper": 27.3125,
+        "program": 27.3125,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "side": {
+        "raw_upper": 27.9375,
+        "program": 27.9375,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "role": {
+        "raw_upper": 28.5625,
+        "program": 28.5625,
+        "complete_cards": [],
+        "eligible": []
+      }
+    },
+    "E02": {
+      "take_estimates": 28,
+      "card": {
+        "raw_upper": 27.1562,
+        "program": 27.1562,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "side": {
+        "raw_upper": 28.0938,
+        "program": 28.0938,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "role": {
+        "raw_upper": 28.5625,
+        "program": 28.5625,
+        "complete_cards": [],
+        "eligible": []
+      }
+    },
+    "E03": {
+      "take_estimates": 114,
+      "card": {
+        "raw_upper": 28.25,
+        "program": 28.25,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "side": {
+        "raw_upper": 28.7188,
+        "program": 28.7188,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "role": {
+        "raw_upper": 29.5,
+        "program": 29.5,
+        "complete_cards": [],
+        "eligible": []
+      }
+    },
+    "E04": {
+      "take_estimates": 56,
+      "card": {
+        "raw_upper": 26.6875,
+        "program": 26.6875,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "side": {
+        "raw_upper": 29.0312,
+        "program": 29.0312,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "role": {
+        "raw_upper": 29.3438,
+        "program": 29.3438,
+        "complete_cards": [],
+        "eligible": []
+      }
+    },
+    "E05": {
+      "take_estimates": 28,
+      "card": {
+        "raw_upper": 26.375,
+        "program": 26.375,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "side": {
+        "raw_upper": 26.375,
+        "program": 26.375,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "role": {
+        "raw_upper": 26.375,
+        "program": 26.375,
+        "complete_cards": [],
+        "eligible": []
+      }
+    },
+    "U01": {
+      "take_estimates": 44,
+      "card": {
+        "raw_upper": 28.625,
+        "program": 28.625,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "side": {
+        "raw_upper": 28.625,
+        "program": 28.625,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "role": {
+        "raw_upper": 29.5,
+        "program": 29.5,
+        "complete_cards": [],
+        "eligible": []
+      }
+    },
+    "U02": {
+      "take_estimates": 44,
+      "card": {
+        "raw_upper": 28.0,
+        "program": 28.0,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "side": {
+        "raw_upper": 28.0,
+        "program": 28.0,
+        "complete_cards": [],
+        "eligible": []
+      },
+      "role": {
+        "raw_upper": 28.0,
+        "program": 28.0,
+        "complete_cards": [],
+        "eligible": []
+      }
+    }
+  }
+}

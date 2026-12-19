@@ -22,7 +22,8 @@ def stage(archives, output):
             path.mkdir(parents=True)
             with zipfile.ZipFile(src) as archive:
                 for member in archive.infolist():
-                    if not re.fullmatch(r'input/[a-z_]+\.(md|json|wav|mid|py)', member.filename):
+                    if (member.filename!='input/填写助手.html' and
+                        not re.fullmatch(r'input/(?:prompt\.md|report_template\.md|answer_contract\.json|check_midi\.py|draft\.mid|(?:mix|bed|roles|stage|take)\.wav)', member.filename)):
                         raise ValueError(f'Non-input entry: {member.filename}')
                     target = path / Path(member.filename).name
                     with target.open('xb') as f:

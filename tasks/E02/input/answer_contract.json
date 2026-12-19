@@ -11,10 +11,10 @@
   },
   "evidence_per_section": 7.5,
   "review_mode": {
-    "A": "听音",
-    "B": "文本",
-    "C": "听音",
-    "D": "文本"
+    "A": "双项独评",
+    "B": "双项独评",
+    "C": "双项独评",
+    "D": "双项独评"
   },
   "time_origin": "first WAV frame",
   "max_bytes_per_file": 1048576,
@@ -39,21 +39,27 @@
   "all_parts_nonempty": true,
   "tempo_tolerance_bpm": 0.02,
   "scoring": {
-    "repair_max_per_section": 12.5,
-    "ready_if_distance_zero": 5,
-    "ready_if_one_noncritical": 2.5,
-    "review_max_distance": 1,
-    "whole_beat_rest": 480,
-    "early_zone_ticks": 12
+    "net": 2.5,
+    "preserve": 0.75,
+    "recover": 1.25,
+    "blank": 1,
+    "max_residual": 1
   },
-  "version": "6.2",
+  "version": "6.3",
   "review": {
-    "votes_per_section": 2,
+    "votes_per_component": 2,
     "incomplete_total": null,
-    "rework_cap": 59,
+    "raw_cap": null,
+    "hearing": 4,
+    "action": 3.5,
     "citation": "Track@tick/pitch | Track@tick/pitch",
     "required_line_prefix": "对照：",
-    "body": "number and at least 12 Han characters; staff must assess meaning"
+    "focus_card": {
+      "A": "A1",
+      "B": "B1",
+      "C": "C1",
+      "D": "D1"
+    }
   },
   "guard_windows": [
     [
@@ -74,7 +80,7 @@
     ],
     [
       16800,
-      17280
+      18720
     ],
     [
       19200,
@@ -90,11 +96,206 @@
     ],
     [
       24480,
-      24960
+      25920
     ],
     [
       28800,
-      31200
+      31680
     ]
-  ]
+  ],
+  "write_grid_ticks": 120,
+  "take": {
+    "bpm": 146,
+    "unit": "absolute seconds in take.wav",
+    "tolerance": 0.08,
+    "states": [
+      "new",
+      "carry",
+      "rest"
+    ],
+    "cards": {
+      "A1": {
+        "label": "另一根弦有没有独立拨击",
+        "section": "A",
+        "x": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            0.410959,
+            0.821918
+          ],
+          "window": [
+            0.025685,
+            0.958904
+          ]
+        },
+        "y": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            3.69863,
+            4.109589
+          ],
+          "window": [
+            3.313356,
+            4.246575
+          ]
+        }
+      },
+      "B1": {
+        "label": "滑向目标时的重拨",
+        "section": "B",
+        "x": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            6.986301,
+            7.39726
+          ],
+          "window": [
+            6.601027,
+            7.534247
+          ]
+        },
+        "y": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            10.273973,
+            10.684932
+          ],
+          "window": [
+            9.888699,
+            10.821918
+          ]
+        }
+      },
+      "C1": {
+        "label": "同音时谁先起",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            13.561644,
+            13.972603
+          ],
+          "window": [
+            13.17637,
+            14.109589
+          ]
+        },
+        "y": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            16.849315,
+            17.260274
+          ],
+          "window": [
+            16.464041,
+            17.39726
+          ]
+        }
+      },
+      "D1": {
+        "label": "末组上音",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            20.136986,
+            20.547945
+          ],
+          "window": [
+            19.751712,
+            20.684932
+          ]
+        },
+        "y": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            23.424658,
+            23.835616
+          ],
+          "window": [
+            23.039384,
+            23.972603
+          ]
+        }
+      },
+      "D2": {
+        "label": "唱尾下的弦音",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            20.958904,
+            21.369863
+          ],
+          "window": [
+            20.753425,
+            21.369863
+          ]
+        },
+        "y": {
+          "roles": [
+            "Gtr",
+            "Voice"
+          ],
+          "probe": [
+            24.246575,
+            24.657534
+          ],
+          "window": [
+            24.041096,
+            24.657534
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "A": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "B": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "C": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "D": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    }
+  }
 }

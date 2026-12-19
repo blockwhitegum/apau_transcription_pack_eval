@@ -4,17 +4,17 @@
     "report.md"
   ],
   "sections": {
-    "A": "领句短字",
-    "B": "首字在拍前",
-    "C": "比较两轮旋律",
-    "D": "齐发与撤麦"
+    "A": "开场复奏",
+    "B": "拍前交接",
+    "C": "回句中的临时接唱",
+    "D": "合唱与撤麦"
   },
   "evidence_per_section": 7.5,
   "review_mode": {
-    "A": "听音",
-    "B": "文本",
-    "C": "听音",
-    "D": "文本"
+    "A": "双项独评",
+    "B": "双项独评",
+    "C": "双项独评",
+    "D": "双项独评"
   },
   "time_origin": "first WAV frame",
   "max_bytes_per_file": 1048576,
@@ -39,25 +39,31 @@
   "all_parts_nonempty": true,
   "tempo_tolerance_bpm": 0.02,
   "scoring": {
-    "repair_max_per_section": 12.5,
-    "ready_if_distance_zero": 5,
-    "ready_if_one_noncritical": 2.5,
-    "review_max_distance": 1,
-    "whole_beat_rest": 480,
-    "early_zone_ticks": 12
+    "net": 2.5,
+    "preserve": 0.75,
+    "recover": 1.25,
+    "blank": 1,
+    "max_residual": 1
   },
-  "version": "6.2",
+  "version": "6.3",
   "review": {
-    "votes_per_section": 2,
+    "votes_per_component": 2,
     "incomplete_total": null,
-    "rework_cap": 59,
+    "raw_cap": null,
+    "hearing": 4,
+    "action": 3.5,
     "citation": "Track@tick/pitch | Track@tick/pitch",
     "required_line_prefix": "对照：",
-    "body": "number and at least 12 Han characters; staff must assess meaning"
+    "focus_card": {
+      "A": "A2",
+      "B": "B1",
+      "C": "C1",
+      "D": "D1"
+    }
   },
   "guard_windows": [
     [
-      1440,
+      960,
       1920
     ],
     [
@@ -65,19 +71,15 @@
       2880
     ],
     [
-      5280,
+      4800,
       5760
     ],
     [
       6720,
-      7680
-    ],
-    [
-      8160,
       9120
     ],
     [
-      10560,
+      9600,
       11520
     ],
     [
@@ -86,11 +88,334 @@
     ],
     [
       14880,
-      15360
+      18240
     ],
     [
-      16320,
-      16800
+      18720,
+      19200
     ]
-  ]
+  ],
+  "write_grid_ticks": 80,
+  "take": {
+    "bpm": 91,
+    "unit": "absolute seconds in take.wav",
+    "tolerance": 0.08,
+    "states": [
+      "new",
+      "carry",
+      "rest"
+    ],
+    "cards": {
+      "A1": {
+        "label": "短字复奏",
+        "section": "A",
+        "x": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            0.659341,
+            1.318681
+          ],
+          "window": [
+            0.041209,
+            1.552198
+          ]
+        },
+        "y": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            5.934066,
+            6.593407
+          ],
+          "window": [
+            5.315934,
+            6.826923
+          ]
+        }
+      },
+      "A2": {
+        "label": "重起与拉长",
+        "section": "A",
+        "x": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            1.978022,
+            2.637363
+          ],
+          "window": [
+            1.648352,
+            2.637363
+          ]
+        },
+        "y": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            7.252747,
+            7.912088
+          ],
+          "window": [
+            6.923077,
+            7.912088
+          ]
+        }
+      },
+      "A3": {
+        "label": "尾滑和邻麦开口",
+        "section": "A",
+        "x": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            3.296703,
+            3.956044
+          ],
+          "window": [
+            2.740385,
+            3.956044
+          ]
+        },
+        "y": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            8.571429,
+            9.230769
+          ],
+          "window": [
+            8.01511,
+            9.230769
+          ]
+        }
+      },
+      "B1": {
+        "label": "第一字后是否换人",
+        "section": "B",
+        "x": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            11.208791,
+            11.868132
+          ],
+          "window": [
+            10.590659,
+            12.293956
+          ]
+        },
+        "y": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            16.483516,
+            17.142857
+          ],
+          "window": [
+            15.865385,
+            17.568681
+          ]
+        }
+      },
+      "C1": {
+        "label": "相同音高的交接次序",
+        "section": "C",
+        "x": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            21.098901,
+            21.758242
+          ],
+          "window": [
+            20.480769,
+            21.758242
+          ]
+        },
+        "y": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            27.032967,
+            27.692308
+          ],
+          "window": [
+            26.414835,
+            27.692308
+          ]
+        }
+      },
+      "C2": {
+        "label": "落字是否照旧",
+        "section": "C",
+        "x": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            23.076923,
+            23.736264
+          ],
+          "window": [
+            22.479396,
+            23.736264
+          ]
+        },
+        "y": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            28.351648,
+            29.010989
+          ],
+          "window": [
+            27.754121,
+            29.010989
+          ]
+        }
+      },
+      "D1": {
+        "label": "相似回句的实际路数",
+        "section": "D",
+        "x": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            32.307692,
+            32.967033
+          ],
+          "window": [
+            31.68956,
+            33.228022
+          ]
+        },
+        "y": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            37.582418,
+            38.241758
+          ],
+          "window": [
+            36.964286,
+            38.502747
+          ]
+        }
+      },
+      "D2": {
+        "label": "同音合击或延续",
+        "section": "D",
+        "x": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            33.626374,
+            34.285714
+          ],
+          "window": [
+            33.296703,
+            34.285714
+          ]
+        },
+        "y": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            38.901099,
+            39.56044
+          ],
+          "window": [
+            38.571429,
+            39.56044
+          ]
+        }
+      },
+      "D3": {
+        "label": "末轮的撤麦点",
+        "section": "D",
+        "x": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            34.945055,
+            35.604396
+          ],
+          "window": [
+            34.375,
+            35.604396
+          ]
+        },
+        "y": {
+          "roles": [
+            "A",
+            "B"
+          ],
+          "probe": [
+            40.21978,
+            40.879121
+          ],
+          "window": [
+            39.649725,
+            40.879121
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "A": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "B": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "C": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "D": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    }
+  }
 }

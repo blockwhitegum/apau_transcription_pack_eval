@@ -1,0 +1,136 @@
+{
+  "E01": {
+    "v62_only_named_mistakes": {
+      "combinations": 54,
+      "max": 20.8372,
+      "min": 18.0247,
+      "method": 40,
+      "program": 20.8372,
+      "source": 18.0247,
+      "eligible": [],
+      "full_pairs": []
+    },
+    "current_perfect_source": {
+      "combinations": 54,
+      "max": 24.8125,
+      "min": 22.0,
+      "method": 40,
+      "program": 24.8125,
+      "source": 22.0,
+      "eligible": [],
+      "full_pairs": []
+    }
+  },
+  "E02": {
+    "current_perfect_source": {
+      "combinations": 28,
+      "max": 26.2188,
+      "min": 22.0,
+      "method": 23,
+      "program": 26.2188,
+      "source": 22.0,
+      "eligible": [],
+      "full_pairs": []
+    }
+  },
+  "E03": {
+    "v62_C_eight_differences": {
+      "combinations": 4104,
+      "max": 24.0927,
+      "min": 18.7802,
+      "method": 102,
+      "program": 24.0927,
+      "source": 20.0302,
+      "eligible": [],
+      "full_pairs": []
+    },
+    "current_perfect_source": {
+      "combinations": 114,
+      "max": 26.0625,
+      "min": 22.0,
+      "method": 102,
+      "program": 26.0625,
+      "source": 22.0,
+      "eligible": [],
+      "full_pairs": []
+    }
+  },
+  "E04": {
+    "v62_old_routing": {
+      "combinations": 56,
+      "max": 13.762,
+      "min": 10.4808,
+      "method": 37,
+      "program": 13.762,
+      "source": 10.4808,
+      "eligible": [],
+      "full_pairs": []
+    },
+    "v62_plus_correct_new_routing": {
+      "combinations": 56,
+      "max": 22.0825,
+      "min": 18.8013,
+      "method": 37,
+      "program": 22.0825,
+      "source": 18.8013,
+      "eligible": [],
+      "full_pairs": []
+    },
+    "current_perfect_source": {
+      "combinations": 56,
+      "max": 25.2812,
+      "min": 22.0,
+      "method": 37,
+      "program": 25.2812,
+      "source": 22.0,
+      "eligible": [],
+      "full_pairs": []
+    }
+  },
+  "E05": {
+    "current_perfect_source": {
+      "combinations": 28,
+      "max": 24.1875,
+      "min": 22.0,
+      "method": 24,
+      "program": 24.1875,
+      "source": 22.0,
+      "eligible": [],
+      "full_pairs": []
+    }
+  },
+  "U01": {
+    "current_perfect_source": {
+      "combinations": 44,
+      "max": 26.875,
+      "min": 26.0,
+      "method": 14,
+      "program": 26.875,
+      "source": 26.0,
+      "eligible": [],
+      "full_pairs": []
+    }
+  },
+  "U02": {
+    "current_perfect_source": {
+      "combinations": 44,
+      "max": 28.0,
+      "min": 25.0,
+      "method": 0,
+      "program": 28.0,
+      "source": 21.0,
+      "eligible": [],
+      "full_pairs": []
+    },
+    "v62_full_A_no_BC_lines_mirrored_D": {
+      "combinations": 44,
+      "max": 15.4444,
+      "min": 12.4444,
+      "method": 0,
+      "program": 15.4444,
+      "source": 12.4444,
+      "eligible": [],
+      "full_pairs": []
+    }
+  }
+}

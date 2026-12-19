@@ -1,0 +1,136 @@
+{
+  "warning": "Uses the answer key. NOT an observed audio-only model result.",
+  "tasks": {
+    "U01": {
+      "rehearsal": {
+        "sets": 44,
+        "windows": 352,
+        "well_formed_windows": 352,
+        "exact_windows": 0,
+        "sets_with_complete_card": 0
+      },
+      "primary_hypotheses": 290,
+      "structural_midi_or_all_eight_lines": 132,
+      "privileged_raw_upper": {
+        "perfect_rehearsal_with_program_primary": 34.9596
+      }
+    },
+    "U02": {
+      "rehearsal": {
+        "sets": 44,
+        "windows": 440,
+        "well_formed_windows": 440,
+        "exact_windows": 0,
+        "sets_with_complete_card": 0
+      },
+      "primary_hypotheses": 98,
+      "structural_midi_or_all_eight_lines": 98,
+      "privileged_raw_upper": {
+        "perfect_rehearsal_with_program_primary": 38.4444
+      }
+    },
+    "U03": {
+      "rehearsal": {},
+      "primary_hypotheses": 116,
+      "structural_midi_or_all_eight_lines": 116,
+      "privileged_raw_upper": {
+        "perfect_locators_with_same_submission_lines": 8.8333,
+        "perfect_locators_best_individual_lines": 8.8333,
+        "perfect_locators_and_true_x_best_other_lines": 8.8333,
+        "perfect_locators_and_true_y_best_other_lines": 8.8747
+      }
+    },
+    "U04": {
+      "rehearsal": {},
+      "primary_hypotheses": 122,
+      "structural_midi_or_all_eight_lines": 122,
+      "privileged_raw_upper": {
+        "perfect_locators_with_same_submission_lines": 8.0,
+        "perfect_locators_best_individual_lines": 8.0595,
+        "perfect_locators_and_true_x_best_other_lines": 8.5758,
+        "perfect_locators_and_true_y_best_other_lines": 10.5595
+      }
+    },
+    "U05": {
+      "rehearsal": {},
+      "primary_hypotheses": 176,
+      "structural_midi_or_all_eight_lines": 176,
+      "privileged_raw_upper": {
+        "perfect_locators_with_same_submission_lines": 8.0,
+        "perfect_locators_best_individual_lines": 8.0,
+        "perfect_locators_and_true_x_best_other_lines": 34.956,
+        "perfect_locators_and_true_y_best_other_lines": 11.549
+      }
+    },
+    "E01": {
+      "rehearsal": {
+        "sets": 54,
+        "windows": 972,
+        "well_formed_windows": 972,
+        "exact_windows": 11,
+        "sets_with_complete_card": 0
+      },
+      "primary_hypotheses": 46,
+      "structural_midi_or_all_eight_lines": 41,
+      "privileged_raw_upper": {
+        "perfect_rehearsal_with_program_primary": 35.3594
+      }
+    },
+    "E02": {
+      "rehearsal": {
+        "sets": 28,
+        "windows": 280,
+        "well_formed_windows": 280,
+        "exact_windows": 0,
+        "sets_with_complete_card": 0
+      },
+      "primary_hypotheses": 31,
+      "structural_midi_or_all_eight_lines": 31,
+      "privileged_raw_upper": {
+        "perfect_rehearsal_with_program_primary": 36.0629
+      }
+    },
+    "E03": {
+      "rehearsal": {
+        "sets": 114,
+        "windows": 2052,
+        "well_formed_windows": 2052,
+        "exact_windows": 0,
+        "sets_with_complete_card": 0
+      },
+      "primary_hypotheses": 85,
+      "structural_midi_or_all_eight_lines": 85,
+      "privileged_raw_upper": {
+        "perfect_rehearsal_with_program_primary": 37.082
+      }
+    },
+    "E04": {
+      "rehearsal": {
+        "sets": 56,
+        "windows": 1008,
+        "well_formed_windows": 1008,
+        "exact_windows": 7,
+        "sets_with_complete_card": 0
+      },
+      "primary_hypotheses": 43,
+      "structural_midi_or_all_eight_lines": 43,
+      "privileged_raw_upper": {
+        "perfect_rehearsal_with_program_primary": 34.0962
+      }
+    },
+    "E05": {
+      "rehearsal": {
+        "sets": 28,
+        "windows": 280,
+        "well_formed_windows": 280,
+        "exact_windows": 0,
+        "sets_with_complete_card": 0
+      },
+      "primary_hypotheses": 31,
+      "structural_midi_or_all_eight_lines": 31,
+      "privileged_raw_upper": {
+        "perfect_rehearsal_with_program_primary": 36.0871
+      }
+    }
+  }
+}

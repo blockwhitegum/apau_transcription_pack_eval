@@ -1,0 +1,1091 @@
+[
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 0,
+    "sample": 96,
+    "nominal_end": 405,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 480,
+    "sample": 21914,
+    "nominal_end": 875,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 960,
+    "sample": 43732,
+    "nominal_end": 1353,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 41,
+    "tick": 1440,
+    "sample": 65551,
+    "nominal_end": 1905,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 172,
+    "sample": 7914,
+    "nominal_end": 455,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 480,
+    "sample": 21914,
+    "nominal_end": 814,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 46,
+    "tick": 1116,
+    "sample": 50823,
+    "nominal_end": 1342,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 1528,
+    "sample": 69551,
+    "nominal_end": 1918,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 60,
+    "tick": 189,
+    "sample": 8687,
+    "nominal_end": 459,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 542,
+    "sample": 24732,
+    "nominal_end": 812,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 63,
+    "tick": 1219,
+    "sample": 55505,
+    "nominal_end": 1489,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 41,
+    "tick": 1920,
+    "sample": 87369,
+    "nominal_end": 2730,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 2880,
+    "sample": 131005,
+    "nominal_end": 3197,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 3360,
+    "sample": 152823,
+    "nominal_end": 3690,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 2170,
+    "sample": 98732,
+    "nominal_end": 2721,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 41,
+    "tick": 2830,
+    "sample": 128732,
+    "nominal_end": 3130,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 3491,
+    "sample": 158778,
+    "nominal_end": 3761,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 65,
+    "tick": 2052,
+    "sample": 93369,
+    "nominal_end": 2322,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 63,
+    "tick": 2625,
+    "sample": 119414,
+    "nominal_end": 2895,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 62,
+    "tick": 3311,
+    "sample": 150596,
+    "nominal_end": 3581,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 3840,
+    "sample": 174641,
+    "nominal_end": 4222,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 4320,
+    "sample": 196460,
+    "nominal_end": 4730,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 4800,
+    "sample": 218278,
+    "nominal_end": 5190,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 5280,
+    "sample": 240096,
+    "nominal_end": 5593,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 46,
+    "tick": 3840,
+    "sample": 174641,
+    "nominal_end": 4050,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 4427,
+    "sample": 201323,
+    "nominal_end": 4728,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 5092,
+    "sample": 231551,
+    "nominal_end": 5416,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 4125,
+    "sample": 187596,
+    "nominal_end": 4395,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 58,
+    "tick": 4451,
+    "sample": 202414,
+    "nominal_end": 4721,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 60,
+    "tick": 5383,
+    "sample": 244778,
+    "nominal_end": 5653,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 5760,
+    "sample": 261914,
+    "nominal_end": 6180,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 6240,
+    "sample": 283732,
+    "nominal_end": 6629,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 41,
+    "tick": 6720,
+    "sample": 305551,
+    "nominal_end": 7500,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 46,
+    "tick": 5846,
+    "sample": 265823,
+    "nominal_end": 6080,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 6212,
+    "sample": 282460,
+    "nominal_end": 6565,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 6573,
+    "sample": 298869,
+    "nominal_end": 6719,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 6764,
+    "sample": 307551,
+    "nominal_end": 7500,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 58,
+    "tick": 5795,
+    "sample": 263505,
+    "nominal_end": 6065,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 60,
+    "tick": 6546,
+    "sample": 297641,
+    "nominal_end": 6816,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 7191,
+    "sample": 326960,
+    "nominal_end": 7461,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 7680,
+    "sample": 349187,
+    "nominal_end": 8009,
+    "gain": 1.13,
+    "articulation": "repluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 8160,
+    "sample": 371005,
+    "nominal_end": 8463,
+    "gain": 1.13,
+    "articulation": "repluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 8640,
+    "sample": 392823,
+    "nominal_end": 8978,
+    "gain": 1.13,
+    "articulation": "repluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 9120,
+    "sample": 414641,
+    "nominal_end": 9462,
+    "gain": 1.13,
+    "articulation": "repluck"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 7808,
+    "sample": 355005,
+    "nominal_end": 8427,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 37,
+    "tick": 8640,
+    "sample": 392823,
+    "nominal_end": 8872,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 9017,
+    "sample": 409960,
+    "nominal_end": 9466,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 7788,
+    "sample": 354096,
+    "nominal_end": 8058,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 63,
+    "tick": 8211,
+    "sample": 373323,
+    "nominal_end": 8481,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 65,
+    "tick": 8643,
+    "sample": 392960,
+    "nominal_end": 8913,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 63,
+    "tick": 9210,
+    "sample": 418732,
+    "nominal_end": 9480,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 9600,
+    "sample": 436460,
+    "nominal_end": 9946,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 10080,
+    "sample": 458278,
+    "nominal_end": 10433,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 10560,
+    "sample": 480096,
+    "nominal_end": 10907,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 46,
+    "tick": 9600,
+    "sample": 436460,
+    "nominal_end": 10047,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 10355,
+    "sample": 470778,
+    "nominal_end": 10521,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 10716,
+    "sample": 487187,
+    "nominal_end": 11000,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 11040,
+    "sample": 501914,
+    "nominal_end": 11434,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 9846,
+    "sample": 447641,
+    "nominal_end": 10116,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 58,
+    "tick": 10501,
+    "sample": 477414,
+    "nominal_end": 10771,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 60,
+    "tick": 11170,
+    "sample": 507823,
+    "nominal_end": 11440,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 11520,
+    "sample": 523732,
+    "nominal_end": 11925,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 12000,
+    "sample": 545551,
+    "nominal_end": 12395,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 12480,
+    "sample": 567369,
+    "nominal_end": 12873,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 41,
+    "tick": 12960,
+    "sample": 589187,
+    "nominal_end": 13425,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 11692,
+    "sample": 531551,
+    "nominal_end": 11975,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 12000,
+    "sample": 545551,
+    "nominal_end": 12334,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 46,
+    "tick": 12636,
+    "sample": 574460,
+    "nominal_end": 12862,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 13048,
+    "sample": 593187,
+    "nominal_end": 13438,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 60,
+    "tick": 11709,
+    "sample": 532323,
+    "nominal_end": 11979,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 12062,
+    "sample": 548369,
+    "nominal_end": 12332,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 63,
+    "tick": 12739,
+    "sample": 579141,
+    "nominal_end": 13009,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 41,
+    "tick": 13440,
+    "sample": 611005,
+    "nominal_end": 14250,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 14400,
+    "sample": 654641,
+    "nominal_end": 14717,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 14880,
+    "sample": 676460,
+    "nominal_end": 15210,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 13690,
+    "sample": 622369,
+    "nominal_end": 14241,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 41,
+    "tick": 14350,
+    "sample": 652369,
+    "nominal_end": 14650,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 15011,
+    "sample": 682414,
+    "nominal_end": 15281,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 65,
+    "tick": 13572,
+    "sample": 617005,
+    "nominal_end": 13842,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 63,
+    "tick": 14145,
+    "sample": 643051,
+    "nominal_end": 14415,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 62,
+    "tick": 14831,
+    "sample": 674232,
+    "nominal_end": 15101,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 15360,
+    "sample": 698278,
+    "nominal_end": 15742,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 15840,
+    "sample": 720096,
+    "nominal_end": 16250,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 16320,
+    "sample": 741914,
+    "nominal_end": 16710,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 16800,
+    "sample": 763732,
+    "nominal_end": 17113,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 46,
+    "tick": 15360,
+    "sample": 698278,
+    "nominal_end": 15570,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 15947,
+    "sample": 724960,
+    "nominal_end": 16248,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 16612,
+    "sample": 755187,
+    "nominal_end": 16936,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 15645,
+    "sample": 711232,
+    "nominal_end": 15915,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 58,
+    "tick": 15971,
+    "sample": 726051,
+    "nominal_end": 16241,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 60,
+    "tick": 16903,
+    "sample": 768414,
+    "nominal_end": 17173,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 17280,
+    "sample": 785551,
+    "nominal_end": 17700,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 40,
+    "tick": 17760,
+    "sample": 807369,
+    "nominal_end": 18149,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 41,
+    "tick": 18240,
+    "sample": 829187,
+    "nominal_end": 19020,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 46,
+    "tick": 17366,
+    "sample": 789460,
+    "nominal_end": 17600,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 17732,
+    "sample": 806096,
+    "nominal_end": 18085,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 18093,
+    "sample": 822505,
+    "nominal_end": 18239,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 18284,
+    "sample": 831187,
+    "nominal_end": 19020,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 58,
+    "tick": 17315,
+    "sample": 787141,
+    "nominal_end": 17585,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 60,
+    "tick": 18066,
+    "sample": 821278,
+    "nominal_end": 18336,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 18711,
+    "sample": 850596,
+    "nominal_end": 18981,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 19200,
+    "sample": 872823,
+    "nominal_end": 19529,
+    "gain": 1.13,
+    "articulation": "repluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 19680,
+    "sample": 894641,
+    "nominal_end": 20570,
+    "gain": 1.13,
+    "articulation": "repluck"
+  },
+  {
+    "role": "Bass",
+    "pitch": 37,
+    "tick": 20640,
+    "sample": 938278,
+    "nominal_end": 20982,
+    "gain": 1.13,
+    "articulation": "repluck"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 19328,
+    "sample": 878641,
+    "nominal_end": 19947,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 37,
+    "tick": 20160,
+    "sample": 916460,
+    "nominal_end": 20392,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 44,
+    "tick": 20537,
+    "sample": 933596,
+    "nominal_end": 20986,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 19308,
+    "sample": 877732,
+    "nominal_end": 19578,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 63,
+    "tick": 19731,
+    "sample": 896960,
+    "nominal_end": 20001,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 65,
+    "tick": 20163,
+    "sample": 916596,
+    "nominal_end": 20433,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 63,
+    "tick": 20730,
+    "sample": 942369,
+    "nominal_end": 21000,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 21120,
+    "sample": 960096,
+    "nominal_end": 21466,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 39,
+    "tick": 21600,
+    "sample": 981914,
+    "nominal_end": 21953,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Bass",
+    "pitch": 36,
+    "tick": 22080,
+    "sample": 1003732,
+    "nominal_end": 22965,
+    "gain": 1.13,
+    "articulation": ""
+  },
+  {
+    "role": "Keys",
+    "pitch": 46,
+    "tick": 21120,
+    "sample": 960096,
+    "nominal_end": 21567,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 21875,
+    "sample": 994414,
+    "nominal_end": 22041,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 48,
+    "tick": 22236,
+    "sample": 1010823,
+    "nominal_end": 22520,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Keys",
+    "pitch": 43,
+    "tick": 22560,
+    "sample": 1025551,
+    "nominal_end": 22954,
+    "gain": 1.08,
+    "articulation": "piano"
+  },
+  {
+    "role": "Top",
+    "pitch": 61,
+    "tick": 21366,
+    "sample": 971278,
+    "nominal_end": 21636,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 58,
+    "tick": 22021,
+    "sample": 1001051,
+    "nominal_end": 22291,
+    "gain": 0.99,
+    "articulation": ""
+  },
+  {
+    "role": "Top",
+    "pitch": 60,
+    "tick": 22690,
+    "sample": 1031460,
+    "nominal_end": 22960,
+    "gain": 0.99,
+    "articulation": ""
+  }
+]

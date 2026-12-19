@@ -1,4 +1,4 @@
-"""Offline scoring phase. No execution of candidate code or submission-supplied judgements."""
+"""Historical v6.2 arithmetic only. For 6.3 use check63.py after probe63.py."""
 import argparse
 from pathlib import Path
 import importlib.util
@@ -16,6 +16,8 @@ def harvest(base,root,printing=True,families='UE'):
     for folder in sorted(Path(root).iterdir()):
         if not folder.is_dir():continue
         task=folder.name;priv=Path(base)/'tasks'/task/'private';m=scorer(priv);r=m.read(priv/'rubric.json')
+        if r.get("version")=="6.3":
+            raise ValueError('v6.2 only: for 6.3 use audit/check63.py; see audit/README.md')
         line_best={k:dict(x=0,y=0) for k in 'ABCD'};section_ceiling={k:0 for k in 'ABCD'}; per=[]; answer=m.evaluate(priv/'reference',None); assert answer['interval']==[70,100]
         for path in sorted(folder.iterdir()):
             if not path.is_dir():continue

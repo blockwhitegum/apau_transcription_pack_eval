@@ -1,0 +1,1636 @@
+{
+  "E01": {
+    "source_rows": 188,
+    "checked": 188,
+    "mix_dbfs": -24.71
+  },
+  "E02": {
+    "source_rows": 120,
+    "checked": 120,
+    "mix_dbfs": -16.68
+  },
+  "E03": {
+    "source_rows": 204,
+    "checked": 204,
+    "mix_dbfs": -20.51,
+    "end_65ms_dbfs": {
+      "input/mix.wav": {
+        "40080": -17.67,
+        "40800": -16.94,
+        "41520": -17.38
+      },
+      "private/drums.wav": {
+        "40080": -18.22,
+        "40800": -18.26,
+        "41520": -18.29
+      },
+      "private/bass.wav": {
+        "40080": -93.17,
+        "40800": -96.94,
+        "41520": -28.28
+      }
+    }
+  },
+  "E04": {
+    "source_rows": 106,
+    "reassigned": 12,
+    "checked": 106,
+    "mix_dbfs": -15.04,
+    "stage": {
+      "unique_ticks": 100,
+      "both": [
+        13200,
+        13360,
+        13440,
+        13680,
+        13920,
+        14160
+      ],
+      "measurement_ms_after_onset": [
+        20,
+        80
+      ],
+      "events": [
+        {
+          "tick": 0,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.32
+          },
+          "mix_dbfs": -15.94
+        },
+        {
+          "tick": 720,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.47
+          },
+          "mix_dbfs": -14.91
+        },
+        {
+          "tick": 960,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.37
+          },
+          "mix_dbfs": -14.76
+        },
+        {
+          "tick": 1360,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.97
+          },
+          "mix_dbfs": -16.39
+        },
+        {
+          "tick": 1440,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.74
+          },
+          "mix_dbfs": -15.26
+        },
+        {
+          "tick": 1600,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.41
+          },
+          "mix_dbfs": -15.65
+        },
+        {
+          "tick": 1680,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.21
+          },
+          "mix_dbfs": -15.98
+        },
+        {
+          "tick": 1840,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.65
+          },
+          "mix_dbfs": -16.08
+        },
+        {
+          "tick": 1920,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.46
+          },
+          "mix_dbfs": -14.93
+        },
+        {
+          "tick": 2080,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.5
+          },
+          "mix_dbfs": -16.26
+        },
+        {
+          "tick": 2160,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.47
+          },
+          "mix_dbfs": -15.96
+        },
+        {
+          "tick": 2320,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.56
+          },
+          "mix_dbfs": -16.79
+        },
+        {
+          "tick": 2400,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.33
+          },
+          "mix_dbfs": -16.95
+        },
+        {
+          "tick": 2640,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.69
+          },
+          "mix_dbfs": -15.72
+        },
+        {
+          "tick": 2880,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.97
+          },
+          "mix_dbfs": -15.12
+        },
+        {
+          "tick": 3840,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.91
+          },
+          "mix_dbfs": -16.88
+        },
+        {
+          "tick": 4000,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -20.07
+          },
+          "mix_dbfs": -18.63
+        },
+        {
+          "tick": 4080,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.66
+          },
+          "mix_dbfs": -17.66
+        },
+        {
+          "tick": 4240,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -19.27
+          },
+          "mix_dbfs": -18.06
+        },
+        {
+          "tick": 4320,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.22
+          },
+          "mix_dbfs": -17.2
+        },
+        {
+          "tick": 4480,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.62
+          },
+          "mix_dbfs": -17.97
+        },
+        {
+          "tick": 4560,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.24
+          },
+          "mix_dbfs": -16.38
+        },
+        {
+          "tick": 4800,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.61,
+            "B": -58.19
+          },
+          "mix_dbfs": -17.04
+        },
+        {
+          "tick": 4960,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -17.97,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.07
+        },
+        {
+          "tick": 5040,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.12,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.34
+        },
+        {
+          "tick": 5200,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.55,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.97
+        },
+        {
+          "tick": 5280,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -42.24,
+            "B": -19.71
+          },
+          "mix_dbfs": -16.64
+        },
+        {
+          "tick": 5680,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.11,
+            "B": -36.99
+          },
+          "mix_dbfs": -18.6
+        },
+        {
+          "tick": 5760,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -17.84,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.44
+        },
+        {
+          "tick": 5920,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.54,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.98
+        },
+        {
+          "tick": 6000,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -17.75,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.85
+        },
+        {
+          "tick": 6160,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.82,
+            "B": -120.0
+          },
+          "mix_dbfs": -18.15
+        },
+        {
+          "tick": 6240,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -17.83,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.8
+        },
+        {
+          "tick": 6400,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.08,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.81
+        },
+        {
+          "tick": 6480,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -17.94,
+            "B": -120.0
+          },
+          "mix_dbfs": -15.16
+        },
+        {
+          "tick": 6640,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.1,
+            "B": -120.0
+          },
+          "mix_dbfs": -18.21
+        },
+        {
+          "tick": 6720,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.13,
+            "B": -120.0
+          },
+          "mix_dbfs": -15.94
+        },
+        {
+          "tick": 6880,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.98,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.94
+        },
+        {
+          "tick": 6960,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.34,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.2
+        },
+        {
+          "tick": 7120,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.9,
+            "B": -120.0
+          },
+          "mix_dbfs": -18.34
+        },
+        {
+          "tick": 7200,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.41,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.45
+        },
+        {
+          "tick": 7360,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.79,
+            "B": -120.0
+          },
+          "mix_dbfs": -18.13
+        },
+        {
+          "tick": 7440,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.73,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.19
+        },
+        {
+          "tick": 7600,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -43.35,
+            "B": -16.26
+          },
+          "mix_dbfs": -15.9
+        },
+        {
+          "tick": 7680,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.11
+          },
+          "mix_dbfs": -15.63
+        },
+        {
+          "tick": 7840,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.21
+          },
+          "mix_dbfs": -16.67
+        },
+        {
+          "tick": 7920,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.11
+          },
+          "mix_dbfs": -15.91
+        },
+        {
+          "tick": 8160,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.2
+          },
+          "mix_dbfs": -15.89
+        },
+        {
+          "tick": 8320,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.23
+          },
+          "mix_dbfs": -16.54
+        },
+        {
+          "tick": 8400,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -15.93
+          },
+          "mix_dbfs": -14.13
+        },
+        {
+          "tick": 8560,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -15.99
+          },
+          "mix_dbfs": -16.17
+        },
+        {
+          "tick": 8640,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.17
+          },
+          "mix_dbfs": -15.83
+        },
+        {
+          "tick": 8800,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.19
+          },
+          "mix_dbfs": -15.45
+        },
+        {
+          "tick": 8880,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.11
+          },
+          "mix_dbfs": -15.72
+        },
+        {
+          "tick": 9040,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.11
+          },
+          "mix_dbfs": -15.38
+        },
+        {
+          "tick": 9120,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.03
+          },
+          "mix_dbfs": -14.68
+        },
+        {
+          "tick": 9520,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.16,
+            "B": -39.34
+          },
+          "mix_dbfs": -19.08
+        },
+        {
+          "tick": 9600,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.76,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.71
+        },
+        {
+          "tick": 9760,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.94,
+            "B": -120.0
+          },
+          "mix_dbfs": -18.01
+        },
+        {
+          "tick": 9840,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.58,
+            "B": -120.0
+          },
+          "mix_dbfs": -18.4
+        },
+        {
+          "tick": 10080,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -37.71,
+            "B": -17.78
+          },
+          "mix_dbfs": -16.86
+        },
+        {
+          "tick": 10240,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -16.57
+          },
+          "mix_dbfs": -15.75
+        },
+        {
+          "tick": 10320,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.14,
+            "B": -34.31
+          },
+          "mix_dbfs": -16.49
+        },
+        {
+          "tick": 10480,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.46,
+            "B": -120.0
+          },
+          "mix_dbfs": -18.06
+        },
+        {
+          "tick": 10560,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -17.47,
+            "B": -120.0
+          },
+          "mix_dbfs": -15.6
+        },
+        {
+          "tick": 10720,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.46,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.95
+        },
+        {
+          "tick": 10800,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -17.67,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.82
+        },
+        {
+          "tick": 10960,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.38,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.72
+        },
+        {
+          "tick": 11040,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.0,
+            "B": -120.0
+          },
+          "mix_dbfs": -15.65
+        },
+        {
+          "tick": 11200,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.31,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.22
+        },
+        {
+          "tick": 11280,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.45,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.96
+        },
+        {
+          "tick": 11440,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.27,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.55
+        },
+        {
+          "tick": 11520,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.91,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.79
+        },
+        {
+          "tick": 12240,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.89,
+            "B": -120.0
+          },
+          "mix_dbfs": -15.88
+        },
+        {
+          "tick": 12400,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.02,
+            "B": -120.0
+          },
+          "mix_dbfs": -18.45
+        },
+        {
+          "tick": 12480,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -19.91,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.86
+        },
+        {
+          "tick": 13200,
+          "roles": [
+            "A",
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -19.76,
+            "B": -16.22
+          },
+          "mix_dbfs": -13.92
+        },
+        {
+          "tick": 13360,
+          "roles": [
+            "A",
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -19.37,
+            "B": -16.11
+          },
+          "mix_dbfs": -13.39
+        },
+        {
+          "tick": 13440,
+          "roles": [
+            "A",
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -18.75,
+            "B": -16.81
+          },
+          "mix_dbfs": -12.88
+        },
+        {
+          "tick": 13680,
+          "roles": [
+            "A",
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -18.7,
+            "B": -16.07
+          },
+          "mix_dbfs": -14.1
+        },
+        {
+          "tick": 13920,
+          "roles": [
+            "A",
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -18.83,
+            "B": -17.03
+          },
+          "mix_dbfs": -14.99
+        },
+        {
+          "tick": 14160,
+          "roles": [
+            "A",
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -19.26,
+            "B": -16.07
+          },
+          "mix_dbfs": -13.15
+        },
+        {
+          "tick": 15120,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.74
+          },
+          "mix_dbfs": -18.12
+        },
+        {
+          "tick": 15280,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.54
+          },
+          "mix_dbfs": -16.89
+        },
+        {
+          "tick": 15360,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.45
+          },
+          "mix_dbfs": -16.75
+        },
+        {
+          "tick": 15600,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.38
+          },
+          "mix_dbfs": -17.99
+        },
+        {
+          "tick": 15840,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.46
+          },
+          "mix_dbfs": -17.01
+        },
+        {
+          "tick": 16080,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.5
+          },
+          "mix_dbfs": -15.87
+        },
+        {
+          "tick": 16320,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.49
+          },
+          "mix_dbfs": -15.94
+        },
+        {
+          "tick": 16480,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.5
+          },
+          "mix_dbfs": -16.6
+        },
+        {
+          "tick": 16560,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.6
+          },
+          "mix_dbfs": -17.2
+        },
+        {
+          "tick": 16720,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.5
+          },
+          "mix_dbfs": -16.36
+        },
+        {
+          "tick": 17040,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.64,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.71
+        },
+        {
+          "tick": 17200,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -17.45,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.26
+        },
+        {
+          "tick": 17280,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.51,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.16
+        },
+        {
+          "tick": 17520,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.48,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.67
+        },
+        {
+          "tick": 17760,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.61,
+            "B": -120.0
+          },
+          "mix_dbfs": -17.94
+        },
+        {
+          "tick": 18000,
+          "roles": [
+            "A"
+          ],
+          "dry_dbfs": {
+            "A": -18.7,
+            "B": -120.0
+          },
+          "mix_dbfs": -16.64
+        },
+        {
+          "tick": 18960,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -18.12
+          },
+          "mix_dbfs": -17.09
+        },
+        {
+          "tick": 19120,
+          "roles": [
+            "B"
+          ],
+          "dry_dbfs": {
+            "A": -120.0,
+            "B": -17.75
+          },
+          "mix_dbfs": -17.75
+        }
+      ]
+    }
+  },
+  "E05": {
+    "source_rows": 70,
+    "checked": 70,
+    "mix_dbfs": -21.38
+  },
+  "U01": {
+    "source_rows": 325,
+    "lines": {
+      "Ax": {
+        "tracks": [
+          "A05  VIOLIN 1"
+        ],
+        "onsets": 11,
+        "max_error_ms": 0.42
+      },
+      "Ay": {
+        "tracks": [
+          "A07  VIOLA"
+        ],
+        "onsets": 14,
+        "max_error_ms": 0.479
+      },
+      "Bx": {
+        "tracks": [
+          "A05  VIOLIN 1"
+        ],
+        "onsets": 6,
+        "max_error_ms": 0.404
+      },
+      "By": {
+        "tracks": [
+          "A06  VIOLIN 2"
+        ],
+        "onsets": 6,
+        "max_error_ms": 0.404
+      },
+      "Cx": {
+        "tracks": [
+          "A03  A.PIANO"
+        ],
+        "onsets": 8,
+        "max_error_ms": 0.403
+      },
+      "Cy": {
+        "tracks": [
+          "A06  VIOLIN 2"
+        ],
+        "onsets": 13,
+        "max_error_ms": 0.488
+      },
+      "Dx": {
+        "tracks": [
+          "A03  A.PIANO"
+        ],
+        "onsets": 23,
+        "max_error_ms": 0.495
+      },
+      "Dy": {
+        "tracks": [
+          "A08  CELLO"
+        ],
+        "onsets": 5,
+        "max_error_ms": 0.404
+      }
+    },
+    "checked": 86,
+    "mix_dbfs": -21.26
+  },
+  "U02": {
+    "source_rows": 1807,
+    "lines": {
+      "Ax": {
+        "tracks": [
+          "A04  VOCAL"
+        ],
+        "onsets": 10,
+        "max_error_ms": 0.491
+      },
+      "Ay": {
+        "tracks": [
+          "A16  CHOIR"
+        ],
+        "onsets": 10,
+        "max_error_ms": 0.491
+      },
+      "Bx": {
+        "tracks": [
+          "A04  VOCAL"
+        ],
+        "onsets": 8,
+        "max_error_ms": 0.418
+      },
+      "By": {
+        "tracks": [
+          "A08  E.P"
+        ],
+        "onsets": 4,
+        "max_error_ms": 0.4
+      },
+      "Cx": {
+        "tracks": [
+          "A04  VOCAL"
+        ],
+        "onsets": 8,
+        "max_error_ms": 0.491
+      },
+      "Cy": {
+        "tracks": [
+          "A08  E.P"
+        ],
+        "onsets": 7,
+        "max_error_ms": 0.418
+      },
+      "Dx": {
+        "tracks": [
+          "A02  BASS"
+        ],
+        "onsets": 10,
+        "max_error_ms": 0.491
+      },
+      "Dy": {
+        "tracks": [
+          "A02  BASS"
+        ],
+        "onsets": 10,
+        "max_error_ms": 0.491
+      }
+    },
+    "checked": 67,
+    "P": [
+      {
+        "start": 25.029582,
+        "beats_from_zero_and_midi": [
+          [
+            0.0,
+            36
+          ],
+          [
+            2.0,
+            37
+          ],
+          [
+            4.0,
+            39
+          ],
+          [
+            6.0,
+            41
+          ],
+          [
+            8.0,
+            36
+          ],
+          [
+            10.0,
+            37
+          ],
+          [
+            12.0,
+            39
+          ],
+          [
+            13.0,
+            40
+          ],
+          [
+            14.0,
+            41
+          ],
+          [
+            16.0,
+            37
+          ],
+          [
+            17.0,
+            37
+          ],
+          [
+            18.0,
+            37
+          ],
+          [
+            19.0,
+            37
+          ],
+          [
+            20.0,
+            39
+          ],
+          [
+            21.0,
+            39
+          ],
+          [
+            22.0,
+            36
+          ]
+        ],
+        "release_on_beat_from_zero": 23
+      },
+      {
+        "start": 95.938673,
+        "beats_from_zero_and_midi": [
+          [
+            0.0,
+            36
+          ],
+          [
+            2.0,
+            37
+          ],
+          [
+            4.0,
+            39
+          ],
+          [
+            6.0,
+            41
+          ],
+          [
+            8.0,
+            36
+          ],
+          [
+            10.0,
+            37
+          ],
+          [
+            12.0,
+            39
+          ],
+          [
+            13.0,
+            40
+          ],
+          [
+            14.0,
+            41
+          ],
+          [
+            16.0,
+            37
+          ],
+          [
+            17.0,
+            37
+          ],
+          [
+            18.0,
+            37
+          ],
+          [
+            19.0,
+            37
+          ],
+          [
+            20.0,
+            39
+          ],
+          [
+            21.0,
+            39
+          ],
+          [
+            22.0,
+            36
+          ]
+        ],
+        "release_on_beat_from_zero": 23
+      }
+    ],
+    "mix_dbfs": -17.94
+  },
+  "U03": {
+    "source_rows": 340,
+    "lines": {
+      "Ax": {
+        "tracks": [
+          "B09-MELODY"
+        ],
+        "onsets": 13,
+        "max_error_ms": 0.455
+      },
+      "Ay": {
+        "tracks": [
+          "A04-CELLO"
+        ],
+        "onsets": 5,
+        "max_error_ms": 0.455
+      },
+      "Bx": {
+        "tracks": [
+          "B03-FLUTE"
+        ],
+        "onsets": 11,
+        "max_error_ms": 0.471
+      },
+      "By": {
+        "tracks": [
+          "A02-VIOLINS 2"
+        ],
+        "onsets": 11,
+        "max_error_ms": 0.471
+      },
+      "Cx": {
+        "tracks": [
+          "B01-BASS"
+        ],
+        "onsets": 9,
+        "max_error_ms": 0.404
+      },
+      "Cy": {
+        "tracks": [
+          "B02-A.PIANO"
+        ],
+        "onsets": 7,
+        "max_error_ms": 0.342
+      },
+      "Dx": {
+        "tracks": [
+          "A13-GLOCK"
+        ],
+        "onsets": 6,
+        "max_error_ms": 0.471
+      },
+      "Dy": {
+        "tracks": [
+          "B09-MELODY"
+        ],
+        "onsets": 8,
+        "max_error_ms": 0.467
+      }
+    },
+    "checked": 70,
+    "mix_dbfs": -23.07
+  },
+  "U04": {
+    "source_rows": 295,
+    "lines": {
+      "Ax": {
+        "tracks": [
+          "B09-MELODY"
+        ],
+        "onsets": 10,
+        "max_error_ms": 0.481
+      },
+      "Ay": {
+        "tracks": [
+          "B06-CHOIRS ST F"
+        ],
+        "onsets": 10,
+        "max_error_ms": 0.481
+      },
+      "Bx": {
+        "tracks": [
+          "B09-MELODY"
+        ],
+        "onsets": 9,
+        "max_error_ms": 0.481
+      },
+      "By": {
+        "tracks": [
+          "B09-MELODY"
+        ],
+        "onsets": 8,
+        "max_error_ms": 0.481
+      },
+      "Cx": {
+        "tracks": [
+          "B01-BASS"
+        ],
+        "onsets": 7,
+        "max_error_ms": 0.432
+      },
+      "Cy": {
+        "tracks": [
+          "B06-CHOIRS ST F"
+        ],
+        "onsets": 7,
+        "max_error_ms": 0.35
+      },
+      "Dx": {
+        "tracks": [
+          "B06-CHOIRS ST F"
+        ],
+        "onsets": 4,
+        "max_error_ms": 0.481
+      },
+      "Dy": {
+        "tracks": [
+          "B06-CHOIRS ST F"
+        ],
+        "onsets": 4,
+        "max_error_ms": 0.481
+      }
+    },
+    "checked": 59,
+    "mix_dbfs": -18.56,
+    "vowel_peak_dbr": {
+      "59": -14.21,
+      "66": -16.39,
+      "71": 0.0
+    }
+  },
+  "U05": {
+    "source_rows": 3353,
+    "lines": {
+      "Ax": {
+        "tracks": [
+          "B09-MELODY"
+        ],
+        "onsets": 7,
+        "max_error_ms": 0.5
+      },
+      "Ay": {
+        "tracks": [
+          "B04-A.PIANO"
+        ],
+        "onsets": 5,
+        "max_error_ms": 0.365
+      },
+      "Bx": {
+        "tracks": [
+          "B09-MELODY"
+        ],
+        "onsets": 12,
+        "max_error_ms": 0.473
+      },
+      "By": {
+        "tracks": [
+          "A15-RESO CLAV. R"
+        ],
+        "onsets": 9,
+        "max_error_ms": 0.473
+      },
+      "Cx": {
+        "tracks": [
+          "A01-SEQUENCESAW"
+        ],
+        "onsets": 11,
+        "max_error_ms": 0.473
+      },
+      "Cy": {
+        "tracks": [
+          "B07-CHOIRS  ST"
+        ],
+        "onsets": 8,
+        "max_error_ms": 0.446
+      },
+      "Dx": {
+        "tracks": [
+          "A02-BASS LEAD 1",
+          "A03-BASS LEAD 2"
+        ],
+        "onsets": 8,
+        "max_error_ms": 0.446
+      },
+      "Dy": {
+        "tracks": [
+          "B09-MELODY"
+        ],
+        "onsets": 9,
+        "max_error_ms": 0.5
+      }
+    },
+    "checked": 69,
+    "mix_dbfs": -17.09,
+    "backing_minus_mix_ms": {
+      "6": 1259.7959,
+      "80": 1259.7959,
+      "147": 1259.7959
+    }
+  }
+}

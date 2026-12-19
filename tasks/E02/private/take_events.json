@@ -1,0 +1,875 @@
+[
+  {
+    "role": "Gtr",
+    "pitch": 55,
+    "tick": 550,
+    "sample": 14973,
+    "nominal_end": 894,
+    "gain": 1,
+    "articulation": "slide"
+  },
+  {
+    "role": "Gtr",
+    "pitch": 67,
+    "tick": 683,
+    "sample": 18587,
+    "nominal_end": 834,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 335,
+    "sample": 9193,
+    "nominal_end": 865,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 55,
+    "tick": 4390,
+    "sample": 120366,
+    "nominal_end": 4734,
+    "gain": 1,
+    "articulation": "slide"
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 4175,
+    "sample": 114547,
+    "nominal_end": 4705,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 1562,
+    "sample": 42707,
+    "nominal_end": 1782,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 64,
+    "tick": 1562,
+    "sample": 42789,
+    "nominal_end": 1782,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 60,
+    "tick": 1710,
+    "sample": 46835,
+    "nominal_end": 1935,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 5402,
+    "sample": 147996,
+    "nominal_end": 5622,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 69,
+    "tick": 5402,
+    "sample": 148105,
+    "nominal_end": 5622,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 60,
+    "tick": 5550,
+    "sample": 152064,
+    "nominal_end": 5775,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 2492,
+    "sample": 68268,
+    "nominal_end": 2624,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 2688,
+    "sample": 73598,
+    "nominal_end": 2849,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 6332,
+    "sample": 173381,
+    "nominal_end": 6464,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 6528,
+    "sample": 178850,
+    "nominal_end": 6689,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 71,
+    "sample": 1884,
+    "nominal_end": 218,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 61,
+    "tick": 1077,
+    "sample": 29595,
+    "nominal_end": 1254,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 59,
+    "tick": 2101,
+    "sample": 57444,
+    "nominal_end": 2247,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 63,
+    "tick": 3115,
+    "sample": 85375,
+    "nominal_end": 3271,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 60,
+    "tick": 3536,
+    "sample": 96884,
+    "nominal_end": 3672,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 59,
+    "tick": 3911,
+    "sample": 107004,
+    "nominal_end": 4104,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 59,
+    "tick": 4917,
+    "sample": 134701,
+    "nominal_end": 5108,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 61,
+    "tick": 5941,
+    "sample": 162822,
+    "nominal_end": 6116,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 60,
+    "tick": 6955,
+    "sample": 190442,
+    "nominal_end": 7127,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 59,
+    "tick": 7376,
+    "sample": 202196,
+    "nominal_end": 7556,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 60,
+    "tick": 8247,
+    "sample": 226006,
+    "nominal_end": 8562,
+    "gain": 1,
+    "articulation": "slide"
+  },
+  {
+    "role": "Voice",
+    "pitch": 66,
+    "tick": 8015,
+    "sample": 219677,
+    "nominal_end": 8545,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 60,
+    "tick": 12087,
+    "sample": 331126,
+    "nominal_end": 12239,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 62,
+    "tick": 12274,
+    "sample": 336194,
+    "nominal_end": 12434,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 66,
+    "tick": 11855,
+    "sample": 324754,
+    "nominal_end": 12385,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 62,
+    "tick": 8975,
+    "sample": 245887,
+    "nominal_end": 9526,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 69,
+    "tick": 9303,
+    "sample": 254972,
+    "nominal_end": 9460,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 65,
+    "tick": 9418,
+    "sample": 257949,
+    "nominal_end": 9643,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 62,
+    "tick": 12815,
+    "sample": 351147,
+    "nominal_end": 13366,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 65,
+    "tick": 13258,
+    "sample": 363084,
+    "nominal_end": 13483,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 68,
+    "tick": 10160,
+    "sample": 278230,
+    "nominal_end": 10295,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 61,
+    "tick": 10310,
+    "sample": 282359,
+    "nominal_end": 10535,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 68,
+    "tick": 14000,
+    "sample": 383520,
+    "nominal_end": 14135,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 61,
+    "tick": 14150,
+    "sample": 387782,
+    "nominal_end": 14375,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 60,
+    "tick": 7751,
+    "sample": 212346,
+    "nominal_end": 7929,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 60,
+    "tick": 8757,
+    "sample": 239897,
+    "nominal_end": 8935,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 60,
+    "tick": 9781,
+    "sample": 267917,
+    "nominal_end": 9916,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 58,
+    "tick": 10795,
+    "sample": 295767,
+    "nominal_end": 11000,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 65,
+    "tick": 11216,
+    "sample": 307389,
+    "nominal_end": 11352,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 56,
+    "tick": 11591,
+    "sample": 317483,
+    "nominal_end": 11796,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 62,
+    "tick": 12597,
+    "sample": 344997,
+    "nominal_end": 12743,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 60,
+    "tick": 13621,
+    "sample": 373153,
+    "nominal_end": 13764,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 14635,
+    "sample": 400846,
+    "nominal_end": 14837,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 61,
+    "tick": 15056,
+    "sample": 412470,
+    "nominal_end": 15251,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 63,
+    "tick": 15966,
+    "sample": 437316,
+    "nominal_end": 16286,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 63,
+    "tick": 16074,
+    "sample": 440335,
+    "nominal_end": 16209,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 63,
+    "tick": 19806,
+    "sample": 542576,
+    "nominal_end": 20126,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 63,
+    "tick": 19914,
+    "sample": 545686,
+    "nominal_end": 20049,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 66,
+    "tick": 16655,
+    "sample": 456429,
+    "nominal_end": 17185,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 66,
+    "tick": 17000,
+    "sample": 465917,
+    "nominal_end": 17225,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 66,
+    "tick": 20840,
+    "sample": 570852,
+    "nominal_end": 21065,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 66,
+    "tick": 20495,
+    "sample": 561598,
+    "nominal_end": 21025,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 61,
+    "tick": 17938,
+    "sample": 491390,
+    "nominal_end": 18158,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 68,
+    "tick": 17938,
+    "sample": 491532,
+    "nominal_end": 18158,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 65,
+    "tick": 18115,
+    "sample": 496287,
+    "nominal_end": 18340,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 61,
+    "tick": 21778,
+    "sample": 596712,
+    "nominal_end": 21998,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 68,
+    "tick": 21778,
+    "sample": 596750,
+    "nominal_end": 21998,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 65,
+    "tick": 21955,
+    "sample": 601552,
+    "nominal_end": 22180,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 59,
+    "tick": 15431,
+    "sample": 422919,
+    "nominal_end": 15619,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 58,
+    "tick": 16437,
+    "sample": 450194,
+    "nominal_end": 16590,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 56,
+    "tick": 17461,
+    "sample": 478545,
+    "nominal_end": 17632,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 60,
+    "tick": 18475,
+    "sample": 506090,
+    "nominal_end": 18624,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 54,
+    "tick": 18896,
+    "sample": 517791,
+    "nominal_end": 19058,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 58,
+    "tick": 19271,
+    "sample": 527996,
+    "nominal_end": 19448,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 59,
+    "tick": 20277,
+    "sample": 555451,
+    "nominal_end": 20416,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 60,
+    "tick": 21301,
+    "sample": 583582,
+    "nominal_end": 21450,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 58,
+    "tick": 22315,
+    "sample": 611379,
+    "nominal_end": 22455,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 63,
+    "tick": 22736,
+    "sample": 622833,
+    "nominal_end": 22883,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 23610,
+    "sample": 646914,
+    "nominal_end": 23975,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 69,
+    "tick": 23611,
+    "sample": 646887,
+    "nominal_end": 23873,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 23760,
+    "sample": 651051,
+    "nominal_end": 23985,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 57,
+    "tick": 27450,
+    "sample": 752156,
+    "nominal_end": 27815,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 64,
+    "tick": 27600,
+    "sample": 756091,
+    "nominal_end": 27825,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 59,
+    "tick": 24335,
+    "sample": 666574,
+    "nominal_end": 24865,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 59,
+    "tick": 24745,
+    "sample": 677834,
+    "nominal_end": 24867,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 59,
+    "tick": 28175,
+    "sample": 771860,
+    "nominal_end": 28705,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 53,
+    "tick": 25602,
+    "sample": 701456,
+    "nominal_end": 25822,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 60,
+    "tick": 25602,
+    "sample": 701376,
+    "nominal_end": 25822,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 65,
+    "tick": 25295,
+    "sample": 692929,
+    "nominal_end": 25825,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 53,
+    "tick": 29442,
+    "sample": 806531,
+    "nominal_end": 29662,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 65,
+    "tick": 29442,
+    "sample": 806618,
+    "nominal_end": 29662,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 65,
+    "tick": 29135,
+    "sample": 798193,
+    "nominal_end": 29665,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 59,
+    "tick": 23111,
+    "sample": 633110,
+    "nominal_end": 23285,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 60,
+    "tick": 24117,
+    "sample": 660811,
+    "nominal_end": 24254,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 63,
+    "tick": 25141,
+    "sample": 688863,
+    "nominal_end": 25276,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 59,
+    "tick": 26155,
+    "sample": 716701,
+    "nominal_end": 26349,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 61,
+    "tick": 26576,
+    "sample": 728017,
+    "nominal_end": 26779,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 55,
+    "tick": 26951,
+    "sample": 738453,
+    "nominal_end": 27108,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 61,
+    "tick": 27957,
+    "sample": 766020,
+    "nominal_end": 28119,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 59,
+    "tick": 28981,
+    "sample": 794098,
+    "nominal_end": 29162,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Voice",
+    "pitch": 61,
+    "tick": 29995,
+    "sample": 821643,
+    "nominal_end": 30147,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Gtr",
+    "pitch": 62,
+    "tick": 30416,
+    "sample": 833411,
+    "nominal_end": 30601,
+    "gain": 0.81,
+    "articulation": ""
+  }
+]

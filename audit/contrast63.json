@@ -1,0 +1,162 @@
+{
+  "version": "6.3",
+  "definition": "program plus all factually eligible review points, ignoring prose quality and completeness; not a formal score or model bound",
+  "tasks": {
+    "E01": {
+      "primary": 40,
+      "variants": 10,
+      "combinations": 400,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "propagate_3",
+          "supplement": 0,
+          "program": 5.6719,
+          "raw_upper": 5.6719,
+          "cards": 0.3125,
+          "source": 5.3594,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "propagate_3",
+          "supplement": 0,
+          "program": 5.6719,
+          "raw_upper": 5.6719,
+          "cards": 0.3125,
+          "source": 5.3594,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 0,
+          "program": 0.3125,
+          "raw_upper": 0.3125,
+          "cards": 0.3125,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "propagate_3",
+          "supplement": 0,
+          "program": 5.6719,
+          "raw_upper": 5.6719,
+          "cards": 0.3125,
+          "source": 5.3594,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "E03": {
+      "primary": 61,
+      "variants": 70,
+      "combinations": 4270,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "pulse_0.4_harm_1.5",
+          "supplement": 0,
+          "program": 8.0195,
+          "raw_upper": 8.0195,
+          "cards": 0.9375,
+          "source": 7.082,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "pulse_0.4_harm_1.5",
+          "supplement": 0,
+          "program": 8.0195,
+          "raw_upper": 8.0195,
+          "cards": 0.9375,
+          "source": 7.082,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 0,
+          "program": 0.9375,
+          "raw_upper": 0.9375,
+          "cards": 0.9375,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "pulse_0.4_harm_1.5",
+          "supplement": 0,
+          "program": 8.0195,
+          "raw_upper": 8.0195,
+          "cards": 0.9375,
+          "source": 7.082,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "E04": {
+      "primary": 25,
+      "variants": 12,
+      "combinations": 300,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "prior_harm_4.0",
+          "supplement": 9,
+          "program": 5.0337,
+          "raw_upper": 5.0337,
+          "cards": 0.9375,
+          "source": 4.0962,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "prior_harm_4.0",
+          "supplement": 9,
+          "program": 5.0337,
+          "raw_upper": 5.0337,
+          "cards": 0.9375,
+          "source": 4.0962,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 9,
+          "program": 0.9375,
+          "raw_upper": 0.9375,
+          "cards": 0.9375,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "prior_harm_4.0",
+          "supplement": 0,
+          "program": 4.0962,
+          "raw_upper": 4.0962,
+          "cards": 0.0,
+          "source": 4.0962,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    }
+  }
+}

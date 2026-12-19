@@ -108,9 +108,50 @@
       "pos": 2.11084004143642,
       "soffs": 0.0,
       "rate": 1.0
+    },
+    {
+      "file": "roles.wav",
+      "sr": 32000,
+      "frames": 133878,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "4ead842907be317ccddeac2523fd2037aa0831f8e9afa0b89c0dc21764ccc6cc",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "take.wav",
+      "sr": 32000,
+      "frames": 1253878,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "a88e9ca039046886a9debb9a5e3ee15b6dcc9cb93fb64e7c5d5fbb77d22b5bfa",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Inner_dry.wav",
+      "sr": 32000,
+      "frames": 1253878,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "e71f54521b47088772f70e8e99c1fb1f3e2eea6570f021534976641162777865",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Outer_dry.wav",
+      "sr": 32000,
+      "frames": 1253878,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "b5b2e8736abfef50b7d17c625b6616efc00ecd68db5396a44617dd1532c1c1cd",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
     }
   ],
   "note": "首个同击后，题内 0.98 s 附近同时见 MIDI 约 54、78、85。1.08 s 内声部约 77，1.49 s 上行至 81。4.79 s 有 76/88 两层。7.79 s 约 57。",
   "version_checks": [],
-  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。"
+  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。 上述转换仅适用于原录音及旧分离音。新示范均为 32 kHz、16 位 PCM，原样导出。",
+  "additional": "take.wav 是独立创作的受控合成排练混音。以 take_events.json 的 sample（32 kHz 干轨起始帧）、tick 与 nominal_end 核对；不与主录音对齐。_dry.wav 为混响前的单声道角色轨。 roles.wav 为独立音色示范，不计谱。"
 }

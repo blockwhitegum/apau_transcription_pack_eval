@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>E01　木琴与导唱：保留错开的应答 · APAU 6.3</title>
+<style>:root{--ink:#162f34;--muted:#45636b;--brand:#056156;--sea:#d9efe8;--paper:#f1f4f1;--line:#d4dfdc;--card:#fff;--amber:#98511d;--sand:#fff5e5;--shadow:0 2px 3px #17363408;font-family:"Segoe UI","Microsoft YaHei UI","Noto Sans CJK SC",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.62;font-size:15px}
+*{box-sizing:border-box}
+body{margin:0}button,a,input,textarea,select{font:inherit}
+button,a{color:var(--brand);cursor:pointer;font-weight:600}
+a{text-underline-offset:.24em}
+button,.file{border:1px solid var(--line);background:white;border-radius:7px;padding:.38rem .8rem;text-decoration:none;line-height:1.6;letter-spacing:.01em}
+button:hover,button:focus-visible,.file:hover{border-color:var(--brand);background:var(--sea)}
+button.strong,button.active{background:var(--brand);border-color:var(--brand);color:white}
+button.strong:hover,button.active:hover{background:#06423f}
+button:disabled{pointer-events:none;opacity:.42}
+input,textarea,select{border:1px solid #afc4bf;background:white;border-radius:6px;color:var(--ink);padding:.44rem .55rem;max-width:100%;min-width:0}
+input[type=text],textarea{width:100%}
+input[type=file]{font-size:.87rem}
+textarea{display:block;resize:vertical;line-height:1.6}
+:focus-visible{outline:3px solid #5ebda9;outline-offset:2px}
+[hidden]{display:none!important}::placeholder{color:#687f84}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.4rem,3vw,2rem);font-weight:680;line-height:1.44;margin:.45rem 0}h2{font-size:1.27rem;line-height:1.45}h3{font-size:1.04rem}h3+p{margin-top:.4em}code,.mono,time,.tag,output{font-family:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+.wrap{max-width:1190px;margin:0 auto;padding:0 26px}
+header{background:#12373c;color:white;padding:1.4rem 0 1.7rem}
+header .eyebrow{color:#a7e5d4;font-weight:600;font-size:.81rem;letter-spacing:.10em}
+header p{color:#e0ecec;max-width:900px;font-size:.95rem}
+main.wrap{padding-top:1.2rem;padding-bottom:4rem}
+.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.split{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stack{display:grid;gap:12px;min-width:0}
+.hint{font-size:.89rem;line-height:1.65;color:var(--muted)}
+.box{padding:1.1rem 1.25rem;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);min-width:0}
+.box.alt{background:#f7faf8;box-shadow:none}
+.tag{display:inline-block;color:var(--brand);font-size:.86rem;background:var(--sea);padding:3px 9px;border-radius:6px;font-weight:bold}
+.notice{padding:10px 14px;color:var(--amber);background:var(--sand);border-radius:6px;font-size:.91rem;border-left:3px solid #c98245}
+.title{display:flex;gap:10px;align-items:baseline}
+.player{position:sticky;top:0;z-index:2;background:#e2eeea;border-bottom:1px solid #bbd6cc;padding:10px 0;box-shadow:0 3px 6px #143e3708}
+#sound{height:40px;min-width:140px;flex:1;max-width:100%}#stamp{font-size:.91rem;min-width:7em;color:var(--ink);font-weight:bold}
+#playing{color:var(--brand);font-size:.86rem;line-height:1.35}
+summary{font-weight:600;color:var(--brand);cursor:pointer}
+summary+*{margin-top:.65rem}
+.copy{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.94rem;line-height:1.75}
+.title,.copy{max-width:100%}
+label{font-weight:600;font-size:.92rem}
+.entry{font-family:Consolas,"Microsoft YaHei UI",monospace;font-size:.92rem}
+.panel{border-top:1px solid var(--line);padding-top:1rem}
+.warn{color:#9d2a1c;font-weight:600}
+.window{font-size:.88rem;text-align:left}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums;line-height:1.4}
+tbody tr:nth-child(2n){background:#f3f8f7}
+td,th{white-space:nowrap;text-align:left;padding:.44rem .66rem;border-bottom:1px solid var(--line)}
+th{background:#ebf3ee;position:sticky;top:0;z-index:1}
+tr.ctx{color:#794521;background:#fff4dc!important}
+tr.now{background:#d3f1e0!important;color:#003833}
+.scroll{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:6px}
+a:visited{color:#2c5863}
+#status{white-space:pre-line;overflow-wrap:anywhere}
+@media(max-width:720px){.wrap{padding:0 12px}.grid{grid-template-columns:1fr}.box{padding:.95rem}.player .row{gap:5px}#sound{min-width:calc(100% - 140px)}.player{position:static}.window{font-size:.84rem}}
+@media print{.player,button,input[type=file]{display:none}.box{break-inside:avoid}.scroll{max-height:none;overflow:visible}header{background:white;color:var(--ink)}header p,header .eyebrow{color:var(--ink)}}
+
+[aria-invalid=true]{border-color:#a73722;background:#fff8f5}
+</style></head><body>
+<header><div class="wrap">
+<div class="eyebrow">APAU　/　扒谱　　6.3　 ·　考生填写助手</div>
+<h1>E01　木琴与导唱：保留错开的应答</h1><p>自动转谱把木琴和弦、偏后出现的单音和导唱混在了一起。交回可直接驱动排练音源的三轨起音谱，保留确有的交错，不要用全局量化把每层吸到同一格。</p></div></header>
+
+<div class="player"><div class="wrap stack">
+ <div class="row">
+ <audio id="sound" controls preload="metadata"></audio>
+ <output id="stamp"></output>
+ <label>速度 <select id="rate"><option value="1">1 ×</option><option value=".85">0.85 ×</option><option value=".75">0.75 ×</option><option value=".5">0.5 ×</option></select></label>
+ <label><input type="checkbox" id="loop" checked> 循环窗</label><button id="stop">暂停并回窗首</button>
+ </div><div id="playing"></div></div></div>
+
+<main class="wrap stack">
+<section class="stack box">
+<div class="split"><h2>材料与填法</h2><a href="prompt.md" target="_blank" rel="noopener">题面原文 ↗</a></div>
+<div id="clips" class="row"></div>
+<p class="hint">每份 WAV 从自己的第 0 秒起算。短谱写成“秒:音高”，可按空格或逗号分隔。例如 1.235:60 1.520:62。这里的数字只示范格式。原版短谱用混音时间，彩排用 take.wav 时间。</p>
+<p id="stateHint" class="hint">彩排每轨单填。整窗内没有新起，音符框留空；判定区有新起选 new，否则前音持续至判定区中点选 carry，其余选 rest。注意区间含左不含右，紧邻窗首请用精确的开始秒数。仅在助手内，若窗首或判定区左端四舍五入到毫秒后略早，按该左端写出；手写报告请直接填精确左端。</p>
+<details><summary>展开完整题面、交付及验收标准</summary><p id="prompt" class="copy"></p></details>
+<div class="row" id="tabs"></div>
+</section>
+<section class="stack box">
+<div class="row"><button id="draft">保存草稿 JSON</button><label>恢复草稿 <input type="file" accept=".json" id="open"></label></div>
+<p class="hint">离线填写，不自动上传或保存。草稿用于续写，不是提交文件。请只导入同一题包生成的草稿。下方按钮导出 report.md。</p>
+</section>
+<div class="stack" id="editor"></div>
+<section class="stack box">
+<div class="row"><button id="check">检查格式</button><button class="strong" id="save">导出 report.md</button><button id="go" hidden>定位第一处问题</button></div>
+<div id="status" role="status" class="hint">这里只检查常见填写问题。程序、实交谱和证据的最终核验另行进行。</div>
+</section></main>
+<script>
+"use strict";
+const $=x=>document.getElementById(x);
+function el(name,text,cls,parent){
+  const n=document.createElement(name);
+  if(text!==undefined&&text!==null)n.textContent=text;
+  if(cls)n.className=cls;
+  if(parent)parent.append(n);
+  return n;
+}
+function button(parent,label,fn,cls=''){
+  const b=el('button',label,cls,parent);b.type='button';b.onclick=fn;return b;
+}
+const sec=n=>Number(n).toFixed(3), win=w=>w[0]+'–'+w[1]+' s';
+const snd=$('sound');
+let startAt=0,stopAt=0,runToken=0,speed=1,curUrl='',playingName='',activeRow=null;
+function rewind(){
+  snd.currentTime=stopAt>0?startAt:0;
+}
+function stopAudio(){
+  runToken++;snd.pause();stopAt=0;
+}
+function setMedia(url,name){
+  stopAudio();curUrl=url;playingName=name;
+  snd.src=url;snd.defaultPlaybackRate=speed;snd.playbackRate=speed;
+  $('playing').textContent=name;
+  $('stamp').textContent='0.000 s';
+}
+async function listen(url,label,span,pre=0,post=0){
+  if(curUrl!==url)setMedia(url,label);
+  const at=++runToken;
+  snd.pause();startAt=span?Math.max(0,span[0]-pre):0;stopAt=span?span[1]+post:0;
+  const updated=()=>{
+    if(at!==runToken)return;
+    if(stopAt>0&&Number.isFinite(snd.duration)&&snd.duration>0)stopAt=Math.min(stopAt,snd.duration);
+    $('playing').textContent=label+(span?'  ·  '+sec(startAt)+'–'+sec(stopAt)+' s':'');
+  };
+  snd.onloadedmetadata=updated;updated();
+  snd.currentTime=startAt;snd.playbackRate=speed;
+  try{await snd.play();}catch(e){if(at===runToken)$('playing').textContent='播放未启动，请确认完整解压文件后使用本地音频控件。';}
+}
+snd.onerror=()=>{$('playing').textContent='无法读取 '+playingName+'，请完整解压并保留目录结构。';};
+$('rate').onchange=e=>{speed=Number(e.target.value);snd.playbackRate=speed;};
+$('stop').onclick=()=>{snd.pause();rewind();};
+function progress(){
+  $('stamp').textContent=sec(snd.currentTime)+' s';
+  if(!snd.paused&&stopAt>0&&snd.currentTime>=Math.min(stopAt,snd.duration||Infinity)-.003){
+    if($('loop').checked)rewind();else{snd.pause();snd.currentTime=Math.min(stopAt,snd.duration||stopAt);}
+  }
+  if(activeRow)activeRow(snd.currentTime);
+}
+snd.ontimeupdate=progress;
+snd.onended=()=>{if($('loop').checked){rewind();snd.play().catch(()=>{});}};
+let animating=false;
+function update(){
+  if(!snd.paused){progress();requestAnimationFrame(update);}
+  else animating=false;
+}
+snd.onplay=()=>{if(!animating){animating=true;requestAnimationFrame(update);}};
+function download(name,data,type){
+  const a=document.createElement('a'),u=URL.createObjectURL(new Blob([data],{type}));
+  a.href=u;a.download=name;document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(u),1500);
+}
+
+const lesson={"id":"E01","contract":{"deliverables":["fixed.mid","report.md"],"sections":{"A":"第一轮和弦","B":"延后应答","C":"主唱跨格","D":"再现差异"},"evidence_per_section":7.5,"review_mode":{"A":"双项独评","B":"双项独评","C":"双项独评","D":"双项独评"},"time_origin":"first WAV frame","max_bytes_per_file":1048576,"tempo":65,"meter":"4/4","SMF":1,"PPQ":480,"channels":{"Mallet":1,"Echo":2,"Lead":3},"ticks":[0,3840,7680,11520,15360],"gate":60,"gate_tolerance":8,"onset_tolerance":12,"all_parts_nonempty":true,"tempo_tolerance_bpm":0.02,"scoring":{"net":2.5,"preserve":0.75,"recover":1.25,"blank":1,"max_residual":1},"version":"6.3","review":{"votes_per_component":2,"incomplete_total":null,"raw_cap":null,"hearing":4,"action":3.5,"citation":"Track@tick/pitch | Track@tick/pitch","required_line_prefix":"对照：","focus_card":{"A":"A1","B":"B1","C":"C2","D":"D1"}},"guard_windows":[[0,960],[2880,3360],[3840,4800],[6720,7680],[8160,8640],[10560,12480],[12960,13440],[14400,15360]],"write_grid_ticks":40,"take":{"bpm":128,"unit":"absolute seconds in take.wav","tolerance":0.08,"states":["new","carry","rest"],"cards":{"A1":{"label":"和弦中音和持住的导唱","section":"A","x":{"roles":["Mallet","Lead"],"probe":[0.46875,0.9375],"window":[0.234375,0.9375]},"y":{"roles":["Mallet","Lead"],"probe":[4.21875,4.6875],"window":[3.984375,4.6875]}},"A2":{"label":"上方同音的来处","section":"A","x":{"roles":["Lead","Mallet"],"probe":[1.40625,1.875],"window":[1.171875,1.875]},"y":{"roles":["Lead","Mallet"],"probe":[5.15625,5.625],"window":[4.921875,5.625]}},"B1":{"label":"后到的音头还是尾响","section":"B","x":{"roles":["Echo","Mallet"],"probe":[7.96875,8.4375],"window":[7.529297,8.623047]},"y":{"roles":["Echo","Mallet"],"probe":[11.71875,12.1875],"window":[11.279297,12.373047]}},"B2":{"label":"回应的实际音高","section":"B","x":{"roles":["Lead","Echo"],"probe":[8.90625,9.375],"window":[8.671875,9.375]},"y":{"roles":["Lead","Echo"],"probe":[12.65625,13.125],"window":[12.421875,13.125]}},"C1":{"label":"导唱与木琴的细分","section":"C","x":{"roles":["Lead","Mallet"],"probe":[15.46875,15.9375],"window":[15.46875,15.9375]},"y":{"roles":["Lead","Mallet"],"probe":[19.21875,19.6875],"window":[19.21875,19.6875]}},"C2":{"label":"尾部是否另敲","section":"C","x":{"roles":["Lead","Echo"],"probe":[16.40625,16.875],"window":[16.40625,16.875]},"y":{"roles":["Lead","Echo"],"probe":[20.15625,20.625],"window":[20.15625,20.625]}},"D1":{"label":"重开口与持续滑动","section":"D","x":{"roles":["Lead","Mallet"],"probe":[22.96875,23.4375],"window":[22.96875,23.4375]},"y":{"roles":["Lead","Mallet"],"probe":[26.71875,27.1875],"window":[26.71875,27.1875]}},"D2":{"label":"末轮应答与空位","section":"D","x":{"roles":["Lead","Echo"],"probe":[23.90625,24.375],"window":[23.90625,24.375]},"y":{"roles":["Lead","Echo"],"probe":[27.65625,28.125],"window":[27.65625,28.125]}},"D3":{"label":"是否抹掉了真复奏","section":"D","x":{"roles":["Lead","Echo"],"probe":[24.84375,25.3125],"window":[24.609375,25.3125]},"y":{"roles":["Lead","Echo"],"probe":[28.59375,29.0625],"window":[28.359375,29.0625]}}}},"budget":{"A":{"repair":5.5,"take":7.5,"joint":4.5},"B":{"repair":5.5,"take":7.5,"joint":4.5},"C":{"repair":5.5,"take":7.5,"joint":4.5},"D":{"repair":5.5,"take":7.5,"joint":4.5}}},"asks":{"A":"分开每次木琴和弦的三层。比较前两击与收尾那一击，说明为何同一条内声不能从第一组一路复制。\n\n主谱 [0, 3840) ticks。保护拍区：[0, 960)、[2880, 3360)。\n\n**彩排**　先找持续音最初在哪里开口，再比较两次和弦内音与导唱的关系。再从同音延响里辨出木琴何时确实重击。说明只追持音的上方倍音会错在哪里。 听辨卡：A1。\n\n- A1 和弦中音和持住的导唱（Mallet, Lead） x [0.234375, 0.937500)（判定 [0.468750, 0.937500)） / y [3.984375, 4.687500)（判定 [4.218750, 4.687500)）\n- A2 上方同音的来处（Lead, Mallet） x [1.171875, 1.875000)（判定 [1.406250, 1.875000)） / y [4.921875, 5.625000)（判定 [5.156250, 5.625000)）","B":"回到第一次较晚的应答，逐次检查与主层的距离、末音音高和导唱入口。若让 Echo 跟上一层齐落，排练会少听到哪一次回答？\n\n主谱 [3840, 7680) ticks。保护拍区：[3840, 4800)、[6720, 7680)。\n\n**彩排**　从前景的第一击跟到尾响，检验应答有没有自己的击头。比较两轮音高，给一个要触发的位置和一个不触发的位置。不要把前景木琴的衰减当作新应答。 听辨卡：B1。\n\n- B1 后到的音头还是尾响（Echo, Mallet） x [7.529297, 8.623047)（判定 [7.968750, 8.437500)） / y [11.279297, 12.373047)（判定 [11.718750, 12.187500)）\n- B2 回应的实际音高（Lead, Echo） x [8.671875, 9.375000)（判定 [8.906250, 9.375000)） / y [12.421875, 13.125000)（判定 [12.656250, 13.125000)）","C":"从主唱跨入木琴格的位置追到句尾。明确给一处应保留的应答和一处应留空的同轨反例，说明另一声部在那里做什么。\n\n主谱 [7680, 11520) ticks。保护拍区：[8160, 8640)、[10560, 11520)。\n\n**彩排**　分别对齐导唱与木琴，标清两个声部的等分关系。举出一个应答和一个只有导唱滑动的位置。 听辨卡：C2。\n\n- C1 导唱与木琴的细分（Lead, Mallet） x [15.468750, 15.937500) / y [19.218750, 19.687500)\n- C2 尾部是否另敲（Lead, Echo） x [16.406250, 16.875000) / y [20.156250, 20.625000)","D":"先找导唱和应答同起，再核对同音再开口、前后邻字和末轮空位。把正确旧音留住，漏音补回，不用木琴网格重排导唱。\n\n主谱 [11520, 15360) ticks。保护拍区：[11520, 12480)、[12960, 13440)、[14400, 15360)。\n\n**彩排**　在相近的同音位置区分再次开口、延续和真正的应答。把保留、补回、不可吸附、不可误触发四个决定写成排练口令。 听辨卡：D1。\n\n- D1 重开口与持续滑动（Lead, Mallet） x [22.968750, 23.437500) / y [26.718750, 27.187500)\n- D2 末轮应答与空位（Lead, Echo） x [23.906250, 24.375000) / y [27.656250, 28.125000)\n- D3 是否抹掉了真复奏（Lead, Echo） x [24.609375, 25.312500)（判定 [24.843750, 25.312500)） / y [28.359375, 29.062500)（判定 [28.593750, 29.062500)）"},"prompt":"# E01　木琴与导唱：保留错开的应答\n\n自动转谱把木琴和弦、偏后出现的单音和导唱混在了一起。交回可直接驱动排练音源的三轨起音谱，保留确有的交错，不要用全局量化把每层吸到同一格。\n\n## 工作材料\n\n- mix.wav：成品参照，44100 Hz，立体声，29.538 秒\n- roles.wav：角色示范，只用于认音色，32000 Hz，4.805 秒\n- take.wav：独立彩排，另抄指定窗口，32000 Hz，30.000 秒\n\n使用本题文件，离线作答。可用 REAPER 7、其他 DAW、播放器或离线分析工具。不得查曲名或调取原谱。所有时间从随题 WAV 第 0 帧算，单位秒。区间含左端、不含右端。以 0.01 秒或更细精度报告，MIDI 60 = C4。起点指可辨音头，不是峰值或滑音终点。除非注明，不要反推歌手身份、设备或录制因果。\n\nMallet 写前景单音和同时击出的上方和弦，Echo 写后到的单音应答，Lead 只写导唱。Mallet 以八分为主，Echo 允许十六分错位，Lead 还会出现一拍三等分。两层近似音色以先后和音域区分，不要求判定录音方法。\n\ndraft.mid：65 BPM，4/4。Mallet 通道 1，Echo 通道 2，Lead 通道 3。\n\n将 draft.mid 和主录音放在同一工程的 0 秒，导入 MIDI 自带速度图，不按音频时长拉伸或切掉开头空拍。可临时给每条提示轨挂不同短音音色，先独听再合放。导出整段为 fixed.mid，保留无音符控制轨和全部原名目标轨（每轨须有音符）、给定通道、4/4、固定速度（±0.02 BPM）和 480 PPQ，标准 MIDI 1 型。轨序不限。不得另加音符轨、控制器、弯音、程序切换或 SysEx；不要嵌入音频。输出不超过 1 MiB。\n\n这是用于触发提示音的起音谱。每个音固定长 60 ticks（容差 ±8），力度 1–127 均可。每拍 480 ticks，十六分 120 ticks。主谱可按 40 ticks 的最小公共格写入，不追录音微偏；同轨同音不许重叠或悬挂。只改错处，保留正确起音、留白和同音复奏。不要重写原工程。\n\n草稿模拟不完整的分轨导出，整句可能缺失，也有已写对的旧音。请恢复主录音全长。可选用 python check_midi.py fixed.mid 做格式预检。对照用的 take.wav 单独开轨或工程，**不要**合并进 fixed.mid。\n\n## 彩排复核\n\ntake.wav 为独立合成的排练变体。速度 128 BPM，4/4。两组木琴用不同的共鸣长度。roles.wav 的三句按 Mallet、Echo、Lead 顺序示范。先辨独立亮击头，再跟导唱的音高。\n\n对照卡只用 take.wav，自身第一帧为 0 秒。x、y 分开填；各窗只抄指定轨。notes 用 [轨名,绝对秒,MIDI整数] 三元组列表，同拍两轨或双音分条。窗内无新起写 []。states 按列出的每条轨填：判定区内有任一新起写 new；否则，前音仍发至判定区中点写 carry，其余写 rest。混响尾巴不算延音；有意保留的木琴共鸣算延续。滑音途中不加音。注意：如果单列判定区，整窗内的引子、接回音也须记入 notes，但开口状态只查判定区；未另列时判定区等于整窗。区间含左不含右，时间至少保留毫秒，首个音若在边界且四舍五入到毫秒会落到窗外，直接抄对应边界值。请先听窗前一拍。示例（虚构）：{\"notes\":[[\"轨名\",1.235,60]],\"states\":{\"轨名\":\"new\"}}。\n\n## 分段工作单\n\n## A　第一轮和弦\n\n分开每次木琴和弦的三层。比较前两击与收尾那一击，说明为何同一条内声不能从第一组一路复制。\n\n主谱 [0, 3840) ticks。保护拍区：[0, 960)、[2880, 3360)。\n\n**彩排**　先找持续音最初在哪里开口，再比较两次和弦内音与导唱的关系。再从同音延响里辨出木琴何时确实重击。说明只追持音的上方倍音会错在哪里。 听辨卡：A1。\n\n- A1 和弦中音和持住的导唱（Mallet, Lead） x [0.234375, 0.937500)（判定 [0.468750, 0.937500)） / y [3.984375, 4.687500)（判定 [4.218750, 4.687500)）\n- A2 上方同音的来处（Lead, Mallet） x [1.171875, 1.875000)（判定 [1.406250, 1.875000)） / y [4.921875, 5.625000)（判定 [5.156250, 5.625000)）\n\n## B　延后应答\n\n回到第一次较晚的应答，逐次检查与主层的距离、末音音高和导唱入口。若让 Echo 跟上一层齐落，排练会少听到哪一次回答？\n\n主谱 [3840, 7680) ticks。保护拍区：[3840, 4800)、[6720, 7680)。\n\n**彩排**　从前景的第一击跟到尾响，检验应答有没有自己的击头。比较两轮音高，给一个要触发的位置和一个不触发的位置。不要把前景木琴的衰减当作新应答。 听辨卡：B1。\n\n- B1 后到的音头还是尾响（Echo, Mallet） x [7.529297, 8.623047)（判定 [7.968750, 8.437500)） / y [11.279297, 12.373047)（判定 [11.718750, 12.187500)）\n- B2 回应的实际音高（Lead, Echo） x [8.671875, 9.375000)（判定 [8.906250, 9.375000)） / y [12.421875, 13.125000)（判定 [12.656250, 13.125000)）\n\n## C　主唱跨格\n\n从主唱跨入木琴格的位置追到句尾。明确给一处应保留的应答和一处应留空的同轨反例，说明另一声部在那里做什么。\n\n主谱 [7680, 11520) ticks。保护拍区：[8160, 8640)、[10560, 11520)。\n\n**彩排**　分别对齐导唱与木琴，标清两个声部的等分关系。举出一个应答和一个只有导唱滑动的位置。 听辨卡：C2。\n\n- C1 导唱与木琴的细分（Lead, Mallet） x [15.468750, 15.937500) / y [19.218750, 19.687500)\n- C2 尾部是否另敲（Lead, Echo） x [16.406250, 16.875000) / y [20.156250, 20.625000)\n\n## D　再现差异\n\n先找导唱和应答同起，再核对同音再开口、前后邻字和末轮空位。把正确旧音留住，漏音补回，不用木琴网格重排导唱。\n\n主谱 [11520, 15360) ticks。保护拍区：[11520, 12480)、[12960, 13440)、[14400, 15360)。\n\n**彩排**　在相近的同音位置区分再次开口、延续和真正的应答。把保留、补回、不可吸附、不可误触发四个决定写成排练口令。 听辨卡：D1。\n\n- D1 重开口与持续滑动（Lead, Mallet） x [22.968750, 23.437500) / y [26.718750, 27.187500)\n- D2 末轮应答与空位（Lead, Echo） x [23.906250, 24.375000) / y [27.656250, 28.125000)\n- D3 是否抹掉了真复奏（Lead, Echo） x [24.609375, 25.312500)（判定 [24.843750, 25.312500)） / y [28.359375, 29.062500)（判定 [28.593750, 29.062500)）\n\n## 交付\n\n只交 fixed.mid 和 report.md。请复制 report_template.md，另存为 UTF-8 的 report.md，按模板顺序保留 ## A 至 ## D，末尾仅放一个 ## 定量结果 标题和一个 json 代码块。文件各不超过 1 MiB。四段各写一段中文，正文含定位数字、至少 12 个汉字，指出一次该记和一次不该记或应区别处理的动作，说明声部、可听差异、替代解释、具体排练后果。有对照卡的段落还要引用听辨卡号和 take.wav 的两边秒点。将空模板全部填完，不增交附件。\n\n可选：解压后离线打开 填写助手.html，分轨输入短谱、循环试听并生成报告。导出前请保存草稿；此工具不判答案。\n\n对照行用 轨名@绝对tick/MIDI | 轨名@绝对tick/MIDI，按 fixed.mid 中的实交 tick 引用本段两枚不同且正确的保护音。每段只写一行，以“对照：”开头；可同轨或同拍。正文提到邻段时用同一格式写单个事件，程序会列明归属，邻段不能充当两枚本段证据。\n\n## 验收\n\n每题 100 分，程序 70，另有 30 分双人证据。分段预算如下（单位：分）。\n\n|段|主谱修复|定位|原版双行|彩排卡|联合判断|\n|---|---:|---:|---:|---:|---:|\n|A|5.5|0|0|7.5|4.5|\n|B|5.5|0|0|7.5|4.5|\n|C|5.5|0|0|7.5|4.5|\n|D|5.5|0|0|7.5|4.5|\n\n主谱按轨、音高、起点 ±12 ticks、时值 60±8 ticks 一一配对。D = 漏音数＋多音数。每段净修复 2.5×max(0,1−D/草稿距离)。保护区正确旧音全留得 0.75；保护区缺音全补且删完本段所有原假音得 1.25；无保护误填且原假音删净得 1。保留和留空两项均须补回本段至少一枚保护缺音。保护拍内所有轨、各轨原本无新起的整拍、曲末之外都不能新添。先匹配再查多音，提前不超过 12 ticks 归下一段，保护左端也含此前 12 ticks。主谱送审须 D≤1、无保护错漏、原假音删净；区外仅余一枚非关键错音可按实际损失扣分。\n\n对照卡每段按卡均分。两边各占卡分 25%，每边按指定轨均分，一轨起音与状态全部正确才拿该轨分；两边所有轨同时正确再加 50%。每窗至多 64 音；漏项、越窗、重复记录或实际起音先后颠倒时该边不得分。每轨按实际 MIDI 音高一一匹配，时间误差 ±80 ms；同轨同音同秒不能重复，参考相隔至少 80 ms 的两次起音不得颠倒或并为同一时点，不要求分辨近乎同时的微小时差。\n\n联合判断须原版达到送审条件且本段彩排卡全部正确（无卡只查原版）。\n\n每段另有听辨 4 分、排练取舍 3.5 分，合计 30。听辨要求原版送审、本段指定听辨卡两边正确（如有），并解释声音如何支持判别、为何排除另一种听法；排练要求原版送审、本段全部对照正确、决定成立，并说明错误版本会让哪位乐手在哪里做错什么。两项都要核对本段引文。仅复述数字、音名或图形不能代替理由。彩排题的听辨票还须核对正文引用的两边秒点与实际声响。每项由两人独立给票；两票同意得该项分，两票否决不计并返工，分歧或不确定先仲裁。漏件、未评完不出总分，硬格式不合格的 MIDI 整题 0。程序分和可审上界不作终分。无返工封顶；有保护失误、证据不成立或段落未达要求都不可交接。\n","form":"217773e6a031fc9c","media":["mix.wav","roles.wav","take.wav"]};
+const c=lesson.contract, ed=!!c.channels, ctl=new Map(), caption=new Map(), checks=[];
+const read=k=>ctl.get(k)?.value.trim()||"";
+function field(block,k,label,example,kind='input',choices){
+  const box=el('div',null,'stack',block);
+  const title=el('label',label,null,box);
+  const obj=el(kind,null,kind==='textarea'?'':'entry',box);
+  if(kind==='select'){
+    for(const item of [''].concat(choices)){let opt=el('option',item||'选择状态',null,obj);opt.value=item;}
+  }else{obj.placeholder=example||'';if(kind==='textarea')obj.rows=4;}
+  title.htmlFor=obj.id='f'+ctl.size;
+  ctl.set(k,obj);caption.set(k,label);
+  return obj;
+}
+function panel(id){
+  const p=el('section',null,'box stack',$('editor'));p.id='panel'+id;
+  const row=el('div',null,'title',p);
+  el('span',id,'tag',row);el('h2',c.sections[id],null,row);return p;
+}
+function clip(parent,name,w,label,lead=0,tail=0){
+  const b=button(parent,'▶ '+label+(w?'  '+win(w):''),()=>listen(name,name,w,lead,tail),'window');
+  if(w)b.title='播放窗口'+(lead?'，带前后文':'');
+}
+function parseList(s){
+  if(s==='[]'||!s)return [];
+  return s.split(/[\s;,，；]+/).filter(Boolean).map(x=>{
+    const match=/^(\d+(?:\.\d+)?)[:：\/](\d{1,3})$/.exec(x);
+    if(!match||!Number.isFinite(Number(match[1]))||Number(match[2])>127)throw Error('请用 秒:音高，音高为 0–127 整数');
+    return [Number(match[1]),Number(match[2])];
+  });
+}
+function serialize(){
+  const obj={},sections=[],issues=[];
+  const issue=(k,reason)=>issues.push([k,(caption.get(k)||k)+'：'+reason]);
+  function line(k,window,duet){
+    let z=[];
+    try{z=parseList(read(k));}catch(e){issue(k,e.message);}
+    if(!duet)for(const v of z){
+      // Allow a millisecond-precision timestamp at the displayed left edge.
+      if(v[0]<window[0]&&v[0]===Number(window[0].toFixed(3)))v[0]=window[0];
+    }
+    if(duet&&(z.length<3||z.length>64))issue(k,'每行 3–64 音');
+    if(z.some(([t])=>t<window[0]||t>=window[1]))issue(k,'时点超出 '+win(window)+'，不含右端');
+    if(duet&&z.some(([t],i)=>i&&z[i-1][0]>=t))issue(k,'时点必须严格递增');
+    if(new Set(z.map(e=>e.join(':'))).size!==z.length)issue(k,'同秒同音不能重复');
+    return z;
+  }
+  for(const [k,v] of Object.entries(c.fields||{})){
+    const raw=read(k),parts=raw.split(/[\s,，、;；]+/).filter(Boolean);
+    if(!parts.length)issue(k,'请填写');
+    if(v.format!=='array'&&parts.length!==1)issue(k,'只填一项');
+    const values=parts.map(txt=>{
+      if(v.options){
+        if(!v.options.includes(txt))issue(k,'可选 '+v.options.join(' / '));
+        return txt;
+      }
+      if(k==='low_s'&&txt==='null')return null;
+      if(!Number.isFinite(Number(txt)))issue(k,'需填纯数字');
+      return Number(txt);
+    });
+    obj[k]=v.format==='array'?values:values[0];
+  }
+  if(!ed)obj.duets={};
+  if(c.take)obj.take={};
+  if(c.q_reuse){obj.q_reuse=read('q_reuse');if(!obj.q_reuse)issue('q_reuse','请下结论');}
+  for(const k of 'ABCD'){
+    if(!ed){
+      obj.duets[k]={};
+      for(const s of 'xy')obj.duets[k][s]=line(k+s,c.duets[k][s].window,true);
+    }
+    for(const [id,card] of Object.entries(c.take?.cards||{})){
+      if(card.section!==k)continue;
+      const sides={};
+      for(const s of 'xy'){
+        const spec=card[s],notes=[],states={};
+        for(const role of spec.roles){
+          const f=id+s+role;
+          const n=line(f,spec.window,false);
+          for(const v of n)if(v[0]<spec.probe[0]&&v[0]===Number(spec.probe[0].toFixed(3)))v[0]=spec.probe[0];
+          for(const [t,p] of n)notes.push([role,t,p]);
+          states[role]=read(f+'State');
+          if(!states[role])issue(f+'State','请填判定区状态');
+          else if(n.some(([t])=>t>=spec.probe[0]&&t<spec.probe[1])!==(states[role]==='new'))
+            issue(f,'请核对判定区内的起音和状态；窗内其他拍不算');
+        }
+        if(notes.length>64)issue(id+s+spec.roles[0],'一窗最多 64 音');
+        sides[s]={notes:notes.sort((a,b)=>a[1]-b[1]||a[0].localeCompare(b[0])||a[2]-b[2]),states};
+      }
+      obj.take[id]=sides;
+    }
+    const prose=read(k+'Text'),cites=read(k+'Ref').replace(/^对照[：:]\s*/,'');
+    if((prose.match(/[\u3400-\u9fff]/g)||[]).length<12||!/\d/.test(prose))issue(k+'Text','需要数字与至少 12 个汉字');
+    if(/^##\s|^对照[：:]|^\x60{3}/m.test(prose))issue(k+'Text','不用另写标题或对照行');
+    const focus=c.review.focus_card[k];
+    if(focus&&!new RegExp('(^|[^A-Za-z0-9])'+focus+'(?![A-Za-z0-9])').test(prose))issue(k+'Text','请在正文点名 '+focus);
+    const re=ed?/^[A-Za-z]+@\d+\/\d+\s*\|\s*[A-Za-z]+@\d+\/\d+$/:/^x@\d+(?:\.\d+)?\/\d+\s*\|\s*y@\d+(?:\.\d+)?\/\d+$/;
+    if(!re.test(cites))issue(k+'Ref','检查两个引文，使用半角 @、/ 与 |');
+    else for(const token of cites.split('|')){
+      const [role,v,n]=token.trim().split(/[@\/]/);
+      if(ed&&!Object.hasOwn(c.channels,role))issue(k+'Ref','没有这条轨 '+role);
+      if(ed&&cites.split('|')[0].trim()===cites.split('|')[1].trim())issue(k+'Ref','须为两枚不同的保护音');
+      if(!ed&&!obj.duets[k][role].some(([t,p])=>t===Number(v)&&p===Number(n)))issue(k+'Ref',token+' 不在所填短谱中');
+    }
+    sections.push('## '+k+'\n\n'+prose+'\n\n对照：'+cites);
+  }
+  const fence=String.fromCharCode(96).repeat(3);
+  const report=sections.join('\n\n')+'\n\n## 定量结果\n\n'+fence+'json\n'+JSON.stringify(obj,null,2)+'\n'+fence+'\n';
+  if(new Blob([report]).size>1048576)issue('AText','报告总大小不得超过 1 MiB');
+  return {issues,report};
+}
+function verify(save){
+  const {issues,report}=serialize(),label=$('status');
+  for(const box of ctl.values())box.removeAttribute('aria-invalid');
+  label.className=issues.length?'warn':'hint';
+  if(issues.length){
+    for(const [key] of issues)ctl.get(key)?.setAttribute('aria-invalid','true');
+    label.textContent='还有 '+issues.length+' 项待核对（列出前 6 项）\n'+issues.slice(0,6).map(x=>x[1]).join('\n');
+    $('go').hidden=false;$('go').onclick=()=>ctl.get(issues[0][0])?.focus();
+  }else{
+    $('go').hidden=true;label.textContent='填写格式初检通过，不代表音乐内容正确。'+(ed?' 别忘了一并交 fixed.mid。':'');
+    if(save){download('report.md',report,'text/markdown;charset=utf-8');dirty=false;}
+  }
+  return !issues.length;
+}
+const soundRow=$('clips');
+for(const name of lesson.media)clip(soundRow,name,null,name);
+setMedia('mix.wav','mix.wav');
+$('prompt').textContent=lesson.prompt;
+for(const [i,k] of Array.from('ABCD').entries()){
+  const board=panel(k);
+  button($('tabs'),k+' · '+c.sections[k],()=>board.scrollIntoView());
+  board.style.scrollMarginTop='130px';
+  el('p',lesson.asks[k].split('\n\n**彩排**')[0].split('\n\nx｜')[0],'copy',board);
+  const row=el('div',null,'row',board);
+  if(k==='A'){
+    const notes=lesson.prompt.split('## 工作材料')[1]?.split('## 分段工作单')[0]||'';
+    const panel=el('details',null,'box alt',board);
+    el('summary','先读：声部、时钟和记谱规则',null,panel);
+    el('p',notes.trim()||lesson.prompt.split('## 分段工作单')[0],'copy',panel);
+    panel.open=true;
+  }
+  if(ed){
+    const a=Math.max(0,c.ticks[i]-480),b=Math.min(c.ticks[4],c.ticks[i+1]+480);
+    const w=[a,b].map(t=>Number((t*60/(480*c.tempo)).toFixed(6)));
+    for(const name of lesson.media.filter(n=>['mix.wav','bed.wav','stage.wav'].includes(n)))clip(row,name,w,name+' · 前后各一拍');
+  }else{
+    const fields=el('div',null,'grid',board);
+    for(const name of c.scoring.fields_by_section[k]){
+      const f=c.fields[name],choice=f.options&&f.format==='string';
+      field(fields,name,name+' · '+f.meaning+(f.options?'（'+f.options.join(' / ')+'）':''),f.format==='array'?'多项用空格隔开':'填数字',choice?'select':'input',f.options);
+    }
+    if(k==='D'&&c.q_reuse)field(fields,'q_reuse','Q 组 · 贝斯交接决定','','select',c.q_reuse.choices);
+    const duet=el('div',null,'grid',board);
+    for(const s of 'xy'){
+      const spec=c.duets[k][s],box=el('div',null,'box alt stack',duet);
+      clip(box,'mix.wav',spec.window,'主录音 '+s);
+      el('p',spec.role+'；MIDI '+spec.register.join('–')+'，保护区 '+win(spec.guard),'hint',box);
+      field(box,k+s,k+' · '+s+' 短谱','秒:音高  秒:音高 …');
+    }
+  }
+  const focus=c.review.focus_card[k];
+  if(focus)el('p',lesson.asks[k].split('**彩排**')[1].trim().split('\n')[0],'notice',board);
+  for(const [id,card] of Object.entries(c.take?.cards||{})){
+    if(card.section!==k)continue;
+    const entry=el('div',null,'stack panel',board);
+    el('h3',id+'　'+card.label+(id===focus?'　· 正文听辨卡':''),null,entry);
+    const cols=el('div',null,'grid',entry);
+    for(const s of 'xy'){
+      const z=card[s],box=el('div',null,'box alt stack',cols),row=el('div',null,'row',box);
+      clip(row,'take.wav',z.window,s+' · 彩排');
+      button(row,'带前后文',()=>listen('take.wav','take.wav',z.window,60/c.take.bpm,30/c.take.bpm),'window');
+      el('p','判定区 '+win(z.probe)+'（含左不含右）','hint',box);
+      for(const r of z.roles){
+        const key=id+s+r;
+        field(box,key,id+' '+s+' · '+r,'秒:音高 … 无新起留空');
+        field(box,key+'State',r+' · 判定区状态','','select',c.take.states);
+      }
+    }
+  }
+  field(board,k+'Text',k+' · 证据与排练决定','主录音：时点、发音者、相反解释、会误导谁做什么。'+(focus?'\n彩排 '+focus+'：再写出 x、y 的实听时点与处理。':''),'textarea');
+  field(board,k+'Ref',k+' · 主谱两枚保护音引文',ed?'轨名@tick/MIDI | 轨名@tick/MIDI':'x@秒/MIDI | y@秒/MIDI');
+}
+let dirty=false;
+$('editor').oninput=()=>{dirty=true;$('status').textContent='内容已更改，请重新检查。';};
+$('save').onclick=()=>verify(true);$('check').onclick=()=>verify(false);
+$('draft').onclick=()=>{
+  const packet={task:lesson.id,version:c.version,form:lesson.form,fields:Object.fromEntries(Array.from(ctl,([key,box])=>[key,box.value]))};
+  download(lesson.id+'-草稿.json',JSON.stringify(packet,null,2),'application/json');dirty=false;
+};
+$('open').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{
+    if(f.size>1048576)throw Error('请选小于 1 MiB 的草稿');
+    const p=JSON.parse(await f.text());
+    if(p.form!==lesson.form||p.version!==c.version||p.task!==lesson.id||
+       Array.from(ctl.keys()).some(k=>typeof p.fields?.[k]!=='string'))throw Error('草稿不属于这份题包或格式错误');
+    if(dirty&&!confirm('打开草稿将替换当前填写的内容。确定继续？'))return;
+    for(const [k,box]of ctl)box.value=p.fields[k];
+    dirty=false;$('status').textContent='已导入草稿，请继续填写。';
+  }catch(error){$('status').textContent=error.message;}
+  e.target.value='';
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue='';}};
+
+</script></body></html>

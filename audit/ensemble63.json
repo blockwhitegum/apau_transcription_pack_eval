@@ -1,0 +1,266 @@
+{
+  "version": "6.3",
+  "definition": "program plus all factually eligible review points, ignoring prose quality and completeness; not a formal score or model bound",
+  "tasks": {
+    "E01": {
+      "primary": 40,
+      "variants": 16,
+      "combinations": 640,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "propagate_3",
+          "supplement": 14,
+          "program": 8.1719,
+          "raw_upper": 8.1719,
+          "cards": 2.8125,
+          "source": 5.3594,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "propagate_3",
+          "supplement": 14,
+          "program": 8.1719,
+          "raw_upper": 8.1719,
+          "cards": 2.8125,
+          "source": 5.3594,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 14,
+          "program": 2.8125,
+          "raw_upper": 2.8125,
+          "cards": 2.8125,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "propagate_3",
+          "supplement": 0,
+          "program": 7.3906,
+          "raw_upper": 7.3906,
+          "cards": 2.0312,
+          "source": 5.3594,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "E03": {
+      "primary": 79,
+      "variants": 16,
+      "combinations": 1264,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "pulse_0.4_harm_1.5",
+          "supplement": 3,
+          "program": 10.0508,
+          "raw_upper": 10.0508,
+          "cards": 2.9688,
+          "source": 7.082,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "pulse_0.4_harm_1.5",
+          "supplement": 3,
+          "program": 10.0508,
+          "raw_upper": 10.0508,
+          "cards": 2.9688,
+          "source": 7.082,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 3,
+          "program": 2.9688,
+          "raw_upper": 2.9688,
+          "cards": 2.9688,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "pulse_0.4_harm_1.5",
+          "supplement": 0,
+          "program": 9.2695,
+          "raw_upper": 9.2695,
+          "cards": 2.1875,
+          "source": 7.082,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "E04": {
+      "primary": 25,
+      "variants": 16,
+      "combinations": 400,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "prior_harm_4.0",
+          "supplement": 9,
+          "program": 7.3774,
+          "raw_upper": 7.3774,
+          "cards": 3.2812,
+          "source": 4.0962,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "prior_harm_4.0",
+          "supplement": 9,
+          "program": 7.3774,
+          "raw_upper": 7.3774,
+          "cards": 3.2812,
+          "source": 4.0962,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "draft",
+          "supplement": 9,
+          "program": 3.2812,
+          "raw_upper": 3.2812,
+          "cards": 3.2812,
+          "source": 0.0,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "prior_harm_4.0",
+          "supplement": 0,
+          "program": 4.0962,
+          "raw_upper": 4.0962,
+          "cards": 0.0,
+          "source": 4.0962,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "U01": {
+      "primary": 278,
+      "variants": 16,
+      "combinations": 4448,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "key1_0_0.03_84",
+          "supplement": 9,
+          "program": 7.8346,
+          "raw_upper": 7.8346,
+          "cards": 0.875,
+          "source": 6.9596,
+          "joint": 0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "key1_0_0.03_84",
+          "supplement": 9,
+          "program": 7.8346,
+          "raw_upper": 7.8346,
+          "cards": 0.875,
+          "source": 6.9596,
+          "joint": 0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "end1_-1_-1_1",
+          "supplement": 9,
+          "program": 6.875,
+          "raw_upper": 6.875,
+          "cards": 0.875,
+          "source": 6.0,
+          "joint": 0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "key1_0_0.03_84",
+          "supplement": 0,
+          "program": 6.9596,
+          "raw_upper": 6.9596,
+          "cards": 0.0,
+          "source": 6.9596,
+          "joint": 0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    },
+    "U02": {
+      "primary": 68,
+      "variants": 16,
+      "combinations": 1088,
+      "rejected_midi": 0,
+      "best": {
+        "program": {
+          "prior": "fft00_prior3",
+          "supplement": 0,
+          "program": 6.6667,
+          "raw_upper": 6.6667,
+          "cards": 1.5,
+          "source": 5.1667,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "raw_upper": {
+          "prior": "fft00_prior3",
+          "supplement": 0,
+          "program": 6.6667,
+          "raw_upper": 6.6667,
+          "cards": 1.5,
+          "source": 5.1667,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "cards": {
+          "prior": "fft00_prior0",
+          "supplement": 0,
+          "program": 2.9444,
+          "raw_upper": 2.9444,
+          "cards": 1.5,
+          "source": 1.4445,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        },
+        "source": {
+          "prior": "fft00_prior3",
+          "supplement": 0,
+          "program": 6.6667,
+          "raw_upper": 6.6667,
+          "cards": 1.5,
+          "source": 5.1667,
+          "joint": 0.0,
+          "eligible": [],
+          "pairs": []
+        }
+      }
+    }
+  }
+}

@@ -102,9 +102,60 @@
       "pos": 4.97041840089029,
       "soffs": 0.0,
       "rate": 1.0
+    },
+    {
+      "file": "roles.wav",
+      "sr": 32000,
+      "frames": 223637,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "90a7f2acb538e1239df830d67ceaca7075ac5c6a8dd0f2090f03cba2ff13bc28",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "take.wav",
+      "sr": 32000,
+      "frames": 1047273,
+      "channels": 2,
+      "bits": 16,
+      "output_sha256": "ebb677cdd008ca219281cb9aef5642990e10e99e1210af0fbb10a2884a5cff2c",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Bass_dry.wav",
+      "sr": 32000,
+      "frames": 1047273,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "39c633ce0b6b95ca3084eca229f8d7ce79f846f0cd8d04f52e99d58afd975f3a",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Keys_dry.wav",
+      "sr": 32000,
+      "frames": 1047273,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "4c7bb4dd2cdab4a15b489db576fa72da6c515f368db193512845409521c774e4",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
+    },
+    {
+      "file": "Top_dry.wav",
+      "sr": 32000,
+      "frames": 1047273,
+      "channels": 1,
+      "bits": 16,
+      "output_sha256": "07705c0e0b062091e9f7e704f4559a904f20abac2bfb154aecb0f34976a5ef77",
+      "source": "原创合成排练示范，无外部采样",
+      "origin": "synth63"
     }
   ],
   "note": "25.07、95.98 秒有低频瞬态。34.00、104.99 秒的低音层可见约 28/40/52 的八度关系。第二遍约 106.88、107.57、108.25、108.93 秒有分开的低频攻击。",
   "version_checks": [],
-  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。"
+  "conversion": "以各导出采样率计首帧，左闭右开；统一乘 0.5。 上述转换仅适用于原录音及旧分离音。新示范均为 32 kHz、16 位 PCM，原样导出。",
+  "additional": "take.wav 是独立创作的受控合成排练混音。以 take_events.json 的 sample（32 kHz 干轨起始帧）、tick 与 nominal_end 核对；不与主录音对齐。_dry.wav 为混响前的单声道角色轨。 roles.wav 为独立音色示范，不计谱。"
 }

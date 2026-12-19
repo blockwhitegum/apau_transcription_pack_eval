@@ -1,0 +1,884 @@
+[
+  {
+    "role": "Outer",
+    "pitch": 77,
+    "tick": 335,
+    "sample": 13702,
+    "nominal_end": 865,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 68,
+    "tick": 567,
+    "sample": 23269,
+    "nominal_end": 792,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 70,
+    "tick": 782,
+    "sample": 32075,
+    "nominal_end": 1007,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 77,
+    "tick": 4175,
+    "sample": 170503,
+    "nominal_end": 4705,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 68,
+    "tick": 4407,
+    "sample": 180033,
+    "nominal_end": 4632,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 69,
+    "tick": 4622,
+    "sample": 188664,
+    "nominal_end": 4847,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 1510,
+    "sample": 61579,
+    "nominal_end": 1660,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 1721,
+    "sample": 70266,
+    "nominal_end": 1889,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 67,
+    "tick": 1295,
+    "sample": 53004,
+    "nominal_end": 1825,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 5350,
+    "sample": 218223,
+    "nominal_end": 5736,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 67,
+    "tick": 5135,
+    "sample": 209442,
+    "nominal_end": 5665,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 75,
+    "tick": 2479,
+    "sample": 101320,
+    "nominal_end": 2704,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 68,
+    "tick": 2659,
+    "sample": 108505,
+    "nominal_end": 2884,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 75,
+    "tick": 6319,
+    "sample": 257931,
+    "nominal_end": 6544,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 68,
+    "tick": 6499,
+    "sample": 265224,
+    "nominal_end": 6724,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 76,
+    "tick": 71,
+    "sample": 2769,
+    "nominal_end": 254,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 73,
+    "tick": 1077,
+    "sample": 43880,
+    "nominal_end": 1243,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 76,
+    "tick": 2101,
+    "sample": 85859,
+    "nominal_end": 2273,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 70,
+    "tick": 3115,
+    "sample": 127252,
+    "nominal_end": 3290,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 73,
+    "tick": 3536,
+    "sample": 144278,
+    "nominal_end": 3683,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 73,
+    "tick": 3911,
+    "sample": 159575,
+    "nominal_end": 4102,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 71,
+    "tick": 4917,
+    "sample": 200653,
+    "nominal_end": 5053,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 71,
+    "tick": 5941,
+    "sample": 242435,
+    "nominal_end": 6080,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 73,
+    "tick": 6955,
+    "sample": 283880,
+    "nominal_end": 7146,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 71,
+    "tick": 7376,
+    "sample": 300962,
+    "nominal_end": 7561,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 8287,
+    "sample": 338152,
+    "nominal_end": 8442,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 75,
+    "tick": 8419,
+    "sample": 343625,
+    "nominal_end": 8644,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 74,
+    "tick": 12127,
+    "sample": 494904,
+    "nominal_end": 12282,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 75,
+    "tick": 12259,
+    "sample": 500476,
+    "nominal_end": 12484,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 73,
+    "tick": 8975,
+    "sample": 366221,
+    "nominal_end": 9505,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 73,
+    "tick": 9284,
+    "sample": 378840,
+    "nominal_end": 9509,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 73,
+    "tick": 12815,
+    "sample": 523150,
+    "nominal_end": 13345,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 73,
+    "tick": 13124,
+    "sample": 535713,
+    "nominal_end": 13349,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 75,
+    "tick": 10176,
+    "sample": 415390,
+    "nominal_end": 10401,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 71,
+    "tick": 10283,
+    "sample": 419588,
+    "nominal_end": 10508,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 75,
+    "tick": 14016,
+    "sample": 572083,
+    "nominal_end": 14241,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 71,
+    "tick": 14123,
+    "sample": 576525,
+    "nominal_end": 14348,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 74,
+    "tick": 7751,
+    "sample": 316447,
+    "nominal_end": 7935,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 72,
+    "tick": 8757,
+    "sample": 357383,
+    "nominal_end": 8948,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 72,
+    "tick": 9781,
+    "sample": 399242,
+    "nominal_end": 9930,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 10795,
+    "sample": 440628,
+    "nominal_end": 10964,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 72,
+    "tick": 11216,
+    "sample": 457919,
+    "nominal_end": 11358,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 72,
+    "tick": 11591,
+    "sample": 473232,
+    "nominal_end": 11737,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 67,
+    "tick": 12597,
+    "sample": 514043,
+    "nominal_end": 12734,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 13621,
+    "sample": 555908,
+    "nominal_end": 13763,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 67,
+    "tick": 14635,
+    "sample": 597293,
+    "nominal_end": 14838,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 79,
+    "tick": 15056,
+    "sample": 614550,
+    "nominal_end": 15257,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 76,
+    "tick": 15922,
+    "sample": 649976,
+    "nominal_end": 16276,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 71,
+    "tick": 15983,
+    "sample": 652417,
+    "nominal_end": 16208,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 71,
+    "tick": 16221,
+    "sample": 661961,
+    "nominal_end": 16446,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 76,
+    "tick": 19762,
+    "sample": 806774,
+    "nominal_end": 19871,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 76,
+    "tick": 19981,
+    "sample": 815486,
+    "nominal_end": 20123,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 71,
+    "tick": 19823,
+    "sample": 809212,
+    "nominal_end": 20048,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 71,
+    "tick": 20061,
+    "sample": 818930,
+    "nominal_end": 20286,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 71,
+    "tick": 16655,
+    "sample": 679869,
+    "nominal_end": 17185,
+    "gain": 1.06,
+    "articulation": "slide"
+  },
+  {
+    "role": "Inner",
+    "pitch": 73,
+    "tick": 17073,
+    "sample": 696781,
+    "nominal_end": 17298,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 71,
+    "tick": 20495,
+    "sample": 836386,
+    "nominal_end": 21025,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 73,
+    "tick": 20913,
+    "sample": 853677,
+    "nominal_end": 21138,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 72,
+    "tick": 17862,
+    "sample": 729045,
+    "nominal_end": 18087,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 66,
+    "tick": 17988,
+    "sample": 734129,
+    "nominal_end": 18213,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 72,
+    "tick": 21702,
+    "sample": 885799,
+    "nominal_end": 21927,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 68,
+    "tick": 21828,
+    "sample": 890868,
+    "nominal_end": 22053,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 75,
+    "tick": 15431,
+    "sample": 629946,
+    "nominal_end": 15626,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 67,
+    "tick": 16437,
+    "sample": 670827,
+    "nominal_end": 16609,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 17461,
+    "sample": 712649,
+    "nominal_end": 17641,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 72,
+    "tick": 18475,
+    "sample": 754192,
+    "nominal_end": 18651,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 75,
+    "tick": 18896,
+    "sample": 771419,
+    "nominal_end": 19037,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 70,
+    "tick": 19271,
+    "sample": 786587,
+    "nominal_end": 19459,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 20277,
+    "sample": 827569,
+    "nominal_end": 20482,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 65,
+    "tick": 21301,
+    "sample": 869280,
+    "nominal_end": 21479,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 70,
+    "tick": 22315,
+    "sample": 910862,
+    "nominal_end": 22498,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 69,
+    "tick": 22736,
+    "sample": 927945,
+    "nominal_end": 22895,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 76,
+    "tick": 23375,
+    "sample": 954180,
+    "nominal_end": 23905,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 70,
+    "tick": 23715,
+    "sample": 967947,
+    "nominal_end": 23940,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 70,
+    "tick": 27555,
+    "sample": 1124728,
+    "nominal_end": 27780,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 72,
+    "tick": 24597,
+    "sample": 1003967,
+    "nominal_end": 24822,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 72,
+    "tick": 24607,
+    "sample": 1004526,
+    "nominal_end": 24832,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 72,
+    "tick": 28437,
+    "sample": 1160545,
+    "nominal_end": 28662,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 72,
+    "tick": 28175,
+    "sample": 1149867,
+    "nominal_end": 28705,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 25558,
+    "sample": 1043047,
+    "nominal_end": 25783,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 69,
+    "tick": 25565,
+    "sample": 1043370,
+    "nominal_end": 25790,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 69,
+    "tick": 25808,
+    "sample": 1053308,
+    "nominal_end": 26033,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 74,
+    "tick": 29398,
+    "sample": 1199800,
+    "nominal_end": 29623,
+    "gain": 1.06,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 69,
+    "tick": 29405,
+    "sample": 1200090,
+    "nominal_end": 29630,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 69,
+    "tick": 29648,
+    "sample": 1210145,
+    "nominal_end": 29873,
+    "gain": 1,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 73,
+    "tick": 23111,
+    "sample": 943294,
+    "nominal_end": 23299,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 76,
+    "tick": 24117,
+    "sample": 984337,
+    "nominal_end": 24321,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 70,
+    "tick": 25141,
+    "sample": 1026120,
+    "nominal_end": 25325,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 73,
+    "tick": 26155,
+    "sample": 1067418,
+    "nominal_end": 26341,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 66,
+    "tick": 26576,
+    "sample": 1084617,
+    "nominal_end": 26725,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 78,
+    "tick": 26951,
+    "sample": 1100112,
+    "nominal_end": 27098,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 66,
+    "tick": 27957,
+    "sample": 1141201,
+    "nominal_end": 28114,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 76,
+    "tick": 28981,
+    "sample": 1182748,
+    "nominal_end": 29119,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 73,
+    "tick": 29995,
+    "sample": 1224424,
+    "nominal_end": 30170,
+    "gain": 0.81,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 71,
+    "tick": 30416,
+    "sample": 1241433,
+    "nominal_end": 30566,
+    "gain": 0.8586000000000001,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 71,
+    "tick": 4920,
+    "sample": 200937,
+    "nominal_end": 5074,
+    "gain": 1.14,
+    "articulation": ""
+  },
+  {
+    "role": "Outer",
+    "pitch": 72,
+    "tick": 5132,
+    "sample": 209398,
+    "nominal_end": 5286,
+    "gain": 1.1448,
+    "articulation": ""
+  },
+  {
+    "role": "Inner",
+    "pitch": 69,
+    "tick": 24124,
+    "sample": 984772,
+    "nominal_end": 24289,
+    "gain": 1.08,
+    "articulation": ""
+  }
+]

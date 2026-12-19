@@ -79,6 +79,9 @@ def prepare_listening(case, folder, base, rubric):
     path.write_text(f"{before}```json\n{block}\n```{after}", encoding="utf8")
 
 
+from audit.boundaries import simulated
+
+
 class Scoring(unittest.TestCase):
     def replay(self, tid, case, expected):
         base = ROOT / "tasks" / tid
@@ -93,7 +96,7 @@ class Scoring(unittest.TestCase):
             elif case == "judge_missing":
                 reviews = {}
             elif case == "one_uncertain":
-                key = next(row["letter"] for row in rubric["rows"] if row["mode"] == "听音")
+                key = "A"
                 reviews[key] = ["TRUE", "UNKNOWN"]
             elif case != "reference_simulated":
                 submission = Path(tmp)
@@ -101,6 +104,8 @@ class Scoring(unittest.TestCase):
                     prepare_listening(case, submission, base, rubric)
                 else:
                     prepare_edit(case, submission, base, rubric, module)
+            if reviews:
+                reviews=simulated(module,base/"private",submission,reviews)
             actual = module.evaluate(submission, reviews)
         self.assertEqual({k: v for k, v in actual.items()
                           if k in ("status", "total", "program", "interval")}, expected)

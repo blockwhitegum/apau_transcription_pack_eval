@@ -10,10 +10,10 @@
   },
   "evidence_per_section": 7.5,
   "review_mode": {
-    "A": "听音",
-    "B": "听音",
-    "C": "文本",
-    "D": "文本"
+    "A": "双项独评",
+    "B": "双项独评",
+    "C": "双项独评",
+    "D": "双项独评"
   },
   "time_origin": "first WAV frame",
   "max_bytes_per_file": 1048576,
@@ -272,15 +272,12 @@
     }
   },
   "scoring": {
-    "field_weight_multiplier": 0.25,
-    "duet_weight_multiplier": 0.75,
     "pairing": "ordered adjacent triples; R=F1*coverage; H=min(Rx,Ry), halved for protected error",
     "unit": "[mix seconds, MIDI integer]",
     "count": [
       3,
       64
     ],
-    "points_meaning": "0.25Q + 0.75W*H; field points are weights",
     "fields_by_section": {
       "A": [
         "land_s",
@@ -302,16 +299,24 @@
       ]
     },
     "review_min_each_line_R": 0.6,
-    "guard_multiplier": 0.5
+    "guard_multiplier": 0.5,
+    "points_meaning": "weights within section; see budget"
   },
-  "version": "6.2",
+  "version": "6.3",
   "review": {
-    "votes_per_section": 2,
+    "votes_per_component": 2,
     "incomplete_total": null,
-    "rework_cap": 59,
+    "raw_cap": null,
+    "hearing": 4,
+    "action": 3.5,
     "citation": "x@sec/pitch | y@sec/pitch",
     "required_line_prefix": "对照：",
-    "body": "number and at least 12 Han characters; staff must assess meaning"
+    "focus_card": {
+      "A": "A1",
+      "B": "B1",
+      "C": "C1",
+      "D": "D1"
+    }
   },
   "decisions": {
     "A": [],
@@ -322,5 +327,171 @@
     "D": [
       "entry"
     ]
+  },
+  "take": {
+    "bpm": 98,
+    "unit": "absolute seconds in take.wav",
+    "tolerance": 0.08,
+    "states": [
+      "new",
+      "carry",
+      "rest"
+    ],
+    "cards": {
+      "A1": {
+        "label": "同音换弓",
+        "section": "A",
+        "x": {
+          "roles": [
+            "Outer",
+            "Inner"
+          ],
+          "probe": [
+            1.836735,
+            2.44898
+          ],
+          "window": [
+            1.262755,
+            2.774235
+          ]
+        },
+        "y": {
+          "roles": [
+            "Outer",
+            "Inner"
+          ],
+          "probe": [
+            6.734694,
+            7.346939
+          ],
+          "window": [
+            6.160714,
+            7.672194
+          ]
+        }
+      },
+      "B1": {
+        "label": "交叉时的声部去向",
+        "section": "B",
+        "x": {
+          "roles": [
+            "Outer",
+            "Inner"
+          ],
+          "probe": [
+            10.408163,
+            11.020408
+          ],
+          "window": [
+            9.834184,
+            11.25
+          ]
+        },
+        "y": {
+          "roles": [
+            "Outer",
+            "Inner"
+          ],
+          "probe": [
+            15.306122,
+            15.918367
+          ],
+          "window": [
+            14.732143,
+            16.147959
+          ]
+        }
+      },
+      "C1": {
+        "label": "内外声部的弓次",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Outer",
+            "Inner"
+          ],
+          "probe": [
+            20.204082,
+            20.816327
+          ],
+          "window": [
+            19.630102,
+            21.045918
+          ]
+        },
+        "y": {
+          "roles": [
+            "Outer",
+            "Inner"
+          ],
+          "probe": [
+            25.102041,
+            25.714286
+          ],
+          "window": [
+            24.528061,
+            25.943878
+          ]
+        }
+      },
+      "D1": {
+        "label": "同音合起或内声延续",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Outer",
+            "Inner"
+          ],
+          "probe": [
+            31.22449,
+            31.836735
+          ],
+          "window": [
+            30.65051,
+            32.16199
+          ]
+        },
+        "y": {
+          "roles": [
+            "Outer",
+            "Inner"
+          ],
+          "probe": [
+            36.122449,
+            36.734694
+          ],
+          "window": [
+            35.548469,
+            37.059949
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "A": {
+      "locator": 1.5,
+      "lines": 5,
+      "take": 7,
+      "joint": 4
+    },
+    "B": {
+      "locator": 1.5,
+      "lines": 5,
+      "take": 7,
+      "joint": 4
+    },
+    "C": {
+      "locator": 1.5,
+      "lines": 5,
+      "take": 7,
+      "joint": 4
+    },
+    "D": {
+      "locator": 1.5,
+      "lines": 5,
+      "take": 7,
+      "joint": 4
+    }
   }
 }

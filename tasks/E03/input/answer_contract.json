@@ -11,10 +11,10 @@
   },
   "evidence_per_section": 7.5,
   "review_mode": {
-    "A": "听音",
-    "B": "文本",
-    "C": "听音",
-    "D": "文本"
+    "A": "双项独评",
+    "B": "双项独评",
+    "C": "双项独评",
+    "D": "双项独评"
   },
   "time_origin": "first WAV frame",
   "max_bytes_per_file": 1048576,
@@ -39,21 +39,27 @@
   "all_parts_nonempty": true,
   "tempo_tolerance_bpm": 0.02,
   "scoring": {
-    "repair_max_per_section": 12.5,
-    "ready_if_distance_zero": 5,
-    "ready_if_one_noncritical": 2.5,
-    "review_max_distance": 1,
-    "whole_beat_rest": 480,
-    "early_zone_ticks": 12
+    "net": 2.5,
+    "preserve": 0.75,
+    "recover": 1.25,
+    "blank": 1,
+    "max_residual": 1
   },
-  "version": "6.2",
+  "version": "6.3",
   "review": {
-    "votes_per_section": 2,
+    "votes_per_component": 2,
     "incomplete_total": null,
-    "rework_cap": 59,
+    "raw_cap": null,
+    "hearing": 4,
+    "action": 3.5,
     "citation": "Track@tick/pitch | Track@tick/pitch",
     "required_line_prefix": "对照：",
-    "body": "number and at least 12 Han characters; staff must assess meaning"
+    "focus_card": {
+      "A": "A1",
+      "B": "B2",
+      "C": "C1",
+      "D": "D2"
+    }
   },
   "guard_windows": [
     [
@@ -66,7 +72,7 @@
     ],
     [
       7680,
-      8160
+      9120
     ],
     [
       9600,
@@ -77,12 +83,24 @@
       14400
     ],
     [
-      20640,
-      22560
+      20160,
+      23040
+    ],
+    [
+      25920,
+      26880
     ],
     [
       28320,
       28800
+    ],
+    [
+      29760,
+      30720
+    ],
+    [
+      33600,
+      34560
     ],
     [
       38400,
@@ -100,5 +118,328 @@
       45120,
       45600
     ]
-  ]
+  ],
+  "write_grid_ticks": 120,
+  "take": {
+    "bpm": 155,
+    "unit": "absolute seconds in take.wav",
+    "tolerance": 0.08,
+    "states": [
+      "new",
+      "carry",
+      "rest"
+    ],
+    "cards": {
+      "A1": {
+        "label": "低鼓下的低音状态",
+        "section": "A",
+        "x": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            0.387097,
+            0.774194
+          ],
+          "window": [
+            0.024194,
+            0.774194
+          ]
+        },
+        "y": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            3.483871,
+            3.870968
+          ],
+          "window": [
+            3.120968,
+            3.870968
+          ]
+        }
+      },
+      "A2": {
+        "label": "短低音与下坠",
+        "section": "A",
+        "x": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            1.16129,
+            1.548387
+          ],
+          "window": [
+            0.798387,
+            1.548387
+          ]
+        },
+        "y": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            4.258065,
+            4.645161
+          ],
+          "window": [
+            3.895161,
+            4.645161
+          ]
+        }
+      },
+      "B1": {
+        "label": "重音附近的先后",
+        "section": "B",
+        "x": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            6.580645,
+            6.967742
+          ],
+          "window": [
+            6.217742,
+            6.967742
+          ]
+        },
+        "y": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            9.677419,
+            10.064516
+          ],
+          "window": [
+            9.314516,
+            10.064516
+          ]
+        }
+      },
+      "B2": {
+        "label": "半音经过是否独立",
+        "section": "B",
+        "x": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            7.354839,
+            7.741935
+          ],
+          "window": [
+            6.991935,
+            7.741935
+          ]
+        },
+        "y": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            10.451613,
+            10.83871
+          ],
+          "window": [
+            10.08871,
+            10.83871
+          ]
+        }
+      },
+      "C1": {
+        "label": "同一鼓位下的拨弦",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            12.774194,
+            13.16129
+          ],
+          "window": [
+            12.41129,
+            13.16129
+          ]
+        },
+        "y": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            15.870968,
+            16.258065
+          ],
+          "window": [
+            15.508065,
+            16.258065
+          ]
+        }
+      },
+      "C2": {
+        "label": "短有调音与低鼓扫频",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            13.548387,
+            13.935484
+          ],
+          "window": [
+            13.185484,
+            13.935484
+          ]
+        },
+        "y": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            16.645161,
+            17.032258
+          ],
+          "window": [
+            16.282258,
+            17.032258
+          ]
+        }
+      },
+      "C3": {
+        "label": "滑过的频率与新拨弦",
+        "section": "C",
+        "x": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            14.322581,
+            14.709677
+          ],
+          "window": [
+            13.959677,
+            14.709677
+          ]
+        },
+        "y": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            17.419355,
+            17.806452
+          ],
+          "window": [
+            17.056452,
+            17.806452
+          ]
+        }
+      },
+      "D1": {
+        "label": "回句的鼓和贝斯",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            18.967742,
+            19.354839
+          ],
+          "window": [
+            18.604839,
+            19.354839
+          ]
+        },
+        "y": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            22.064516,
+            22.451613
+          ],
+          "window": [
+            21.701613,
+            22.451613
+          ]
+        }
+      },
+      "D2": {
+        "label": "落音的实际八度",
+        "section": "D",
+        "x": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            19.741935,
+            20.129032
+          ],
+          "window": [
+            19.379032,
+            20.129032
+          ]
+        },
+        "y": {
+          "roles": [
+            "Kick",
+            "Bass"
+          ],
+          "probe": [
+            22.83871,
+            23.225806
+          ],
+          "window": [
+            22.475806,
+            23.225806
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "A": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "B": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "C": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    },
+    "D": {
+      "repair": 5.5,
+      "take": 7.5,
+      "joint": 4.5
+    }
+  }
 }

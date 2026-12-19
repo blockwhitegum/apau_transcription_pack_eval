@@ -1,47 +1,49 @@
 {
-  "note": "自检使用模拟判定测试计分逻辑，未执行人耳评审或模型测评。",
+  "note": "模拟票只测算术；人工签认、独立模型盲测均不能由此推断。",
   "tests": {
     "reference_pending": {
-      "program": 70.0,
       "status": "PENDING_REVIEW",
+      "total": null,
+      "program": 70.0,
       "interval": [
         70.0,
         100.0
-      ],
-      "total": null
+      ]
     },
     "reference_simulated": {
-      "program": 70.0,
       "status": "SCORED",
-      "total": 100.0
+      "total": 100.0,
+      "program": 70.0
     },
     "judge_missing": {
-      "program": 70.0,
       "status": "EVAL_ERROR",
-      "total": null
+      "total": null,
+      "program": 70.0
     },
     "one_uncertain": {
-      "program": 70.0,
       "status": "ADJUDICATION",
-      "total": null
+      "total": null,
+      "program": 70.0
     },
     "draft_with_perfect_report": {
-      "program": 0.0,
       "status": "REWORK",
-      "total": 0.0
+      "total": 30.0,
+      "program": 30.0
     },
     "only_A_repaired": {
-      "program": 17.5,
       "status": "REWORK",
-      "total": 25.0
+      "total": 47.5,
+      "program": 40.0
     },
     "drop_other_voices": {
       "status": "HARD_FAIL",
-      "total": 0
+      "total": 0,
+      "program": 0
     },
     "invalid_mid": {
       "status": "HARD_FAIL",
-      "total": 0
+      "total": 0,
+      "program": 0
     }
   }
 }
